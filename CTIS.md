@@ -35,3 +35,6 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 </body>
 
 </html>
+
+### TODO: check if all fields are needed (and eventually order them?)
+
