@@ -1,7 +1,7 @@
 - # EMA
-  - ## [CTIS](./CTIS)
-  - ## [EU_CTR](./EU_CTR)
-     - ### examples
+  - [CTIS](./CTIS)
+  - [EU_CTR](./EU_CTR)
+     - examples
          - [summary](./EU_CTR-summary-entry)
          - [full entry](./EU_CTR-full-entry)
 
