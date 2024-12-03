@@ -9,3 +9,6 @@ they could be download using for example the `by status` search, although only i
 [Pending](https://rpcec.sld.cu/en/by-recruitment/Pending) (175)
 [Complete](https://rpcec.sld.cu/en/by-recruitment/Complete) (190)
 ```
+
+each record can be accessed as e.g.
+https://rpcec.sld.cu/en/trials/RPCEC00000161-En
