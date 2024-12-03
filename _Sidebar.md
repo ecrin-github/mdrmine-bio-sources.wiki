@@ -13,7 +13,7 @@
   - [ ] [CTRI](./CTRI)
   - [ ] [DRKS](./DKRS)
   - [ ] [IRCT](./IRCT)
-  - [ ] [ISRCTN](./ISRCTN)
+  - [x] [ISRCTN](./ISRCTN)
   - [ ] [ITMCTR](./ITMCTR)
   - [ ] [jRCT](./jRCT)
   - [ ] [LBCTR](./LBCTR)
