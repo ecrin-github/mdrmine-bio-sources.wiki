@@ -1,3 +1,11 @@
+### Download directory
+Files available here:
+https://worldhealthorg-my.sharepoint.com/personal/karamg_who_int/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fkaramg%5Fwho%5Fint%2FDocuments%2FICTRP%20weekly%20updates&ga=1
+
+there are periodic updates and periodic full dumps of the data
+
+-----------
+### Header file
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -23,12 +31,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 </html>
 
 
-***
 
-Text version:
-created on 15-5-2018
-updated on 01/11/2018 added Target_size
-updated on 22/05/2020 added Agemin, Agemax, Gender
 ---------------------------------------------------
 
 ICTRP CSV export file list of data fields:
