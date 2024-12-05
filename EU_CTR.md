@@ -15,5 +15,6 @@ or downloadable as text
 
 `https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2008-006649-18/GB`
 
-see 
-[trial.txt](https://github.com/user-attachments/files/18023090/trial.txt)
+[try me :)](https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2008-006649-18/GB)
+
+example file
