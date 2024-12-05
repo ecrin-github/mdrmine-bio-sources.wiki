@@ -6,6 +6,14 @@ data available at [https://www.clinicaltrialsregister.eu/ctr-search](https://www
 
 you can search without conditions and obtain summaries for all the trials (44233 at 02/12/2024), but you can download only one or selected trials, not the whole set.
 
-each trial is reachable as pdf https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/zip/pdf/2008-006649-18/1
+each trial is reachable via it eudraCT identifier: 
+* as pdf https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/zip/pdf/2008-006649-18/1
 
-and as html with extra bits as https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-006649-18/results
+* as html https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-006649-18/results
+
+or downloadable as text
+
+`https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2008-006649-18/GB`
+
+see 
+[trial.txt](https://github.com/user-attachments/files/18023090/trial.txt)
