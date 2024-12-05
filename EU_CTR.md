@@ -18,3 +18,8 @@ or downloadable as text
 [try me :)](https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2008-006649-18/GB)
 
 --> example [full text file format](./EU_CTR-full-entry)
+
+
+-------------
+
+ge the list of ids and then do wget script
