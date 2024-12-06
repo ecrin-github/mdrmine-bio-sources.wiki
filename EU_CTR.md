@@ -23,3 +23,9 @@ or downloadable as text
 -------------
 
 ge the list of ids and then do wget script
+
+problem: this id 
+`2006-000428-15-FI`
+is failing 
+
+`https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2006-000428-15-FI/GB`
