@@ -37,307 +37,310 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `Last_update`
 - Desc: date of last update to the trial data
-- Data: format: `3 April 2012`
+- Format: `3 April 2012`
 - Status: parsed and used in various places
 
 `SecondaryIDs`
 - Desc: list of secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
-- Data: semi-colon separated list (e.g. `001621-H;10001621`), single value without semi-colons or NULL
+- Format: semi-colon separated list (e.g. `001621-H;10001621`), single value without semi-colons or NULL
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_title`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `url`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Firstname`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Lastname`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Address`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Email`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Tel`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Public_Contact_Affiliation`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Firstname`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Lastname`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Address`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Email`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Tel`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Scientific_Contact_Affiliation`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `study_type`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `study_design`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `phase`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Date_registration`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Date_enrollement`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Target_size`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Recruitment_status`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Primary_sponsor`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Secondary_sponsors`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Source_Support`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Countries`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Conditions`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Interventions`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Agemin`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Agemax`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Gender`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Inclusion_Criteria`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Exclusion_Criteria`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Primary_Outcome`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Secondary_Outcomes`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Bridging_flag`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Bridged_type`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Childs`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `type_enrolment`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Retrospective_flag`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_actual_enrollment`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_url_link`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_summary`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_date_posted`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_date_first_publication`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_baseline_char`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_participant_flow`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_adverse_events`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_outcome_measures`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_url_protocol`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_IPD_plan`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_IPD_description`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_date_completed`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `results_yes_no`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Status`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Approval_Date`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Contact_Name`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Contact_Address`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Contact_Phone`
 - Desc: 
-- Data: 
+- Format: 
 - Status: 
 
 `Ethics_Contact_Email`
+- Desc: 
+- Format: 
+- Status: 
