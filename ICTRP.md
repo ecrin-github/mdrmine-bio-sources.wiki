@@ -36,24 +36,24 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 ## List of data fields with description, info on data type/structure, and current parsing status (last update 21/03/2025)
 
 `Last_update`
-- Desc: date of last update to the trial data
+- Desc: Date of last update to the trial data
 - Format: `3 April 2012`
-- Status: parsed and used in various places
+- Status: Parsed and used in various places
 
 `SecondaryIDs`
-- Desc: list of secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
-- Format: semi-colon separated list (e.g. `001621-H;10001621`), single value without semi-colons or NULL
+- Desc: List of various secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
+- Format: Semi-colon separated list (e.g. `001621-H;10001621`), single value without semi-colons or NULL
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: lay title or duplicate of `Scientific_title`
+- Format: regular string
+- Status: fully parsed and used
 
 `Scientific_title`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: full title
+- Format: regular string
+- Status: fully parsed and used
 
 `url`
 - Desc: 
