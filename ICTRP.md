@@ -46,19 +46,19 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
-- Desc: lay title or duplicate of `Scientific_title`
-- Format: regular string
-- Status: fully parsed and used
+- Desc: Lay title or duplicate of `Scientific_title`
+- Format: Regular string
+- Status: Fully parsed and used
 
 `Scientific_title`
-- Desc: full title
-- Format: regular string
-- Status: fully parsed and used
+- Desc: Full title
+- Format: Regular string
+- Status: Fully parsed and used
 
 `url`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: url to trial registry page
+- Format: https://clinicaltrials.gov/ct2/show/NCT06032923, https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058509, etc.
+- Status: Fully parsed and used
 
 `Public_Contact_Firstname`
 - Desc: 
