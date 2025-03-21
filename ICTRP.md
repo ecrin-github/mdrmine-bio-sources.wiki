@@ -171,19 +171,19 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Partially parsed (creating a `StudyOrganisation` object which is not so appropriate)
 
 `Countries`
-- Desc: List of trial countries
+- Desc: List of study countries
 - Format: Semicolon-separated list of country names
 - Status: Partially parsed (no CV reference and no standardisation of country name)
 
 `Conditions`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of study conditions
+- Format: Semicolon-separated list of condition names
+- Status: Partially parsed, no CV link/standardisation
 
 `Interventions`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Description of study interventions
+- Format: Free text
+- Status: Parsed (raw value to interventions field of `Study` class), could be used to create `StudyTopic` items
 
 `Agemin`
 - Desc: 
