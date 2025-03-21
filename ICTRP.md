@@ -133,27 +133,27 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `phase`
 - Desc: Study phase(s)
 - Format: Text with varying structure
-- Status: Pretty much fully parsed and used
+- Status: Almost fully or fully parsed and used
 
 `Date_registration`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date of creation of database record (might not be true for all registries, is at least the case for EUCTR)
+- Format: `28/04/2005`, other possible formats?
+- Status: Almost fully or fully parsed and used
 
 `Date_enrollement`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Start date of the trial (might not be true for all registries), is the "Date of Competent Authority Decision" in EUCTR
+- Format: Varying date formats
+- Status: Almost fully or fully parsed and used
 
 `Target_size`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Planned enrolment (for whole trial)
+- Format: Number, most of the time (can be separated in phases)
+- Status: Almost fully parsed and used (need to handle non-number cases)
 
 `Recruitment_status`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial status
+- Format: Text from a limited list of possible values
+- Status: Raw value used (no standardisation), need to logically replace values for EUCTR trials
 
 `Primary_sponsor`
 - Desc: 
