@@ -122,7 +122,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `study_type`
 - Desc: Study type
-- Format: `[List of all possible values and their mapping to standardised values](https://ecrineu-my.sharepoint.com/:x:/g/personal/leopold_cudilla_ecrin_org/EbBaUXKA2K1Ktx3lrUP2y60BgKTNoLksMvcagHq_wjIv7Q?e=4cZ8DK)`
+- Format: [List of all possible values and their mapping to standardised values](https://ecrineu-my.sharepoint.com/:x:/g/personal/leopold_cudilla_ecrin_org/EbBaUXKA2K1Ktx3lrUP2y60BgKTNoLksMvcagHq_wjIv7Q?e=4cZ8DK)
 - Status: Fully parsed and used
 
 `study_design`
