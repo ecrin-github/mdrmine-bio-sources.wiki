@@ -126,14 +126,14 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Fully parsed and used
 
 `study_design`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of study features
+- Format: Whitespace separated feature type + value list, e.g. `Allocation: Randomized. Intervention model: Parallel Assignment. Primary purpose: Treatment. Masking: Double (Participant, Investigator).`. Can also be less structured/free text? To check
+- Status: Partially parsed (only for interventional studies) and used
 
 `phase`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study phase(s)
+- Format: Text with varying structure
+- Status: Pretty much fully parsed and used
 
 `Date_registration`
 - Desc: 
