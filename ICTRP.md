@@ -42,7 +42,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `SecondaryIDs`
 - Desc: List of various secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
-- Format: Semi-colon separated list (e.g. `001621-H;10001621`), single value without semi-colons or NULL
+- Format: Semicolon-separated list (e.g. `001621-H;10001621`), single value without semicolons or NULL
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
@@ -62,13 +62,13 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `Public_Contact_Firstname`
 - Desc: List of public contact persons (first names) or organisations
-- Format: Semi-colon separated list of first names of people, or organisation names, possibly other values as contact fields are messy, should match number of items (even empty) in `Public_Contact_Lastname` but does not always do
-- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
+- Format: Semicolon-separated list of first names of people, or organisation names, possibly other values as contact fields are messy, should match number of items (even empty) in `Public_Contact_Lastname` but does not always do
+- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
 
 `Public_Contact_Lastname`
 - Desc: List of public contact persons or organisations
-- Format: Semi-colon separated list of last names of people if `Public_Contact_Firstname` was set, otherwise full names of people (sometimes with trailing title), or organisation names, should match number of items (even empty) in `Public_Contact_Firstname` but does not always do
-- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
+- Format: Semicolon-separated list of last names of people if `Public_Contact_Firstname` was set, otherwise full names of people (sometimes with trailing title), or organisation names, should match number of items (even empty) in `Public_Contact_Firstname` but does not always do
+- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
 
 `Public_Contact_Address`
 - Desc: 
@@ -87,18 +87,18 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `Public_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of public contact people
-- Format: Semi-colon separated list of organisation names, does not necessarily match the number of items of the previous public contact fields
-- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class)
+- Format: Semicolon-separated list of organisation names, does not necessarily match the number of items of the previous public contact fields
+- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class), no CV link
 
 `Scientific_Contact_Firstname`
 - Desc: List of scientific contact persons (first names) or organisations
 - Format: See `Public_Contact_Firstname`
-- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
+- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
 
 `Scientific_Contact_Lastname`
 - Desc: List of scientific contact persons or organisations
 - Format: See `Public_Contact_Lastname`
-- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
+- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
 
 `Scientific_Contact_Address`
 - Desc: 
@@ -118,7 +118,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Scientific_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of scientific contact people
 - Format: See 'Public_Contact_Affiliation`
-- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class)
+- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class), no CV link
 
 `study_type`
 - Desc: Study type
@@ -158,22 +158,22 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Primary_sponsor`
 - Desc: Trial primary sponsor
 - Format: Free text of organisation/person name
-- Status: Partially parsed (not differentiating orgs from persons)
+- Status: Partially parsed (not differentiating orgs from persons + no CV link)
 
 `Secondary_sponsors`
 - Desc: Trial secondary sponsor(s)
-- Format: Free text of organisation/person name, can be a semi-colon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
-- Status: Partially parsed (not differentiating orgs from persons + not separating list items)
+- Format: Free text of organisation/person name, can be a semicolon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
+- Status: Partially parsed (not differentiating orgs from persons + not separating list items + no CV link)
 
 `Source_Support`
 - Desc: Scientific support organisation
 - Format: Type/source of funding (e.g. `Self-funded` or `Korea Health Industry Development Institute`), can also be `Please refer to primary and secondary sponsors`
-- Status: 
+- Status: Partially parsed (creating a `StudyOrganisation` object which is not so appropriate)
 
 `Countries`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of trial countries
+- Format: Semicolon-separated list of country names
+- Status: Partially parsed (no CV reference and no standardisation of country name)
 
 `Conditions`
 - Desc: 
