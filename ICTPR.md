@@ -102,4 +102,252 @@ Ethics_Contact_Phone
 Ethics_Contact_Email
 </pre>
 
+---------------------------------------------------
 
+## List of data fields with description, info on data type/structure, and current parsing status
+
+`Last_update`
+- Desc: 
+- Data: 
+- Status: 
+`SecondaryIDs`
+- Desc: 
+- Data: 
+- Status: 
+`public_title`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_title`
+- Desc: 
+- Data: 
+- Status: 
+`url`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Firstname`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Lastname`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Address`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Email`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Tel`
+- Desc: 
+- Data: 
+- Status: 
+`Public_Contact_Affiliation`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Firstname`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Lastname`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Address`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Email`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Tel`
+- Desc: 
+- Data: 
+- Status: 
+`Scientific_Contact_Affiliation`
+- Desc: 
+- Data: 
+- Status: 
+`study_type`
+- Desc: 
+- Data: 
+- Status: 
+`study_design`
+- Desc: 
+- Data: 
+- Status: 
+`phase`
+- Desc: 
+- Data: 
+- Status: 
+`Date_registration`
+- Desc: 
+- Data: 
+- Status: 
+`Date_enrollement`
+- Desc: 
+- Data: 
+- Status: 
+`Target_size`
+- Desc: 
+- Data: 
+- Status: 
+`Recruitment_status`
+- Desc: 
+- Data: 
+- Status: 
+`Primary_sponsor`
+- Desc: 
+- Data: 
+- Status: 
+`Secondary_sponsors`
+- Desc: 
+- Data: 
+- Status: 
+`Source_Support`
+- Desc: 
+- Data: 
+- Status: 
+`Countries`
+- Desc: 
+- Data: 
+- Status: 
+`Conditions`
+- Desc: 
+- Data: 
+- Status: 
+`Interventions`
+- Desc: 
+- Data: 
+- Status: 
+`Agemin`
+- Desc: 
+- Data: 
+- Status: 
+`Agemax`
+- Desc: 
+- Data: 
+- Status: 
+`Gender`
+- Desc: 
+- Data: 
+- Status: 
+`Inclusion_Criteria`
+- Desc: 
+- Data: 
+- Status: 
+`Exclusion_Criteria`
+- Desc: 
+- Data: 
+- Status: 
+`Primary_Outcome`
+- Desc: 
+- Data: 
+- Status: 
+`Secondary_Outcomes`
+- Desc: 
+- Data: 
+- Status: 
+`Bridging_flag`
+- Desc: 
+- Data: 
+- Status: 
+`Bridged_type`
+- Desc: 
+- Data: 
+- Status: 
+`Childs`
+- Desc: 
+- Data: 
+- Status: 
+`type_enrolment`
+- Desc: 
+- Data: 
+- Status: 
+`Retrospective_flag`
+- Desc: 
+- Data: 
+- Status: 
+`results_actual_enrollment`
+- Desc: 
+- Data: 
+- Status: 
+`results_url_link`
+- Desc: 
+- Data: 
+- Status: 
+`results_summary`
+- Desc: 
+- Data: 
+- Status: 
+`results_date_posted`
+- Desc: 
+- Data: 
+- Status: 
+`results_date_first_publication`
+- Desc: 
+- Data: 
+- Status: 
+`results_baseline_char`
+- Desc: 
+- Data: 
+- Status: 
+`results_participant_flow`
+- Desc: 
+- Data: 
+- Status: 
+`results_adverse_events`
+- Desc: 
+- Data: 
+- Status: 
+`results_outcome_measures`
+- Desc: 
+- Data: 
+- Status: 
+`results_url_protocol`
+- Desc: 
+- Data: 
+- Status: 
+`results_IPD_plan`
+- Desc: 
+- Data: 
+- Status: 
+`results_IPD_description`
+- Desc: 
+- Data: 
+- Status: 
+`results_date_completed`
+- Desc: 
+- Data: 
+- Status: 
+`results_yes_no`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Status`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Approval_Date`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Contact_Name`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Contact_Address`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Contact_Phone`
+- Desc: 
+- Data: 
+- Status: 
+`Ethics_Contact_Email`
