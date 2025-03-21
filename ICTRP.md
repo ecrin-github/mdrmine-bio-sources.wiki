@@ -56,34 +56,34 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Fully parsed and used
 
 `url`
-- Desc: url to trial registry page
+- Desc: URL of trial registry page
 - Format: https://clinicaltrials.gov/ct2/show/NCT06032923, https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058509, etc.
 - Status: Fully parsed and used
 
 `Public_Contact_Firstname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of public contact persons (first names) or organisations
+- Format: Semi-colon separated list of first names of people, or organisation names, possibly other values as contact fields are messy, should match number of items (even empty) in `Public_Contact_Lastname` but does not always do
+- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
 
 `Public_Contact_Lastname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of public contact persons or organisations
+- Format: Semi-colon separated list of last names of people if `Public_Contact_Firstname` was set, otherwise full names of people (sometimes with trailing title), or organisation names, should match number of items (even empty) in `Public_Contact_Firstname` but does not always do
+- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
 
 `Public_Contact_Address`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Public_Contact_Email`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Public_Contact_Tel`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Public_Contact_Affiliation`
 - Desc: 
@@ -103,17 +103,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Scientific_Contact_Address`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Scientific_Contact_Email`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Scientific_Contact_Tel`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Scientific_Contact_Affiliation`
 - Desc: 
