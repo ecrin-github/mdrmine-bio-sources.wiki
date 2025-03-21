@@ -86,19 +86,19 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Unused (not in our model)
 
 `Public_Contact_Affiliation`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of affiliations (organisations) of public contact people
+- Format: Semi-colon separated list of organisation names, does not necessarily match the number of items of the previous public contact fields
+- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class)
 
 `Scientific_Contact_Firstname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of scientific contact persons (first names) or organisations
+- Format: See `Public_Contact_Firstname`
+- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
 
 `Scientific_Contact_Lastname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of scientific contact persons or organisations
+- Format: See `Public_Contact_Lastname`
+- Status: Partially parsed and used, not differentiating orgs from persons, hard field to parse properly
 
 `Scientific_Contact_Address`
 - Desc: 
@@ -116,9 +116,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Unused (not in our model)
 
 `Scientific_Contact_Affiliation`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of affiliations (organisations) of scientific contact people
+- Format: See 'Public_Contact_Affiliation`
+- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class)
 
 `study_type`
 - Desc: 
