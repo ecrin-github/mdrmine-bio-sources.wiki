@@ -158,27 +158,27 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Primary_sponsor`
 - Desc: Trial primary sponsor
 - Format: Free text of organisation/person name
-- Status: Partially parsed (not differentiating orgs from persons + no CV link)
+- Status: Partially parsed and used (not differentiating orgs from persons + no CV link)
 
 `Secondary_sponsors`
 - Desc: Trial secondary sponsor(s)
 - Format: Free text of organisation/person name, can be a semicolon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
-- Status: Partially parsed (not differentiating orgs from persons + not separating list items + no CV link)
+- Status: Partially parsed and used (not differentiating orgs from persons + not separating list items + no CV link)
 
 `Source_Support`
 - Desc: Scientific support organisation
 - Format: Type/source of funding (e.g. `Self-funded` or `Korea Health Industry Development Institute`), can also be `Please refer to primary and secondary sponsors`
-- Status: Partially parsed (creating a `StudyOrganisation` object which is not so appropriate)
+- Status: Partially parsed and used (creating a `StudyOrganisation` object which is not so appropriate)
 
 `Countries`
 - Desc: List of study countries
 - Format: Semicolon-separated list of country names
-- Status: Partially parsed (no CV reference and no standardisation of country name)
+- Status: Partially parsed and used (no CV reference and no standardisation of country name)
 
 `Conditions`
 - Desc: List of study conditions
 - Format: Semicolon-separated list of condition names
-- Status: Partially parsed, no CV link/standardisation
+- Status: Partially parsed and used, no CV link/standardisation
 
 `Interventions`
 - Desc: Description of study interventions
