@@ -156,18 +156,18 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Raw value used (no standardisation), need to logically replace values for EUCTR trials
 
 `Primary_sponsor`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial primary sponsor
+- Format: Free text of organisation/person name
+- Status: Partially parsed (not differentiating orgs from persons)
 
 `Secondary_sponsors`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary sponsor(s)
+- Format: Free text of organisation/person name, can be a semi-colon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
+- Status: Partially parsed (not differentiating orgs from persons + not separating list items)
 
 `Source_Support`
-- Desc: 
-- Format: 
+- Desc: Scientific support organisation
+- Format: Type/source of funding (e.g. `Self-funded` or `Korea Health Industry Development Institute`), can also be `Please refer to primary and secondary sponsors`
 - Status: 
 
 `Countries`
