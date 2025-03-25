@@ -98,9 +98,9 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Partially parsed and used, no matching with MedDRA or other medical terms CV
 
 `Therapeutic area`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study topics
+- Format: List of topics (MeSH Tree codes and labels) `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`
+- Status: Partially parsed and used, no matching with MeSH tree codes
 
 `Trial phase`
 - Desc: 
