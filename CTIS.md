@@ -50,22 +50,22 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 `Protocol code`
 - Desc: Sponsor protocol code
 - Format: some ID or acronym (e.g. `BRONCHIPHARMA I`)
-- Status: Fully parsed (raw value) and used for protocol DO `ObjectIndentifier`
+- Status: Fully parsed (raw value) and used for protocol DO `ObjectIdentifier`
 
 `Title of the trial`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study title (scientific title?)
+- Format: Free text
+- Status: Fully parsed and used as display and scientific title
 
 `Overall trial status`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Global trial status
+- Format: Free text from a limited list of possible values
+- Status: Partially parsed (no normalisation of values) and used
 
 `Location(s) and recruitment status`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study countries and their status
+- Format: Comma-separated tuples of format `country:status`
+- Status: Partially parsed and used (no link to CV countries)
 
 `Age group`
 - Desc: 
