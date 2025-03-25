@@ -251,14 +251,14 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused, could be used to add a `StudyFeature`**
 
 `results_actual_enrollment`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Actual enrolment (for whole trial)
+- Format: Number, most of the time (can be separated in phases)
+- Status: Almost fully parsed and used (need to handle non-number cases)
 
 `results_url_link`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to registry trial/results page
+- Format: URL
+- Status: Partially parsed and used (not filtering out all placeholders/links to trial summary)
 
 `results_summary`
 - Desc: 
