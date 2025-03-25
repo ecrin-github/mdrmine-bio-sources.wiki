@@ -321,17 +321,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused**
 
 `Ethics_Status`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of ethics approval status (for each country)
+- Format: Semicolon-separated list of statuses, can also be a free text with various study links (protocol, results, publications, etc.).
+- Status: **Unused, could be used for `StudyCountry`?**
 
 `Ethics_Approval_Date`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Ethics decision date
+- Format: Single date or semicolon-separated list of dates of format `Apr 27 2023 12:00AM`
+- Status: **Unused, needs to be parsed to set `StudyCountry.ethicsCommitteeDecisionDate`**
 
 `Ethics_Contact_Name`
-- Desc: 
+- Desc: Duplicate of `Ethics_Contact_Email`
 - Format: 
 - Status: 
 
@@ -346,6 +346,6 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Unused (not in our model)
 
 `Ethics_Contact_Email`
-- Desc: 
-- Format: 
+- Desc: Email of ethics committee
+- Format: Email or semicolon-separated list of emails
 - Status: Unused (not in our model)
