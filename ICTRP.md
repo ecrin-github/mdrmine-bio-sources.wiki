@@ -187,28 +187,28 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `Agemin`
 - Desc: Minimum age inclusion criteria
-- Format: Mostly `{value} {unit}` (e.g. `18 years`)
+- Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
 - Status: Almost fully or fully parsed and used
 
 `Agemax`
-- Desc: Maximum age exclusion criteria
-- Format: Mostly `{value} {unit}` (e.g. `18 years`)
+- Desc: Maximum age inclusion criteria
+- Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
 - Status: Almost fully or fully parsed and used
 
 `Gender`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Gender inclusion criteria
+- Format: Text from a limited list of possible values
+- Status: Almost fully or fully parsed and used
 
 `Inclusion_Criteria`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Inclusion criteria list/description, can contain age IC for example (even if `Agemin` or `Agemax` are empty)
+- Format: Free text
+- Status: Rudimentary formatting to set `Study.iec` field, could extract info from the text
 
 `Exclusion_Criteria`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Exclusion criteria list/description
+- Format: Free text
+- Status: Rudimentary formatting to set `Study.iec` field, could extract info from the text
 
 `Primary_Outcome`
 - Desc: 
