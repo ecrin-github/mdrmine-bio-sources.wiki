@@ -223,7 +223,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Secondary_Outcomes`
 - Desc: Study secondary outcomes
 - Format: Free text
-- Status: Parsed (raw value along with `results_adverse_events` to set `Study.secondaryOutcomes`)
+- Status: Parsed and used (raw value along with `results_adverse_events` to set `Study.secondaryOutcomes`)
 
 `Bridging_flag`
 - Desc: Bridging/bridged study ID?
@@ -276,24 +276,24 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused**
 
 `results_baseline_char`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study baseline characteristics results
+- Format: Free text, sometimes only listing the baseline characteristics (no results)
+- Status: **Unused, could be used to create an `ObjectDescription` item to add to the results DO**
 
 `results_participant_flow`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study participation dropout/follow-up (flow)
+- Format: Free text
+- Status: **Unused, could be added to `Study.briefDescription` or to create an `ObjectDescription` item to add to the results DO**
 
 `results_adverse_events`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study adverse events results
+- Format: Free text
+- Status: Parsed (raw value along with `Secondary_Outcomes` to set `Study.secondaryOutcomes`)
 
 `results_outcome_measures`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study outcome measures
+- Format: Free text
+- Status: **Unused, could be added to primary/secondary outcomes or used to create an `ObjectDescription` item to add to the results DO**
 
 `results_url_protocol`
 - Desc: 
