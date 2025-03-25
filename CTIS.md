@@ -48,9 +48,9 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Fully parsed and used
 
 `Protocol code`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Sponsor protocol code
+- Format: some ID or acronym (e.g. `BRONCHIPHARMA I`)
+- Status: Fully parsed (raw value) and used for protocol DO `ObjectIndentifier`
 
 `Title of the trial`
 - Desc: 
