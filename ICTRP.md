@@ -271,9 +271,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: 
 
 `results_date_first_publication`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date of results first publication?
+- Format: ISO date (e.g. `2020-09-13`)
+- Status: **Unused**
 
 `results_baseline_char`
 - Desc: 
