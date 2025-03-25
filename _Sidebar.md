@@ -5,7 +5,7 @@
          - [summary](./EU_CTR-summary-entry)
          - [full entry](./EU_CTR-full-entry)
 
-- # WHO ([ICTPR](./ICTPR))
+- # WHO ([ICTRP](./ICTRP))
   - [x] [ANZ CTR](./ANZ-CTR)
   - [ ] [ReBec](./ReBec)
   - [ ] [ChiCTR](./ChiCTR)
