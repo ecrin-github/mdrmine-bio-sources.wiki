@@ -65,22 +65,22 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 `Location(s) and recruitment status`
 - Desc: Study countries and their status
 - Format: Comma-separated tuples of format `country:status`
-- Status: Partially parsed and used (no link to CV countries)
+- Status: Partially parsed and used, no link to CV countries
 
 `Age group`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: "General" age ranges inclusion criteria
+- Format: Comma-separated range text from a limited list of possible ranges (e.g. `0-17 years, 18-64 years`)
+- Status: Partially parsed and used with `Age range secondary identifier` and but partially used, no support in model for discontinuous age ranges
 
 `Age range secondary identifier`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: More precise age ranges inclusion criteria
+- Format: Comma-separated range text from a limited list of possible ranges (e.g. `2-5 years, 6-11 years`)
+- Status: Partially parsed and used with `Age group`, no support in model for discontinuous age ranges
 
 `Gender`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Gender inclusion criteria
+- Format: Either `Female`, `Male`, or `Female, Male`
+- Status: Fully parsed and used
 
 `Number of participants enrolled`
 - Desc: 
