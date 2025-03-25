@@ -33,7 +33,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 ---------------------------------------------------
 
-## List of data fields with description, info on data type/structure, and current parsing status (last update 21/03/2025)
+## List of data fields with description, info on data type/structure, and current parsing status
+
+`TrialID`
+- Desc: Main trial ID
+- Format: Registry ID
+- Status: Parsed and used, country code suffix removed for EUCTR trials
 
 `Last_update`
 - Desc: Date of last update to the trial data
@@ -221,24 +226,24 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Parsed (raw value along with `results_adverse_events` to set `Study.secondaryOutcomes`)
 
 `Bridging_flag`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Bridging/bridged study ID?
+- Format: Trial ID
+- Status: **Unused, should be used for Relationships**
 
 `Bridged_type`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Relationship to `Bridging_flag` study
+- Format: `parent` or `child`
+- Status: **Unused, should be used for Relationships**
 
 `Childs`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Unclear what the difference with `Bridging_flag` is, bridging/bridged study IDs?
+- Format: Semicolon-separated list of study IDs, can a single value or empty
+- Status: **Unused, should be used for Relationships**
 
 `type_enrolment`
 - Desc: 
 - Format: 
-- Status: 
+- Status: Unused
 
 `Retrospective_flag`
 - Desc: 
