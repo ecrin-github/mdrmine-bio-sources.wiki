@@ -93,9 +93,9 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Unused
 
 `Medical conditions`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study conditions
+- Format: Name of medical condition
+- Status: Partially parsed and used, no matching with MedDRA or other medical terms CV
 
 `Therapeutic area`
 - Desc: 
