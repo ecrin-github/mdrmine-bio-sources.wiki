@@ -246,9 +246,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused**
 
 `Retrospective_flag`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Indicates if a study is a retrospective, however retrospective studies seem to be mostly of study type `interventional`
+- Format: `1` or `NULL`
+- Status: **Unused, could be used to add a `StudyFeature`**
 
 `results_actual_enrollment`
 - Desc: 
