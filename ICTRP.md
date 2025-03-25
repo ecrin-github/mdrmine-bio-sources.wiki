@@ -186,14 +186,14 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Parsed (raw value to interventions field of `Study` class), could be used to create `StudyTopic` items
 
 `Agemin`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Minimum age inclusion criteria
+- Format: Mostly `{value} {unit}` (e.g. `18 years`)
+- Status: Almost fully or fully parsed and used
 
 `Agemax`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Maximum age exclusion criteria
+- Format: Mostly `{value} {unit}` (e.g. `18 years`)
+- Status: Almost fully or fully parsed and used
 
 `Gender`
 - Desc: 
