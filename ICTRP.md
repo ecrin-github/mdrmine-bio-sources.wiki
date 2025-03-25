@@ -241,9 +241,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused, should be used for Relationships**
 
 `type_enrolment`
-- Desc: 
-- Format: 
-- Status: Unused
+- Desc: Enrolment status
+- Format: Either `actual` (usually when study status is `recruiting`), `anticipated` (usually when study status is `pending`), or `date trial authorised`
+- Status: **Unused**
 
 `Retrospective_flag`
 - Desc: 
