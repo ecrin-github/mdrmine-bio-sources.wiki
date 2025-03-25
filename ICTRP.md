@@ -261,14 +261,14 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Partially parsed and used (not filtering out all placeholders/links to trial summary)
 
 `results_summary`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study results summary
+- Format: Free text
+- Status: **Unused, should be used to create an `ObjectDescription` item to add to the results DO**
 
 `results_date_posted`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date when the results were posted (made available)
+- Format: Varying date formats
+- Status: Fully parsed and used
 
 `results_date_first_publication`
 - Desc: Date of results first publication?
