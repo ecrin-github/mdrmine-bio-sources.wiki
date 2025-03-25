@@ -83,14 +83,14 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Fully parsed and used
 
 `Number of participants enrolled`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Global trial planned enrolment
+- Format: Number
+- Status: Fully parsed and used
 
 `Trial region`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Indicates if trial takes place only in EEA countries or also in non-EEA countries
+- Format: `EEA only` or `In both EEA and non-EEA`
+- Status: Unused
 
 `Medical conditions`
 - Desc: 
