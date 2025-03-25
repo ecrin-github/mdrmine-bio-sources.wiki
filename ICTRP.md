@@ -333,7 +333,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Ethics_Contact_Name`
 - Desc: Duplicate of `Ethics_Contact_Email`
 - Format: 
-- Status: 
+- Status: Unused (not in our model)
 
 `Ethics_Contact_Address`
 - Desc: Name of ethics committee
