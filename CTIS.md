@@ -38,3 +38,126 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 
 ### TODO: check if all fields are needed (and eventually order them?)
 
+---------------------------------------------------
+
+## List of data fields with description, info on data type/structure, and current parsing status
+
+`Trial number`
+- Desc: CTIS trial ID
+- Format: `2023-504518-31-00`
+- Status: Fully parsed and used
+
+`Protocol code`
+- Desc: 
+- Format: 
+- Status: 
+
+`Title of the trial`
+- Desc: 
+- Format: 
+- Status: 
+
+`Overall trial status`
+- Desc: 
+- Format: 
+- Status: 
+
+`Location(s) and recruitment status`
+- Desc: 
+- Format: 
+- Status: 
+
+`Age group`
+- Desc: 
+- Format: 
+- Status: 
+
+`Age range secondary identifier`
+- Desc: 
+- Format: 
+- Status: 
+
+`Gender`
+- Desc: 
+- Format: 
+- Status: 
+
+`Number of participants enrolled`
+- Desc: 
+- Format: 
+- Status: 
+
+`Trial region`
+- Desc: 
+- Format: 
+- Status: 
+
+`Medical conditions`
+- Desc: 
+- Format: 
+- Status: 
+
+`Therapeutic area`
+- Desc: 
+- Format: 
+- Status: 
+
+`Trial phase`
+- Desc: 
+- Format: 
+- Status: 
+
+`Product`
+- Desc: 
+- Format: 
+- Status: 
+
+`Primary endpoint`
+- Desc: 
+- Format: 
+- Status: 
+
+`Secondary endpoints`
+- Desc: 
+- Format: 
+- Status: 
+
+`Decision date`
+- Desc: 
+- Format: 
+- Status: 
+
+`Start date`
+- Desc: 
+- Format: 
+- Status: 
+
+`End date`
+- Desc: 
+- Format: 
+- Status: 
+
+`Global end of the trial`
+- Desc: 
+- Format: 
+- Status: 
+
+`Trial results`
+- Desc: 
+- Format: 
+- Status: 
+
+`Sponsor/Co-Sponsors`
+- Desc: 
+- Format: 
+- Status: 
+
+`Sponsor type`
+- Desc: 
+- Format: 
+- Status: 
+
+`Last updated`
+- Desc: 
+- Format: 
+- Status: 
