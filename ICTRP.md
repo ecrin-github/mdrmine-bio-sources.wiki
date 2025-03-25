@@ -183,7 +183,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Interventions`
 - Desc: Description of study interventions
 - Format: Free text
-- Status: Parsed (raw value to interventions field of `Study` class), could be used to create `StudyTopic` items
+- Status: Parsed (raw value to `Study.interventions` field), could be used to create `StudyTopic` items
 
 `Agemin`
 - Desc: Minimum age inclusion criteria
@@ -211,14 +211,14 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Rudimentary formatting to set `Study.iec` field, could extract info from the text
 
 `Primary_Outcome`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study primary outcome
+- Format: Free text
+- Status: Parsed (raw value to `Study.primaryOutcome` field)
 
 `Secondary_Outcomes`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study secondary outcomes
+- Format: Free text
+- Status: Parsed (raw value along with `results_adverse_events` to set `Study.secondaryOutcomes`)
 
 `Bridging_flag`
 - Desc: 
