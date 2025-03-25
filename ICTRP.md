@@ -296,29 +296,29 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: **Unused, could be added to primary/secondary outcomes or used to create an `ObjectDescription` item to add to the results DO**
 
 `results_url_protocol`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to the study protocol
+- Format: URL
+- Status: Partially parsed and used for the protocol DO (usually a link to study summary and not results specifically, which is not ideal)
 
 `results_IPD_plan`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Plan to share IPD or not
+- Format: Free text
+- Status: Parsed and used with some basic formatting to set `Study.dataSharingStatement` with `results_IPD_description`
 
 `results_IPD_description`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Reason to not share if no plan to share, otherwise access details/sharing plan details
+- Format: Free text
+- Status: Parsed and used with some basic formatting to set `Study.dataSharingStatement` with `results_IPD_plan`
 
 `results_date_completed`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date of the end of the trial? - "Date of the global end of the trial" for EUCTR trials
+- Format: Varying date formats
+- Status: **Partially parsed and used, could be used to set `Study.endDate` if appropriate**
 
 `results_yes_no`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Mandatory field for WHO trials?
+- Format: `yes` (9%) or empty value (91%)
+- Status: **Unused**
 
 `Ethics_Status`
 - Desc: 
