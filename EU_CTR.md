@@ -211,3 +211,43 @@ Therapeutic use (Phase IV): {yes/no}`
 - Desc: Study country
 - Format: Country/region name (e.g. `European Union`)
 - Status: See `countries`
+
+`health_condition_code`
+- Desc: 
+- Format: List of `health_condition_code.hc_code` fields
+- Status: 
+
+`health_condition_code.hc_code`
+- Desc: 
+- Format: 
+- Status: 
+
+`health_condition_keyword`
+- Desc: 
+- Format: List of `health_condition_keyword.hc_keyword` fields
+- Status: 
+
+`health_condition_keyword.hc_keyword`
+- Desc: 
+- Format: 
+- Status: 
+
+`intervention_code`
+- Desc: 
+- Format: List of `intervention_code.i_code` fields
+- Status: 
+
+`intervention_code.i_code`
+- Desc: 
+- Format: Always empty
+- Status: 
+
+`intervention_keyword`
+- Desc: 
+- Format: List of `intervention_keyword.i_keyword` fields
+- Status: 
+
+`intervention_keyword.i_keyword`
+- Desc: 
+- Format: Always empty
+- Status: 
