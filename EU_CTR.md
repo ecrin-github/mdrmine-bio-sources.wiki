@@ -121,8 +121,11 @@ is failing
 
 `main.phase`
 - Desc: Trial phase
-- Format: 
-- Status:
+- Format: Structured text `Human pharmacology (Phase I): {yes/no}
+Therapeutic exploratory (Phase II): {yes/no}
+Therapeutic confirmatory - (Phase III): {yes/no}
+Therapeutic use (Phase IV): {yes/no}`
+- Status: Almost fully or fully parsed
 
 `main.hc_freetext`
 - Desc: 
