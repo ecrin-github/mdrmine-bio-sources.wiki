@@ -65,34 +65,34 @@ is failing
 - Status: Fully parsed (raw value) and used
 
 `scientific_acronym`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial acronym (or short text)
+- Format: Short text or acronym
+- Status: Fully parsed (raw value) and used to set `Study.displayTitle` if `public_title` and `scientific_title` are empty
 
 `date_enrolment`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial start date
+- Format: `13/12/2004`
+- Status: Fully parsed and used
 
 `type_enrolment`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: `date_enrolment` type?
+- Format: Always `Date trial authorised`
+- Status: Unused
 
 `target_size`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Global trial planned enrolment
+- Format: Number (most of the time?)
+- Status: Almost fully parsed and used (need to handle non-number cases if they exist)
 
 `recruitment_status`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial recruitment status
+- Format: `Not Recruiting`, `Authorised-recruitment may be ongoing or finished`, or `NA`
+- Status: Parsed (raw value) and used for `Study.status`
 
 `url`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: EUCTR website search page result using Trial ID to search
+- Format: URL (e.g. `https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-000798-71`)
+- Status: Parsed (raw value) and used for study ID link
 
 `study_type`
 - Desc: 
