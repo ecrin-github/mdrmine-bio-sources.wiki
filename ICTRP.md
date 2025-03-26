@@ -52,12 +52,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `public_title`
 - Desc: Lay title or duplicate of `Scientific_title`
-- Format: Regular string
+- Format: Free text
 - Status: Fully parsed and used
 
 `Scientific_title`
 - Desc: Full title
-- Format: Regular string
+- Format: Free text
 - Status: Fully parsed and used
 
 `url`
