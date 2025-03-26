@@ -123,24 +123,24 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Parsed and used (raw value to `Study.secondaryOutcomes` field)
 
 `Decision date`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Ethics decision date
+- Format: `13/07/2023`
+- Status: Fully parsed and almost fully of fully used for the ethics approval notification DO + `ObjectDate`
 
 `Start date`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial start date
+- Format: `13/07/2023`
+- Status: Fully parsed and used
 
 `End date`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Last end date of all countries involved in the trial?
+- Format: `13/07/2023`
+- Status: Fully parsed and almost fully or fully used with `Global end of the trial` to set `Study.endDate`
 
 `Global end of the trial`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: "Official" global trial end date?
+- Format: `13/07/2023`
+- Status: Fully parsed and almost fully or fully used with `End date` to set `Study.endDate`
 
 `Trial results`
 - Desc: 
