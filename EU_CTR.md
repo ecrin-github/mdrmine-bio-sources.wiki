@@ -1,12 +1,12 @@
-this is the EMA database
+This is the EMA database
 
-it is being replaced by [CTIS](CTIS) for new registrations (all trials expected to continue after 30/01/2025).
+It is being replaced by [CTIS](CTIS) for new registrations (all trials expected to continue after 30/01/2025).
 
-data available at [https://www.clinicaltrialsregister.eu/ctr-search](https://www.clinicaltrialsregister.eu/ctr-search)
+Data available at [https://www.clinicaltrialsregister.eu/ctr-search](https://www.clinicaltrialsregister.eu/ctr-search)
 
-you can search without conditions and obtain summaries for all the trials (44233 at 02/12/2024), but you can download only one or selected trials, not the whole set.
+You can search without conditions and obtain summaries for all the trials (44233 at 02/12/2024), but you can download only one or selected trials, not the whole set.
 
-each trial is reachable via it eudraCT identifier: 
+Each trial is reachable via its eudraCT identifier: 
 * as pdf https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/zip/pdf/2008-006649-18/1
 
 * as html https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-006649-18/results
@@ -69,132 +69,142 @@ is failing
 - Format: Free text
 - Status: Fully parsed (raw value) and used
 
-`acronym`
+`main.acronym`
 - Desc: ?
 - Format: Always empty
 - Status: Unused
 
-`scientific_title`
+`main.scientific_title`
 - Desc: Full trial title
 - Format: Free text
 - Status: Fully parsed (raw value) and used
 
-`scientific_acronym`
+`main.scientific_acronym`
 - Desc: Trial acronym (or short text)
 - Format: Short text or acronym
 - Status: Fully parsed (raw value) and used to set `Study.displayTitle` if `public_title` and `scientific_title` are empty
 
-`date_enrolment`
+`main.date_enrolment`
 - Desc: Trial start date
 - Format: `13/12/2004`
 - Status: Fully parsed and used
 
-`type_enrolment`
+`main.type_enrolment`
 - Desc: `date_enrolment` type?
 - Format: Always `Date trial authorised`
 - Status: Unused
 
-`target_size`
+`main.target_size`
 - Desc: Global trial planned enrolment
 - Format: Number (most of the time?)
 - Status: Almost fully parsed and used (need to handle non-number cases if they exist)
 
-`recruitment_status`
+`main.recruitment_status`
 - Desc: Trial recruitment status
 - Format: `Not Recruiting`, `Authorised-recruitment may be ongoing or finished`, or `NA`
 - Status: Parsed (raw value) and used for `Study.status`
 
-`url`
+`main.url`
 - Desc: EUCTR website search page result using Trial ID to search
 - Format: URL (e.g. `https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-000798-71`)
 - Status: Parsed (raw value) and used for study ID link
 
-`study_type`
+`main.study_type`
 - Desc: Study type
 - Format: Always `Interventional clinical trial of medicinal product`, the EUCTR website says that the registry does not provide information on non-interventional clinical trials of medicines (observational studies on authorised medicines) and does not provide information on clinical trials for surgical procedures, medical devices or psychotherapeutic procedures
 - Status: Fully parsed and used
 
-`study_design`
+`main.study_design`
 - Desc: List of study features
 - Format: Newline-separated tuples of format `{Feature}:{Yes/No/Free text}`
 - Status: Partially parsed and used, parsing some of the features that exist in the current MDR CV
 
-`phase`
+`main.phase`
 - Desc: Trial phase
 - Format: 
 - Status:
 
-`hc_freetext`
+`main.hc_freetext`
 - Desc: 
 - Format: 
 - Status: 
 
-`i_freetext`
+`main.i_freetext`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_actual_enrolment`
+`main.results_actual_enrolment`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_date_completed`
+`main.results_date_completed`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_url_link`
+`main.results_url_link`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_summary`
+`main.results_summary`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_date_posted`
+`main.results_date_posted`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_date_first_publication`
+`main.results_date_first_publication`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_baseline_char`
+`main.results_baseline_char`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_participant_flow`
+`main.results_participant_flow`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_adverse_events`
+`main.results_adverse_events`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_outcome_measures`
+`main.results_outcome_measures`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_url_protocol`
+`main.results_url_protocol`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_IPD_plan`
+`main.results_IPD_plan`
 - Desc: 
 - Format: 
 - Status: 
 
-`results_IPD_description`
+`main.results_IPD_description`
 - Desc: 
 - Format: 
 - Status: 
+
+`countries`
+- Desc: Study countries
+- Format: List of `countries.country2` fields
+- Status: Partially parsed, no normalisation of country names/link to CV countries
+
+`countries.country2`
+- Desc: Study country
+- Format: Country/region name (e.g. `European Union`)
+- Status: See `countries`
