@@ -108,19 +108,19 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Almost fully or fully parsed and used
 
 `Product`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of products
+- Format: Semi-structured text likely of format `{product name}, {description},{product name}, {description}`
+- Status: Partially parsed and used to set `Study.interventions` and create `Topic` items, no link to CV
 
 `Primary endpoint`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study primary outcome
+- Format: Free text
+- Status: Parsed and used (raw value to `Study.primaryOutcome` field)
 
 `Secondary endpoints`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study secondary outcomes
+- Format: Free text
+- Status: Parsed and used (raw value to `Study.secondaryOutcomes` field)
 
 `Decision date`
 - Desc: 
