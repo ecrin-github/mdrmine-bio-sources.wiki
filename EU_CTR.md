@@ -35,9 +35,9 @@ is failing
 ## List of data fields with description, info on data type/structure, and current parsing status
 
 `trial_id`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: EUCTR Trial ID
+- Format: `2004-000612-54-SE`, the last two letter correspond to the ISO country code, multiple trials may have the same ID with different country suffixes
+- Status: Fully parsed and used, with one study per "base" trial ID (without country suffix)
 
 `reg_name`
 - Desc: 
