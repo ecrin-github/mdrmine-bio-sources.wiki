@@ -29,3 +29,152 @@ problem: this id
 is failing 
 
 `https://www.clinicaltrialsregister.eu/ctr-search/rest/download/trial/2006-000428-15-FI/GB`
+
+---------------------------------------------------
+
+## List of data fields with description, info on data type/structure, and current parsing status
+
+`trial_id`
+- Desc: 
+- Format: 
+- Status: 
+
+`reg_name`
+- Desc: 
+- Format: 
+- Status: 
+
+`date_registration`
+- Desc: 
+- Format: 
+- Status: 
+
+`primary_sponsor`
+- Desc: 
+- Format: 
+- Status: 
+
+`public_title`
+- Desc: 
+- Format: 
+- Status: 
+
+`scientific_title`
+- Desc: 
+- Format: 
+- Status: 
+
+`scientific_acronym`
+- Desc: 
+- Format: 
+- Status: 
+
+`date_enrolment`
+- Desc: 
+- Format: 
+- Status: 
+
+`type_enrolment`
+- Desc: 
+- Format: 
+- Status: 
+
+`target_size`
+- Desc: 
+- Format: 
+- Status: 
+
+`recruitment_status`
+- Desc: 
+- Format: 
+- Status: 
+
+`url`
+- Desc: 
+- Format: 
+- Status: 
+
+`study_type`
+- Desc: 
+- Format: 
+- Status: 
+
+`study_design`
+- Desc: 
+- Format: 
+- Status: 
+
+`hc_freetext`
+- Desc: 
+- Format: 
+- Status: 
+
+`i_freetext`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_actual_enrolment`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_date_completed`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_url_link`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_summary`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_date_posted`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_date_first_publication`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_baseline_char`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_participant_flow`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_adverse_events`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_outcome_measures`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_url_protocol`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_IPD_plan`
+- Desc: 
+- Format: 
+- Status: 
+
+`results_IPD_description`
+- Desc: 
+- Format: 
+- Status: 
