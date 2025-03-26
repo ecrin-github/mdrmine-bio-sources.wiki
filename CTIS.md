@@ -5,8 +5,9 @@
 
 1.  Download them as csv. 
 
-
 on 02/12/2024 there are 7816 records.
+
+Note: this is a "limited" export of the data: when viewing an individual record on the website you have access to much more info, but there is no way to get this data as of 26/03/2025.
 
 ### header for the csv file
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -110,12 +111,12 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 `Product`
 - Desc: List of products
 - Format: Semi-structured text likely of format `{product name}, {description},{product name}, {description}`
-- Status: Partially parsed and used to set `Study.interventions` and create `Topic` items, no link to CV
+- Status: Partially parsed and used to set `Study.interventions`, construct `Study.briefDescription`, and create `Topic` items, no link to CV
 
 `Primary endpoint`
 - Desc: Study primary outcome
 - Format: Free text
-- Status: Parsed and used (raw value to `Study.primaryOutcome` field)
+- Status: Parsed and used (raw value to `Study.primaryOutcome` field and used to construct `Study.briefDescription`)
 
 `Secondary endpoints`
 - Desc: Study secondary outcomes
@@ -143,21 +144,21 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Fully parsed and almost fully or fully used with `End date` to set `Study.endDate`
 
 `Trial results`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Same field as `results_yes_no` in WHO data, unclear what this indicates
+- Format: `Yes` or `No` (majority of no)
+- Status: **Unused**
 
 `Sponsor/Co-Sponsors`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial sponsors
+- Format: Comma(+space)-separated list of sponsor names
+- Status: Partially parsed and used, no link to CV (ROR)
 
 `Sponsor type`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Type of sponsor organisation
+- Format: Comma(+space)-separated list of sponsor types from a limited list of possible values (e.g. `Pharmaceutical company`, `Hospital/Clinic/Other health care facility`, etc.)
+- Status: Partially parsed and used, no normalisation
 
 `Last updated`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date of trial data last update
+- Format: `13/07/2023`
+- Status: Fully parsed and used for registry entry DO updated `ObjectDate`
