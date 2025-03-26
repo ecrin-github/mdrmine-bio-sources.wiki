@@ -128,13 +128,13 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Almost fully or fully parsed
 
 `main.hc_freetext`
-- Desc: 
-- Format: 
+- Desc: Trial health condition
+- Format: Name of health condition (Free text)
 - Status: 
 
 `main.i_freetext`
-- Desc: 
-- Format: 
+- Desc: Trial product(s)
+- Format: Newline-separated tuples of format `{field}: {value}`
 - Status: 
 
 `main.results_actual_enrolment`
