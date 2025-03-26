@@ -40,29 +40,29 @@ is failing
 - Status: Fully parsed and used, with one study per "base" trial ID (without country suffix)
 
 `reg_name`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Name of registry
+- Format: Always `EUCTR`
+- Status: Unused
 
 `date_registration`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Date on which this record was first entered in the EudraCT database
+- Format: `13/12/2004`
+- Status: Fully parsed and used for registry entry DO creation date and as date to update info for trials with same ID but different suffixes
 
 `primary_sponsor`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Primary trial sponsor
+- Format: Sponsor name
+- Status: Partially parsed and used, no link to CV (ROR)
 
 `public_title`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Lay trial title
+- Format: Free text
+- Status: Fully parsed (raw value) and used
 
 `scientific_title`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Full trial title
+- Format: Free text
+- Status: Fully parsed (raw value) and used
 
 `scientific_acronym`
 - Desc: 
