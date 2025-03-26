@@ -53,12 +53,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `public_title`
 - Desc: Lay title or duplicate of `Scientific_title`
 - Format: Free text
-- Status: Fully parsed and used
+- Status: Fully parsed (raw value) and used
 
 `Scientific_title`
 - Desc: Full title
 - Format: Free text
-- Status: Fully parsed and used
+- Status: Fully parsed (raw value) and used
 
 `url`
 - Desc: URL of trial registry page
