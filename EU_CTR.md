@@ -95,9 +95,9 @@ is failing
 - Status: Parsed (raw value) and used for study ID link
 
 `study_type`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study type
+- Format: Always `Interventional clinical trial of medicinal product`, the EUCTR website says that the registry does not provide information on non-interventional clinical trials of medicines (observational studies on authorised medicines) and does not provide information on clinical trials for surgical procedures, medical devices or psychotherapeutic procedures
+- Status: Fully parsed and used
 
 `study_design`
 - Desc: 
