@@ -99,13 +99,13 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 
 `Therapeutic area`
 - Desc: Study topics
-- Format: List of topics (MeSH Tree codes and labels) `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`
+- Format: List of topics (MeSH Tree codes and labels) of this format `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`
 - Status: Partially parsed and used, no matching with MeSH tree codes
 
 `Trial phase`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Study phase(s)
+- Format: Semi-structured text (e.g. `Human Pharmacology (Phase I)- Bioequivalence Study`, `Phase I and Phase II (Integrated)- First administration to humans`)
+- Status: Almost fully or fully parsed and used
 
 `Product`
 - Desc: 
