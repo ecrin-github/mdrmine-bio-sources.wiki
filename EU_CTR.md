@@ -34,30 +34,45 @@ is failing
 
 ## List of data fields with description, info on data type/structure, and current parsing status
 
-`trial_id`
+`main`
+- Desc: Main study data
+- Format: Contains the trial main info fields
+- Status: Parsed most of the fields
+
+`main.trial_id`
 - Desc: EUCTR Trial ID
 - Format: `2004-000612-54-SE`, the last two letter correspond to the ISO country code, multiple trials may have the same ID with different country suffixes
 - Status: Fully parsed and used, with one study per "base" trial ID (without country suffix)
 
-`reg_name`
+`main.utrn`
+- Desc: WHO universal trial number
+- Format: `U1111-1162-7884`
+- Status: **Unused as this currently causes duplicate ID errors**
+
+`main.reg_name`
 - Desc: Name of registry
 - Format: Always `EUCTR`
 - Status: Unused
 
-`date_registration`
+`main.date_registration`
 - Desc: Date on which this record was first entered in the EudraCT database
 - Format: `13/12/2004`
 - Status: Fully parsed and used for registry entry DO creation date and as date to update info for trials with same ID but different suffixes
 
-`primary_sponsor`
+`main.primary_sponsor`
 - Desc: Primary trial sponsor
 - Format: Sponsor name
 - Status: Partially parsed and used, no link to CV (ROR)
 
-`public_title`
+`main.public_title`
 - Desc: Lay trial title
 - Format: Free text
 - Status: Fully parsed (raw value) and used
+
+`acronym`
+- Desc: ?
+- Format: Always empty
+- Status: Unused
 
 `scientific_title`
 - Desc: Full trial title
@@ -100,9 +115,14 @@ is failing
 - Status: Fully parsed and used
 
 `study_design`
-- Desc: 
+- Desc: List of study features
+- Format: Newline-separated tuples of format `{Feature}:{Yes/No/Free text}`
+- Status: Partially parsed and used, parsing some of the features that exist in the current MDR CV
+
+`phase`
+- Desc: Trial phase
 - Format: 
-- Status: 
+- Status:
 
 `hc_freetext`
 - Desc: 
