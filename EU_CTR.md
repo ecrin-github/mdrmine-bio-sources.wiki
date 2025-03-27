@@ -188,16 +188,81 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_url_protocol`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: ?
+- Format: Always empty
+- Status: Unused
 
 `main.results_IPD_plan`
+- Desc: ?
+- Format: Always empty
+- Status: Unused
+
+`main.results_IPD_description`
+- Desc: ?
+- Format: Always empty
+- Status: Unused
+
+`contacts`
 - Desc: 
 - Format: 
 - Status: 
 
-`main.results_IPD_description`
+`contacts.contact`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.type`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.firstname`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.middlename`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.lastname`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.address`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.city`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.country1`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.zip`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.telephone`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.email`
+- Desc: 
+- Format: 
+- Status: 
+
+`contacts.contact.affiliation`
 - Desc: 
 - Format: 
 - Status: 
