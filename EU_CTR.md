@@ -213,41 +213,41 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: See `countries`
 
 `health_condition_code`
-- Desc: 
+- Desc: List of MeSH Tree codes and terms for the health condition of `main.hc_freetext`
 - Format: List of `health_condition_code.hc_code` fields
-- Status: 
+- Status: **TODO**
 
 `health_condition_code.hc_code`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Health condition MeSH Tree code and term
+- Format: `Therapeutic area: Diseases [C] - Cancer [C04]`
+- Status: See `health_condition_code`
 
 `health_condition_keyword`
-- Desc: 
+- Desc: List of MedDRA codes and terms for the health condition of `main.hc_freetext`
 - Format: List of `health_condition_keyword.hc_keyword` fields
-- Status: 
+- Status: **TODO**
 
 `health_condition_keyword.hc_keyword`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Health condition MedDRA info (code, term, etc.)
+- Format: Semi-structured multiline text with a field/value pair on each line
+- Status: See `health_condition_keyword`
 
 `intervention_code`
-- Desc: 
+- Desc: ?
 - Format: List of `intervention_code.i_code` fields
-- Status: 
+- Status: Unused
 
 `intervention_code.i_code`
-- Desc: 
+- Desc: ?
 - Format: Always empty
-- Status: 
+- Status: Unused
 
 `intervention_keyword`
-- Desc: 
+- Desc: ?
 - Format: List of `intervention_keyword.i_keyword` fields
-- Status: 
+- Status: Unused
 
 `intervention_keyword.i_keyword`
-- Desc: 
+- Desc: ?
 - Format: Always empty
-- Status: 
+- Status: Unused
