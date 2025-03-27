@@ -145,22 +145,22 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.results_date_completed`
 - Desc: Trial global completion date
 - Format: `18/04/2012`
-- Status: Fully parsed and used
+- Status: Fully parsed and used for `Study.endDate` and for results summary DO
 
 `main.results_url_link`
 - Desc: Link to EUCTR trial results page
-- Format: URL, e.g. `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001677-26/results`
-- Status: 
+- Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001677-26/results`
+- Status: Fully parsed (raw value) and used for results summary DO
 
 `main.results_summary`
 - Desc: More of a trial summary than results summary
 - Format: Free text
-- Status: 
+- Status: Almost fully parsed and used (raw value to `Study.briefDescription`)
 
 `main.results_date_posted`
-- Desc: 
+- Desc: Trial results publication date
 - Format: `18/04/2012`
-- Status: 
+- Status: Fully parsed and used for results summary DO
 
 `main.results_date_first_publication`
 - Desc: ?
