@@ -130,7 +130,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.hc_freetext`
 - Desc: Trial health condition
 - Format: Name of health condition (Free text)
-- Status: 
+- Status: **TODO**
 
 `main.i_freetext`
 - Desc: Trial product(s)
@@ -144,12 +144,12 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `main.results_date_completed`
 - Desc: 
-- Format: 
+- Format: `18/04/2012`
 - Status: 
 
 `main.results_url_link`
-- Desc: 
-- Format: 
+- Desc: Link to EUCTR trial results page
+- Format: URL, e.g. `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001677-26/results`
 - Status: 
 
 `main.results_summary`
