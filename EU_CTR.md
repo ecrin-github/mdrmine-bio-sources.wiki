@@ -159,13 +159,13 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `main.results_date_posted`
 - Desc: 
-- Format: 
+- Format: `18/04/2012`
 - Status: 
 
 `main.results_date_first_publication`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: ?
+- Format: Always empty
+- Status: Unused
 
 `main.results_baseline_char`
 - Desc: 
