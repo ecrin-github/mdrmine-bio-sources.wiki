@@ -143,9 +143,9 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Almost fully or fully parsed and used (need to handle non-number cases if they exist)
 
 `main.results_date_completed`
-- Desc: 
+- Desc: Trial global completion date
 - Format: `18/04/2012`
-- Status: 
+- Status: Fully parsed and used
 
 `main.results_url_link`
 - Desc: Link to EUCTR trial results page
