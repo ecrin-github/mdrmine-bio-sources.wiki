@@ -168,24 +168,24 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Unused
 
 `main.results_baseline_char`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to baseline characteristics section of trial results page
+- Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#baselineCharacteristicsSection`
+- Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_participant_flow`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to participant flow section of trial results page
+- Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#subjectDispositionSection`
+- Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_adverse_events`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to adverse events section of trial results page
+- Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#adverseEventsSection`
+- Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_outcome_measures`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Link to outcome measures section of trial results page
+- Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#endPointsSection`
+- Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_url_protocol`
 - Desc: 
