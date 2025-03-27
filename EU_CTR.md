@@ -135,7 +135,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.i_freetext`
 - Desc: Trial product(s)
 - Format: Newline-separated tuples of format `{field}: {value}`
-- Status: 
+- Status: Partially parsed and used, no normalisation of values and matching with CV, no filtering of "empty" products
 
 `main.results_actual_enrolment`
 - Desc: 
