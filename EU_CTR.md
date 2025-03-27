@@ -138,9 +138,9 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Partially parsed and used, no normalisation of values and matching with CV, no filtering of "empty" products
 
 `main.results_actual_enrolment`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Global trial actual enrolment
+- Format: Number (most of the time?)
+- Status: Almost fully or fully parsed and used (need to handle non-number cases if they exist)
 
 `main.results_date_completed`
 - Desc: 
@@ -153,8 +153,8 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: 
 
 `main.results_summary`
-- Desc: 
-- Format: 
+- Desc: More of a trial summary than results summary
+- Format: Free text
 - Status: 
 
 `main.results_date_posted`
