@@ -223,14 +223,14 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: 
 
 `contacts.contact.middlename`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: /
+- Format: Always empty
+- Status: Unused
 
 `contacts.contact.lastname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: /
+- Format: Always empty
+- Status: Unused
 
 `contacts.contact.address`
 - Desc: 
