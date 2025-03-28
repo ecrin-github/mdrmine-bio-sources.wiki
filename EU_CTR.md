@@ -70,7 +70,7 @@ is failing
 - Status: Fully parsed (raw value) and used
 
 `main.acronym`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
@@ -163,7 +163,7 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Fully parsed and used for results summary DO
 
 `main.results_date_first_publication`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
@@ -188,39 +188,39 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Unused, `main.results_url_link` used for results summary DO URL
 
 `main.results_url_protocol`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
 `main.results_IPD_plan`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
 `main.results_IPD_description`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
 `contacts`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: List of 2 trial contacts (public and scientific contact)
+- Format: List of trial contacts
+- Status: See `contacts.contact`
 
 `contacts.contact`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial public or scientific contact person or organisation
+- Format: List of unique fields
+- Status: Rudimentary parsing, no differentiation between people and organisations, no link to organisations CV
 
 `contacts.contact.type`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial contact type
+- Format: `Public` or `Scientific`
+- Status: Fully parsed and used
 
 `contacts.contact.firstname`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact full name
+- Format: Free text, can be either person or organisation name
+- Status: Partially parsed and used, raw value for `Person` item, no differentiation between person and organisation
 
 `contacts.contact.middlename`
 - Desc: /
@@ -233,39 +233,39 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Unused
 
 `contacts.contact.address`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact address - street name and number
+- Format: Free text
+- Status: Unused (not in our model)
 
 `contacts.contact.city`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact address - city
+- Format: City name
+- Status: Unused (not in our model)
 
 `contacts.contact.country1`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact address - country
+- Format: Country name
+- Status: Unused (not in our model)
 
 `contacts.contact.zip`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact adress - ZIP code
+- Format: Varying zip code formats
+- Status: Unused (not in our model)
 
 `contacts.contact.telephone`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact (person or organisation) telephone number
+- Format: Free text, usually international phone number format
+- Status: Unused (not in our model)
 
 `contacts.contact.email`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact email
+- Format: Email address
+- Status: Unused (not in our model)
 
 `contacts.contact.affiliation`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Contact organisation
+- Format: Organisation name
+- Status: Partially parsed and used, no normalisation/CV link, raw value to `Person.affiliation`
 
 `countries`
 - Desc: Study countries
@@ -298,21 +298,21 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Partially parsed and used to create `StudyCondition` items, not using all the fields in the data (MedDRA version, level, and system organ class)
 
 `intervention_code`
-- Desc: ?
+- Desc: /
 - Format: List of `intervention_code.i_code` fields
 - Status: Unused
 
 `intervention_code.i_code`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
 
 `intervention_keyword`
-- Desc: ?
+- Desc: /
 - Format: List of `intervention_keyword.i_keyword` fields
 - Status: Unused
 
 `intervention_keyword.i_keyword`
-- Desc: ?
+- Desc: /
 - Format: Always empty
 - Status: Unused
