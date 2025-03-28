@@ -270,32 +270,32 @@ Therapeutic use (Phase IV): {yes/no}`
 `countries`
 - Desc: Study countries
 - Format: List of `countries.country2` fields
-- Status: Partially parsed, no normalisation of country names/link to CV countries
+- Status: See `countries.country2`
 
 `countries.country2`
 - Desc: Study country
 - Format: Country/region name (e.g. `European Union`)
-- Status: See `countries`
+- Status: Partially parsed, no normalisation of country names/link to CV countries
 
 `health_condition_code`
 - Desc: List of MeSH Tree codes and terms for the health condition of `main.hc_freetext`
 - Format: List of `health_condition_code.hc_code` fields
-- Status: **TODO**
+- Status: See `health_condition_code.hc_code`
 
 `health_condition_code.hc_code`
 - Desc: Health condition MeSH Tree code and term
 - Format: `Therapeutic area: Diseases [C] - Cancer [C04]`
-- Status: See `health_condition_code`
+- Status: Partially parsed and used to create `StudyCondition` items, no MeSH tree CV version, and not sure if using the therapeutic area is relevant?
 
 `health_condition_keyword`
 - Desc: List of MedDRA codes and terms for the health condition of `main.hc_freetext`
 - Format: List of `health_condition_keyword.hc_keyword` fields
-- Status: **TODO**
+- Status: See `health_condition_keyword.hc_keyword`
 
 `health_condition_keyword.hc_keyword`
 - Desc: Health condition MedDRA info (code, term, etc.)
 - Format: Semi-structured multiline text with a field/value pair on each line
-- Status: See `health_condition_keyword`
+- Status: Partially parsed and used to create `StudyCondition` items, not using all the fields in the data (MedDRA version, level, and system organ class)
 
 `intervention_code`
 - Desc: ?
