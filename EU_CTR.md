@@ -340,7 +340,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria.gender`
 - Desc: Gender inclusion criteria
 - Format: `Female: {yes/no}\nMale: {yes/no}`
-- Status: 
+- Status: Almost fully or fully parsed and used
 
 `criteria.exclusion_criteria`
 - Desc: Trial exclusion criteria
