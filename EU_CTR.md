@@ -348,24 +348,24 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Parsed and used (raw value) with `criteria.inclusion_criteria` to set `Study.IEC`
 
 `primary_outcome`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial primary outcomes
+- Format: List of `primary_outcome.prim_outcome`
+- Status: See `primary_outcome.prim_outcome`
 
 `primary_outcome.prim_outcome`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial primary outcome
+- Format: Free text of objectives or primary endpoints or timepoints of evaluation
+- Status: Almost fully or fully parsed and used to construct `Study.primaryOutcome`
 
 `secondary_outcome`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary outcomes
+- Format: List of `secondary_outcome.sec_outcome`
+- Status: See `secondary_outcome.sec_outcome`
 
 `secondary_outcome.sec_outcome`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary outcome
+- Format: Free text of secondary endpoints or timepoints of evaluation
+- Status: Almost fully or fully parsed and used to construct `Study.primaryOutcomes`
 
 `secondary_sponsor`
 - Desc: 
