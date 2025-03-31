@@ -320,12 +320,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria`
 - Desc: Trial inclusion/exclusion criteria fields
 - Format: List of unique fields
-- Status: 
+- Status: Mostly parsed and used
 
 `criteria.inclusion_criteria`
 - Desc: Trial inclusion criteria
 - Format: Semi-structured text, first part listing general IC (varying structures), and a second part with age IC of fixed structure
-- Status: 
+- Status: Parsed and used (raw value) with `criteria.exclusion_criteria` to set `Study.IEC` and partially used the second part to set `Study.minAge` and `Study.maxAge`, not using the number of subjects per age range
 
 `criteria.agemin`
 - Desc: /
@@ -333,7 +333,7 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: /
 
 `criteria.agemax`
-- Desc: 
+- Desc: /
 - Format: Always empty, age IEC is described in `criteria.inclusion_criteria`
 - Status: /
 
@@ -345,4 +345,4 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria.exclusion_criteria`
 - Desc: Trial exclusion criteria
 - Format: Free text
-- Status: 
+- Status: Parsed and used (raw value) with `criteria.inclusion_criteria` to set `Study.IEC`
