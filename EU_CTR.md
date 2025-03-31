@@ -368,13 +368,13 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Almost fully or fully parsed and used to construct `Study.primaryOutcomes`
 
 `secondary_sponsor`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary sponsors
+- Format: List of `secondary_sponsor.sponsor_name`
+- Status: See `secondary_sponsor.sponsor_name`
 
 `secondary_sponsor.sponsor_name`
-- Desc: 
-- Format: 
+- Desc: Trial secondary sponsor
+- Format: Secondary sponsor name
 - Status: 
 
 `secondary_ids`
