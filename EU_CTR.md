@@ -346,3 +346,103 @@ Therapeutic use (Phase IV): {yes/no}`
 - Desc: Trial exclusion criteria
 - Format: Free text
 - Status: Parsed and used (raw value) with `criteria.inclusion_criteria` to set `Study.IEC`
+
+`primary_outcome`
+- Desc: 
+- Format: 
+- Status: 
+
+`primary_outcome.prim_outcome`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_outcome`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_outcome.sec_outcome`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_sponsor`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_sponsor.sponsor_name`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_ids`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_ids.secondary_id`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_ids.secondary_id.sec_id`
+- Desc: 
+- Format: 
+- Status: 
+
+`secondary_ids.secondary_id.issuing_authority`
+- Desc: 
+- Format: 
+- Status: 
+
+`source_support`
+- Desc: 
+- Format: 
+- Status: 
+
+`source_support.source_name`
+- Desc: 
+- Format: 
+- Status: 
+
+`ethics_reviews`
+- Desc: 
+- Format: 
+- Status: 
+
+`ethics_reviews.ethics_review`
+- Desc: 
+- Format: 
+- Status: 
+
+`ethics_reviews.ethics_review.status`
+- Desc: 
+- Format: 
+- Status: 
+
+`ethics_reviews.ethics_review.approval_date`
+- Desc: 
+- Format: 
+- Status: 
+
+`ethics_reviews.ethics_review.contact_name`
+- Desc: /
+- Format: Always empty
+- Status: /
+
+`ethics_reviews.ethics_review.contact_address`
+- Desc: /
+- Format: Always empty
+- Status: /
+
+`ethics_reviews.ethics_review.contact_phone`
+- Desc: /
+- Format: Always empty
+- Status: /
+
+`ethics_reviews.ethics_review.contact_email`
+- Desc: /
+- Format: Always empty
+- Status: /
