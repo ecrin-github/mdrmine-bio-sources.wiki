@@ -72,7 +72,7 @@ is failing
 `main.acronym`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `main.scientific_title`
 - Desc: Full trial title
@@ -165,7 +165,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.results_date_first_publication`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `main.results_baseline_char`
 - Desc: Link to baseline characteristics section of trial results page
@@ -190,17 +190,17 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.results_url_protocol`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `main.results_IPD_plan`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `main.results_IPD_description`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `contacts`
 - Desc: List of 2 trial contacts (public and scientific contact)
@@ -225,12 +225,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `contacts.contact.middlename`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `contacts.contact.lastname`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `contacts.contact.address`
 - Desc: Contact address - street name and number
@@ -305,7 +305,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `intervention_code.i_code`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
 
 `intervention_keyword`
 - Desc: /
@@ -315,4 +315,34 @@ Therapeutic use (Phase IV): {yes/no}`
 `intervention_keyword.i_keyword`
 - Desc: /
 - Format: Always empty
-- Status: Unused
+- Status: /
+
+`criteria`
+- Desc: Trial inclusion/exclusion criteria fields
+- Format: List of unique fields
+- Status: 
+
+`criteria.inclusion_criteria`
+- Desc: Trial inclusion criteria
+- Format: Semi-structured text, first part listing general IC (varying structures), and a second part with age IC of fixed structure
+- Status: 
+
+`criteria.agemin`
+- Desc: /
+- Format: Always empty, age IEC is described in `criteria.inclusion_criteria`
+- Status: /
+
+`criteria.agemax`
+- Desc: 
+- Format: Always empty, age IEC is described in `criteria.inclusion_criteria`
+- Status: /
+
+`criteria.gender`
+- Desc: Gender inclusion criteria
+- Format: `Female: {yes/no}\nMale: {yes/no}`
+- Status: 
+
+`criteria.exclusion_criteria`
+- Desc: Trial exclusion criteria
+- Format: Free text
+- Status: 
