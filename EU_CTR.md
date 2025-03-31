@@ -130,7 +130,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.hc_freetext`
 - Desc: Trial health condition
 - Format: Name of health condition (Free text)
-- Status: **TODO**
+- Status: Partially parsed to create a `StudyCondition` item without any CV link (raw value used), no matching with conditions in `health_condition_keyword`
 
 `main.i_freetext`
 - Desc: Trial product(s)
