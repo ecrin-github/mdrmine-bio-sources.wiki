@@ -418,13 +418,13 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: 
 
 `ethics_reviews.ethics_review.status`
-- Desc: 
-- Format: 
+- Desc: Trial ethics committee review status
+- Format: `Approved` or `Not Approved`
 - Status: 
 
 `ethics_reviews.ethics_review.approval_date`
-- Desc: 
-- Format: 
+- Desc: Ethics committee decision date
+- Format: `23/05/2018`
 - Status: 
 
 `ethics_reviews.ethics_review.contact_name`
