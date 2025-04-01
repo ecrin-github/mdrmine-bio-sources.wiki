@@ -410,7 +410,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `ethics_reviews`
 - Desc: Trial ethics reviews
 - Format: List of `ethics_reviews.ethics_review`
-- Status: 
+- Status: See `ethics_reviews.ethics_review`
 
 `ethics_reviews.ethics_review`
 - Desc: Trial ethics review
