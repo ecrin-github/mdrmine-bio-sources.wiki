@@ -398,23 +398,23 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Partially parsed and used (see `secondary_ids.secondary_id`), no normalisation/link to CV, some filtering of N/A and placeholder values
 
 `source_support`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Sources of monetary or material support for the clinical trial (organisations)
+- Format: List of `source_support.source_name`
+- Status: See `source_support.source_name`
 
 `source_support.source_name`
-- Desc: 
-- Format: 
+- Desc: Source of monetary or material support for the clinical trial (organisation)
+- Format: Name of the organisation
 - Status: 
 
 `ethics_reviews`
-- Desc: 
-- Format: 
+- Desc: Trial ethics reviews
+- Format: List of `ethics_reviews.ethics_review`
 - Status: 
 
 `ethics_reviews.ethics_review`
-- Desc: 
-- Format: 
+- Desc: Trial ethics review
+- Format: List of unique fields
 - Status: 
 
 `ethics_reviews.ethics_review.status`
