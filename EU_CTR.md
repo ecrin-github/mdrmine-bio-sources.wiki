@@ -375,26 +375,26 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_sponsor.sponsor_name`
 - Desc: Trial secondary sponsor
 - Format: Secondary sponsor name
-- Status: 
+- Status: Partially parsed and used, no link to CV
 
 `secondary_ids`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary IDs
+- Format: List of `secondary_ids.secondary_id`
+- Status: See `secondary_ids.secondary_id`
 
 `secondary_ids.secondary_id`
-- Desc: 
-- Format: 
-- Status: 
+- Desc: Trial secondary ID number and issuing authority
+- Format: Contains one `secondary_ids.secondary_id.sec_id` and one `secondary_ids.secondary_id.issuing_authority` field
+- Status: **Partially parsed but unused as there are probably non-unique IDs as in WHO**
 
 `secondary_ids.secondary_id.sec_id`
-- Desc: 
-- Format: 
+- Desc: Trial secondary ID number
+- Format: Free text, valid IDs should not contain whitespaces
 - Status: 
 
 `secondary_ids.secondary_id.issuing_authority`
-- Desc: 
-- Format: 
+- Desc: Secondary ID issuing authority (type)
+- Format: Mostly values from a limited list but can be anything, most common are `Sponsor Protocol Code`, which seems to appear for every trial, `EUCTR Parent ID` which is there for almost half of the trials, `US NCT Number`, `ISRCTN Number`, and `IND` or `IND number`
 - Status: 
 
 `source_support`
