@@ -34,6 +34,8 @@ is failing
 
 ## List of data fields with description, info on data type/structure, and current parsing status
 
+Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc/How_to_Search_EU_CTR.pdf
+
 `main`
 - Desc: Main study data
 - Format: Contains the trial main info fields
@@ -408,22 +410,22 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Partially parsed and used, no normalisation/link to CV
 
 `ethics_reviews`
-- Desc: Trial ethics reviews
-- Format: List of `ethics_reviews.ethics_review`
+- Desc: Trial ethics reviews for the current trial country (from country code in ID)
+- Format: List of `ethics_reviews.ethics_review`? Or only 1
 - Status: See `ethics_reviews.ethics_review`
 
 `ethics_reviews.ethics_review`
-- Desc: Trial ethics review
+- Desc: Trial ethics review for the current trial country
 - Format: List of unique fields
 - Status: 
 
 `ethics_reviews.ethics_review.status`
-- Desc: Trial ethics committee review status
+- Desc: Trial ethics committee review status for the current trial country
 - Format: `Approved` or `Not Approved`
 - Status: 
 
 `ethics_reviews.ethics_review.approval_date`
-- Desc: Ethics committee decision date
+- Desc: Ethics committee decision date for the current trial country
 - Format: `23/05/2018`
 - Status: 
 
