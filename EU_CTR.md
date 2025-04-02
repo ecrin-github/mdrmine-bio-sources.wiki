@@ -410,8 +410,8 @@ Therapeutic use (Phase IV): {yes/no}`
 - Status: Partially parsed and used, no normalisation/link to CV
 
 `ethics_reviews`
-- Desc: Trial ethics reviews for the current trial country (from country code in ID)
-- Format: List of `ethics_reviews.ethics_review`? Or only 1
+- Desc: Trial ethics review (single) for the current trial country (from country code in ID)
+- Format: Contains a single `ethics_reviews.ethics_review`
 - Status: See `ethics_reviews.ethics_review`
 
 `ethics_reviews.ethics_review`
