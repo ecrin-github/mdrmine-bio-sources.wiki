@@ -44,7 +44,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.trial_id`
 - Desc: EUCTR Trial ID
 - Format: `2004-000612-54-SE`, the last two letter correspond to the ISO country code, multiple trials may have the same ID with different country suffixes
-- Status: Fully parsed and used, with one study per "base" trial ID (without country suffix)
+- Status: Almost fully parsed and used, one study per "base" trial ID (without country suffix) but not currently handling (skipping) `Outside-EU/EEA` suffix
 
 `main.utrn`
 - Desc: WHO universal trial number
@@ -87,7 +87,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 - Status: Fully parsed (raw value) and used to set `Study.displayTitle` if `public_title` and `scientific_title` are empty
 
 `main.date_enrolment`
-- Desc: Trial start date
+- Desc: Trial start date, seems to be equal to `ethics_reviews.ethics_review.approval_date`
 - Format: `13/12/2004`
 - Status: Fully parsed and used
 
@@ -417,17 +417,17 @@ Therapeutic use (Phase IV): {yes/no}`
 `ethics_reviews.ethics_review`
 - Desc: Trial ethics review for the current trial country
 - Format: List of unique fields
-- Status: 
+- Status: Almost fully or fully parsed
 
 `ethics_reviews.ethics_review.status`
 - Desc: Trial ethics committee review status for the current trial country
 - Format: `Approved` or `Not Approved`
-- Status: 
+- Status: Almost fully or fully parsed and used to set current `StudyCountry` `status` field
 
 `ethics_reviews.ethics_review.approval_date`
-- Desc: Ethics committee decision date for the current trial country
+- Desc: Ethics committee decision date for the current trial country, seems to be equal to `main.date_enrolment`
 - Format: `23/05/2018`
-- Status: 
+- Status: Almost fully or fully parsed and used to set current `StudyCountry` `ethicsCommitteeDecisionDate` field
 
 `ethics_reviews.ethics_review.contact_name`
 - Desc: /
