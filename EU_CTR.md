@@ -405,7 +405,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `source_support.source_name`
 - Desc: Source of monetary or material support for the clinical trial (organisation)
 - Format: Name of the organisation
-- Status: 
+- Status: Partially parsed and used, no normalisation/link to CV
 
 `ethics_reviews`
 - Desc: Trial ethics reviews
