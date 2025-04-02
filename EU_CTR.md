@@ -44,7 +44,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.trial_id`
 - Desc: EUCTR Trial ID
 - Format: `2004-000612-54-SE`, the last two letter correspond to the ISO country code, multiple trials may have the same ID with different country suffixes
-- Status: Almost fully parsed and used, one study per "base" trial ID (without country suffix) but not currently handling (skipping) `Outside-EU/EEA` suffix
+- Status: Partially parsed and used, one study per "base" trial ID (without country suffix) but not currently handling (skipping) `Outside-EU/EEA` suffix and not creating a `StudyIdentifier` item per ID with suffix
 
 `main.utrn`
 - Desc: WHO universal trial number
