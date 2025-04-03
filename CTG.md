@@ -17,18 +17,18 @@ TODO: info about how to get the data (context behind dataset)
  - Status: Fully parsed and used (raw value)
 
 `Study URL`
- - Desc: 
- - Format: 
+ - Desc: Link to study on CTG website
+ - Format: `https://clinicaltrials.gov/study/NCT04961996`
  - Status: 
 
 `Acronym`
- - Desc:
- - Format:
+ - Desc: Study title acronym
+ - Format: Very short text, usually all caps, can have whitespaces
  - Status:
 
 `Study Status`
- - Desc:
- - Format:
+ - Desc: Trial status
+ - Format: Value from a limited list of possible values
  - Status:
 
 `Brief Summary`
