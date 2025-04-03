@@ -7,19 +7,19 @@ TODO: info about how to get the data (context behind dataset)
 ## List of data fields with description, info on data type/structure, and current parsing status
 
 `NCT Number`
- - Desc:
- - Format:
- - Status:
+ - Desc: Trial NCT ID
+ - Format: NCT + 8-digit number (e.g. `NCT04961996`)
+ - Status: Fully parsed and used as `primaryIdentifier` (raw value)
 
 `Study Title`
- - Desc:
- - Format:
- - Status:
+ - Desc: Study public title? Infered from the difference with the "Official Title" on the CTG trial page
+ - Format: Free text
+ - Status: Fully parsed and used (raw value)
 
 `Study URL`
- - Desc:
- - Format:
- - Status:
+ - Desc: 
+ - Format: 
+ - Status: 
 
 `Acronym`
  - Desc:
@@ -32,9 +32,9 @@ TODO: info about how to get the data (context behind dataset)
  - Status:
 
 `Brief Summary`
- - Desc:
- - Format:
- - Status:
+ - Desc: Study brief description
+ - Format: Free text
+ - Status: Fully parsed and used (raw value to `Study.briefDescription`)
 
 `Study Results`
  - Desc:
