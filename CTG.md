@@ -43,12 +43,12 @@ TODO: info about how to get the data (context behind dataset)
 
 `Conditions`
  - Desc: Study health conditions
- - Format: Name of health condition (Free text)
+ - Format: Pipe-separated list of health condition names (free text)
  - Status:
 
 `Interventions`
  - Desc: Trial interventions
- - Format: Single or pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
+ - Format: Pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
  - Status:
 
 `Primary Outcome Measures`
