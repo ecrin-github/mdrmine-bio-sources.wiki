@@ -37,33 +37,33 @@ TODO: info about how to get the data (context behind dataset)
  - Status: Fully parsed and used (raw value to `Study.briefDescription`)
 
 `Study Results`
- - Desc:
- - Format:
- - Status:
+ - Desc: Same field as in other datasets, unclear what it is
+ - Format: `YES` or `NO`
+ - Status: 
 
 `Conditions`
- - Desc:
- - Format:
+ - Desc: Study health conditions
+ - Format: Name of health condition (Free text)
  - Status:
 
 `Interventions`
- - Desc:
- - Format:
+ - Desc: Trial interventions
+ - Format: Single or pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
  - Status:
 
 `Primary Outcome Measures`
- - Desc:
- - Format:
+ - Desc: Trial primary outcomes
+ - Format: Free text
  - Status:
 
 `Secondary Outcome Measures`
- - Desc:
- - Format:
+ - Desc: Trial secondary outcomes
+ - Format: Free text
  - Status:
 
 `Other Outcome Measures`
- - Desc:
- - Format:
+ - Desc: Trial other outcomes
+ - Format: Free text
  - Status:
 
 `Sponsor`
