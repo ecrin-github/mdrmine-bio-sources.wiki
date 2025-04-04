@@ -54,17 +54,17 @@ TODO: info about how to get the data (context behind dataset)
 `Primary Outcome Measures`
  - Desc: Trial primary outcomes
  - Format: Free text
- - Status:
+ - Status: Almost fully of fully parsed, raw value to `Study.primaryOutcome`
 
 `Secondary Outcome Measures`
  - Desc: Trial secondary outcomes
  - Format: Free text
- - Status:
+ - Status: Almost fully of fully parsed, raw value with `Other Outcome Measures` to `Study.secondaryOutcomes`
 
 `Other Outcome Measures`
  - Desc: Trial other outcomes
  - Format: Free text
- - Status:
+ - Status: Almost fully of fully parsed, raw value with `Secondary Outcome Measures` to `Study.secondaryOutcomes`
 
 `Sponsor`
  - Desc:
