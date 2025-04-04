@@ -44,12 +44,12 @@ TODO: info about how to get the data (context behind dataset)
 `Conditions`
  - Desc: Study health conditions
  - Format: Pipe-separated list of health condition names (free text)
- - Status:
+ - Status: Partially parsed and used (raw value for `StudyCondition` items), no normalisation/link to CV
 
 `Interventions`
  - Desc: Trial interventions
  - Format: Pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
- - Status:
+ - Status: 
 
 `Primary Outcome Measures`
  - Desc: Trial primary outcomes
