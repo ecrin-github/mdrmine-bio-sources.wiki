@@ -24,7 +24,7 @@ TODO: info about how to get the data (context behind dataset)
 `Acronym`
  - Desc: Study title acronym
  - Format: Very short text, usually all caps, can have whitespaces
- - Status:
+ - Status: Almost fully or fully parsed and used
 
 `Study Status`
  - Desc: Trial status
@@ -39,7 +39,7 @@ TODO: info about how to get the data (context behind dataset)
 `Study Results`
  - Desc: Same field as in other datasets, unclear what it is
  - Format: `YES` or `NO`
- - Status: 
+ - Status: **Unused**
 
 `Conditions`
  - Desc: Study health conditions
