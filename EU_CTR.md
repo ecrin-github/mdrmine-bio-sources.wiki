@@ -84,7 +84,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.scientific_acronym`
 - Desc: Trial acronym (or short text)
 - Format: Short text or acronym
-- Status: Almost fully or fully parsed and used (raw value) to set `Study.displayTitle` if `public_title` and `scientific_title` are empty
+- Status: Almost fully or fully parsed and used (raw value)
 
 `main.date_enrolment`
 - Desc: Trial start date, seems to be equal to `ethics_reviews.ethics_review.approval_date`
