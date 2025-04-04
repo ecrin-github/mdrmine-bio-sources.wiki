@@ -29,7 +29,7 @@ TODO: info about how to get the data (context behind dataset)
 `Study Status`
  - Desc: Trial status
  - Format: Value from a limited list of possible values
- - Status:
+ - Status: Partially parsed and used, raw value to `Study.status`, no normalisation
 
 `Brief Summary`
  - Desc: Study brief description
@@ -49,7 +49,7 @@ TODO: info about how to get the data (context behind dataset)
 `Interventions`
  - Desc: Trial interventions
  - Format: Pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
- - Status: 
+ - Status: Partially parsed and used, raw value to `Study.interventions` and separated tuples for `Topic` items
 
 `Primary Outcome Measures`
  - Desc: Trial primary outcomes
