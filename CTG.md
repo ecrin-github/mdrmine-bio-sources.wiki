@@ -100,13 +100,13 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: 
 
 `Enrollment`
- - Desc:
- - Format:
- - Status:
+ - Desc: Study planned or actual enrolment depending on study status
+ - Format: Number
+ - Status: 
 
 `Funder Type`
- - Desc:
- - Format:
+ - Desc: Trial funder organisation type (which organisation?)
+ - Format: `OTHER`, `INDUSTRY`, `OTHER_GOV`, `NIH`, `FED`, `NETWORK`, `INDIV`, `UNKNOWN`, or `AMBIG`
  - Status:
 
 `Study Type`
