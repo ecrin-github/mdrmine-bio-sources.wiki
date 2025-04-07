@@ -100,7 +100,7 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: 
 
 `Enrollment`
- - Desc: Study planned or actual enrolment depending on study status
+ - Desc: Study planned or actual enrolment depending on study status, actual if status is `Complete`, `Active, not recruiting`, or `Suspended` (can also be planned for this one, check phase?). Otherwise it should be planned enrolment
  - Format: Number
  - Status: 
 
