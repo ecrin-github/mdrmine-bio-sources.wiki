@@ -80,24 +80,24 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: 
 
 `Collaborators`
- - Desc: 
- - Format:
+ - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial)
+ - Format: Pipe-separated list of organisation names (free text)
  - Status:
 
 `Sex`
- - Desc:
- - Format:
+ - Desc: Gender inclusion criteria
+ - Format: `FEMALE`, `MALE`, or `ALL`
  - Status:
 
 `Age`
- - Desc:
- - Format:
- - Status:
+ - Desc: Age inclusion criteria
+ - Format: `CHILD` (0-17), `ADULT` (18-64), `OLDER_ADULT` (65+), or any `, `-separated combination of these values
+ - Status: 
 
 `Phases`
- - Desc:
- - Format:
- - Status:
+ - Desc: Study phase(s)
+ - Format: `NA`, `PHASE1`, `PHASE2`, `PHASE3`, `PHASE4`, `PHASE1|PHASE2`, `PHASE2|PHASE3`, or `EARLY_PHASE1`
+ - Status: 
 
 `Enrollment`
  - Desc:
