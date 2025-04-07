@@ -77,12 +77,12 @@ Explanation of the various fields comes from these two CTG guides:
 `Sponsor`
  - Desc: Trial (primary?) sponsor
  - Format: Free text name of sponsor, one case where sponsor is 2 people whose names are separated by `; `, otherwise should not be a list
- - Status: 
+ - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org and no link to CV
 
 `Collaborators`
  - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial)
  - Format: Pipe-separated list of organisation names (free text)
- - Status:
+ - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org and no link to CV
 
 `Sex`
  - Desc: Gender inclusion criteria
