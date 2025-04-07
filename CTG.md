@@ -97,7 +97,7 @@ Explanation of the various fields comes from these two CTG guides:
 `Phases`
  - Desc: Study phase(s)
  - Format: `NA`, `PHASE1`, `PHASE2`, `PHASE3`, `PHASE4`, `PHASE1|PHASE2`, `PHASE2|PHASE3`, or `EARLY_PHASE1`
- - Status: 
+ - Status: Fully parsed and used for phase `StudyFeature`
 
 `Enrollment`
  - Desc: Study planned or actual enrolment depending on study status, actual if status is `Complete`, `Active, not recruiting`, or `Suspended` (can also be planned for this one, check phase?). Otherwise it should be planned enrolment
@@ -107,7 +107,7 @@ Explanation of the various fields comes from these two CTG guides:
 `Funder Type`
  - Desc: Trial funder organisation type (which organisation?)
  - Format: `OTHER`, `INDUSTRY`, `OTHER_GOV`, `NIH`, `FED`, `NETWORK`, `INDIV`, `UNKNOWN`, or `AMBIG`
- - Status:
+ - Status: **Unused**
 
 `Study Type`
  - Desc: 
