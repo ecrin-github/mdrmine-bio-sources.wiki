@@ -57,7 +57,7 @@ Explanation of the various fields comes from these two CTG guides:
 `Interventions`
  - Desc: Trial interventions
  - Format: Pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
- - Status: Partially parsed and used, raw value to `Study.interventions` and separated tuples for `Topic` items
+ - Status: Partially parsed and used, raw value to `Study.interventions` and separated tuples for `Topic` items, not all tuples properly parsed
 
 `Primary Outcome Measures`
  - Desc: Trial primary outcomes
@@ -77,7 +77,7 @@ Explanation of the various fields comes from these two CTG guides:
 `Sponsor`
  - Desc: Trial (primary?) sponsor
  - Format: Free text name of sponsor, one case where sponsor is 2 people whose names are separated by `; `, otherwise should not be a list
- - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org and no link to CV
+ - Status: Partially parsed and used (raw value) for `Organisation`, no differentiation people/org and no link to CV
 
 `Collaborators`
  - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial)
@@ -87,12 +87,12 @@ Explanation of the various fields comes from these two CTG guides:
 `Sex`
  - Desc: Gender inclusion criteria
  - Format: `FEMALE`, `MALE`, or `ALL`
- - Status:
+ - Status: Fully parsed and used for `Study.genderElig`
 
 `Age`
  - Desc: Age inclusion criteria
  - Format: `CHILD` (0-17), `ADULT` (18-64), `OLDER_ADULT` (65+), or any `, `-separated combination of these values
- - Status: 
+ - Status: Fully parsed and used for `Study` age fields
 
 `Phases`
  - Desc: Study phase(s)
