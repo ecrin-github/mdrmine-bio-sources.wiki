@@ -2,9 +2,17 @@ ClinicalTrials.gov dataset
 
 TODO: info about how to get the data (context behind dataset)
 
+https://clinicaltrials.gov/data-api/how-download-study-records
+
 ---------------------------------------------------
 
 ## List of data fields with description, info on data type/structure, and current parsing status
+
+Explanation of the various fields comes from these two CTG guides:
+- https://clinicaltrials.gov/study-basics/how-to-read-study-record
+- https://clinicaltrials.gov/study-basics/how-to-read-study-results
+
+<br>
 
 `NCT Number`
  - Desc: Trial NCT ID
@@ -67,12 +75,12 @@ TODO: info about how to get the data (context behind dataset)
  - Status: Almost fully of fully parsed, raw value with `Secondary Outcome Measures` to `Study.secondaryOutcomes`
 
 `Sponsor`
- - Desc:
- - Format:
- - Status:
+ - Desc: Trial (primary?) sponsor
+ - Format: Free text name of sponsor, one case where sponsor is 2 people whose names are separated by `; `, otherwise should not be a list
+ - Status: 
 
 `Collaborators`
- - Desc:
+ - Desc: 
  - Format:
  - Status:
 
