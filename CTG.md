@@ -100,14 +100,14 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: Fully parsed and used for phase `StudyFeature`
 
 `Enrollment`
- - Desc: Study planned or actual enrolment depending on study status, actual if status is `Complete`, `Active, not recruiting`, or `Suspended` (can also be planned for this one, check phase?). Otherwise it should be planned enrolment
+ - Desc: Study planned or actual enrolment depending on study status, actual if status is `Complete`, `Active, not recruiting`, or `Suspended` (can also be planned for this one, info is on CTG website but seemingly not in data). Otherwise it should be planned enrolment
  - Format: Number
- - Status: 
+ - Status: Almost fully or fully parsed and used, missing data on whether enrolment is planned or actual in some cases
 
 `Funder Type`
  - Desc: Trial funder organisation type (which organisation?)
  - Format: `OTHER`, `INDUSTRY`, `OTHER_GOV`, `NIH`, `FED`, `NETWORK`, `INDIV`, `UNKNOWN`, or `AMBIG`
- - Status: **Unused**
+ - Status: **Unused, as there does not seem to clearly be the funding organisation somewhere in the data, could be `Sponsor` or one of `Collaborators`**
 
 `Study Type`
  - Desc: 
