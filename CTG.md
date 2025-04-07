@@ -110,14 +110,14 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: **Unused, as there does not seem to clearly be the funding organisation somewhere in the data, could be `Sponsor` or one of `Collaborators`**
 
 `Study Type`
- - Desc: 
- - Format: 
+ - Desc: Study type
+ - Format: `INTERVENTIONAL`, `OBSERVATIONAL`, or `EXPANDED_ACCESS`
  - Status: 
 
 `Study Design`
- - Desc:
- - Format:
- - Status:
+ - Desc: 
+ - Format: 
+ - Status: 
 
 `Other IDs`
  - Desc:
