@@ -110,9 +110,9 @@ Explanation of the various fields comes from these two CTG guides:
  - Status:
 
 `Study Type`
- - Desc:
- - Format:
- - Status:
+ - Desc: 
+ - Format: 
+ - Status: 
 
 `Study Design`
  - Desc:
