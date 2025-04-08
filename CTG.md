@@ -128,17 +128,17 @@ Explanation of the various fields comes from these CTG pages:
 `Start Date`
  - Desc: Actual or estimated study start date
  - Format: `2022-12` or `2022-12-15`
- - Status:
+ - Status: Parsed and used for `Study.startDate`, day set to 1st of the month if date is only comprised of year and month
 
 `Primary Completion Date`
  - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure
  - Format: `2022-12` or `2022-12-15`
- - Status: 
+ - Status: Parsed and used for `Study.endDate` if `Completion Date` is empty, day set to 1st of the month if date is only comprised of year and month
 
 `Completion Date`
  - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure, secondary outcome measures, and adverse events (=the last participant's last visit)
  - Format: `2022-12` or `2022-12-15`
- - Status:
+ - Status: Parsed and used for `Study.endDate` (with `Completion Date`), day set to 1st of the month if date is only comprised of year and month
 
 `First Posted`
  - Desc: Date on which the trial record was first made available on the CTG website
