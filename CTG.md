@@ -115,28 +115,28 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: 
 
 `Study Design`
- - Desc: 
- - Format: 
+ - Desc: List of of study features
+ - Format: Pipe-separated list of `{Feature type}: {VALUE}` tuples
  - Status: 
 
 `Other IDs`
- - Desc:
- - Format:
+ - Desc: TODO
+ - Format: TODO
  - Status:
 
 `Start Date`
- - Desc:
- - Format:
+ - Desc: 
+ - Format: `2022-12` or `2022-12-15`
  - Status:
 
 `Primary Completion Date`
  - Desc:
- - Format:
+ - Format: `2022-12` or `2022-12-15`
  - Status:
 
 `Completion Date`
  - Desc:
- - Format:
+ - Format: `2022-12-15`
  - Status:
 
 `First Posted`
