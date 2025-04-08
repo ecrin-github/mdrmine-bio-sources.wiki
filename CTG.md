@@ -8,7 +8,8 @@ https://clinicaltrials.gov/data-api/how-download-study-records
 
 ## List of data fields with description, info on data type/structure, and current parsing status
 
-Explanation of the various fields comes from these two CTG guides:
+Explanation of the various fields comes from these CTG pages:
+- https://clinicaltrials.gov/ (info icon next to field labels)
 - https://clinicaltrials.gov/study-basics/how-to-read-study-record
 - https://clinicaltrials.gov/study-basics/how-to-read-study-results
 
@@ -20,7 +21,7 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: Fully parsed and used as `primaryIdentifier` (raw value)
 
 `Study Title`
- - Desc: Study public title? Infered from the difference with the "Official Title" on the CTG trial page
+ - Desc: Study public title
  - Format: Free text
  - Status: Fully parsed and used (raw value)
 
@@ -30,7 +31,7 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: 
 
 `Acronym`
- - Desc: Study title acronym
+ - Desc: Study acronym
  - Format: Very short text, usually all caps, can have whitespaces
  - Status: Almost fully or fully parsed and used
 
@@ -45,7 +46,7 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: Fully parsed and used (raw value to `Study.briefDescription`)
 
 `Study Results`
- - Desc: Same field as in other datasets, unclear what it is
+ - Desc: Indicates if the record includes summary results or not
  - Format: `YES` or `NO`
  - Status: **Unused**
 
@@ -80,7 +81,7 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: Partially parsed and used (raw value) for `Organisation`, no differentiation people/org and no link to CV
 
 `Collaborators`
- - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial)
+ - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial), can also be a sponsor?
  - Format: Pipe-separated list of organisation names (free text)
  - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org and no link to CV
 
@@ -105,9 +106,9 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: Almost fully or fully parsed and used, missing data on whether enrolment is planned or actual in some cases
 
 `Funder Type`
- - Desc: Trial funder organisation type (which organisation?)
+ - Desc: Trial funders organisation type (sponsors and collaborators are considered study funders)
  - Format: `OTHER`, `INDUSTRY`, `OTHER_GOV`, `NIH`, `FED`, `NETWORK`, `INDIV`, `UNKNOWN`, or `AMBIG`
- - Status: **Unused, as there does not seem to clearly be the funding organisation somewhere in the data, could be `Sponsor` or one of `Collaborators`**
+ - Status: **Unused, TODO**
 
 `Study Type`
  - Desc: Study type
@@ -125,17 +126,17 @@ Explanation of the various fields comes from these two CTG guides:
  - Status: **TODO**
 
 `Start Date`
- - Desc: 
+ - Desc: Actual or estimated study start date
  - Format: `2022-12` or `2022-12-15`
  - Status:
 
 `Primary Completion Date`
- - Desc:
+ - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure
  - Format: `2022-12` or `2022-12-15`
- - Status:
+ - Status: 
 
 `Completion Date`
- - Desc:
+ - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure, secondary outcome measures, and adverse events (=the last participant's last visit)
  - Format: `2022-12` or `2022-12-15`
  - Status:
 
@@ -145,12 +146,12 @@ Explanation of the various fields comes from these two CTG guides:
  - Status:
 
 `Results First Posted`
- - Desc:
+ - Desc: Trial results made available date
  - Format: `2022-12-15`
  - Status:
 
 `Last Update Posted`
- - Desc:
+ - Desc: Study record (results?) last update date
  - Format: `2022-12-15`
  - Status:
 
