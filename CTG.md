@@ -141,7 +141,7 @@ Explanation of the various fields comes from these CTG pages:
  - Status:
 
 `First Posted`
- - Desc:
+ - Desc: Date on which the trial record was first made available on the CTG website
  - Format: `2022-12-15`
  - Status:
 
@@ -151,16 +151,16 @@ Explanation of the various fields comes from these CTG pages:
  - Status:
 
 `Last Update Posted`
- - Desc: Study record (results?) last update date
+ - Desc: Study record last update date
  - Format: `2022-12-15`
  - Status:
 
 `Locations`
- - Desc:
- - Format: `{place (hospital/university)}, [{state - optional}, ]{city}, {postal code}, {country}` (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`)
- - Status:
+ - Desc: Locations where the study is taking place
+ - Format: Pipe-separated list of `{place (hospital/university)}, [{state - optional}, ]{city}, {postal code}, {country}` values (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`)
+ - Status: TODO, **postal code and first part of address missing from our model if we want to make a map of study locations**
 
 `Study Documents`
- - Desc:
+ - Desc: TODO (Study protocols, Statistical analysis plans (SAPs), Informed consent forms (ICFs)?)
  - Format: 
  - Status:
