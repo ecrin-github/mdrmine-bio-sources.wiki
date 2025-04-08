@@ -108,7 +108,7 @@ Explanation of the various fields comes from these CTG pages:
 `Funder Type`
  - Desc: Trial funders organisation type (sponsors and collaborators are considered study funders)
  - Format: `OTHER`, `INDUSTRY`, `OTHER_GOV`, `NIH`, `FED`, `NETWORK`, `INDIV`, `UNKNOWN`, or `AMBIG`
- - Status: **Unused, TODO**
+ - Status: **Unused, seems to apply only to `Sponsor` even though according to CTG website it should apply to `Collaborators` as well? Value should be used for `Organisation.type`**
 
 `Study Type`
  - Desc: Study type
