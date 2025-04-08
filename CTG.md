@@ -112,17 +112,17 @@ Explanation of the various fields comes from these two CTG guides:
 `Study Type`
  - Desc: Study type
  - Format: `INTERVENTIONAL`, `OBSERVATIONAL`, or `EXPANDED_ACCESS`
- - Status: 
+ - Status: Fully parsed and used for `Study.type`
 
 `Study Design`
  - Desc: List of of study features
  - Format: `Allocation: {VALUE}|Intervention Model: {VALUE}|Masking: {VALUE}|Primary Purpose: {VALUE}` for `INTERVENTIONAL` studies (value can be empty), and always `Observational Model: |Time Perspective: p` for `OBSERVATIONAL` studies
- - Status: 
+ - Status: Almost fully or fully parsed for `StudyFeature` items, perhaps some normalisation to be done?
 
 `Other IDs`
  - Desc: TODO
  - Format: TODO
- - Status:
+ - Status: **TODO**
 
 `Start Date`
  - Desc: 
@@ -136,30 +136,30 @@ Explanation of the various fields comes from these two CTG guides:
 
 `Completion Date`
  - Desc:
- - Format: `2022-12-15`
+ - Format: `2022-12` or `2022-12-15`
  - Status:
 
 `First Posted`
  - Desc:
- - Format:
+ - Format: `2022-12-15`
  - Status:
 
 `Results First Posted`
  - Desc:
- - Format:
+ - Format: `2022-12-15`
  - Status:
 
 `Last Update Posted`
  - Desc:
- - Format:
+ - Format: `2022-12-15`
  - Status:
 
 `Locations`
  - Desc:
- - Format:
+ - Format: `{place (hospital/university)}, [{state - optional}, ]{city}, {postal code}, {country}` (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`)
  - Status:
 
 `Study Documents`
  - Desc:
- - Format:
+ - Format: 
  - Status:
