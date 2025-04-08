@@ -116,7 +116,7 @@ Explanation of the various fields comes from these two CTG guides:
 
 `Study Design`
  - Desc: List of of study features
- - Format: Pipe-separated list of `{Feature type}: {VALUE}` tuples
+ - Format: `Allocation: {VALUE}|Intervention Model: {VALUE}|Masking: {VALUE}|Primary Purpose: {VALUE}` for `INTERVENTIONAL` studies (value can be empty), and always `Observational Model: |Time Perspective: p` for `OBSERVATIONAL` studies
  - Status: 
 
 `Other IDs`
