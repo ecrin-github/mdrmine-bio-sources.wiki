@@ -161,6 +161,6 @@ Explanation of the various fields comes from these CTG pages:
  - Status: TODO, **postal code and first part of address missing from our model if we want to make a map of study locations**
 
 `Study Documents`
- - Desc: TODO (Study protocols, Statistical analysis plans (SAPs), Informed consent forms (ICFs)?)
- - Format: 
- - Status:
+ - Desc: Direct links to study documents (study protocols, SAPs, ICFs), there may be multiple documents of the same "type" (e.g. 2 SAPs documents)
+ - Format: Pipe-separated list of values of `{name/type of document}, {url to CTG CDN}` format
+ - Status: 
