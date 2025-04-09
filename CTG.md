@@ -157,7 +157,7 @@ Explanation of the various fields comes from these CTG pages:
 
 `Locations`
  - Desc: Locations where the study is taking place
- - Format: Pipe-separated list of `{place (hospital/university)}, [{state - optional}, ]{city}, {postal code}, {country}` values (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`)
+ - Format: Pipe-separated list consisting mostly of `{place (hospital/university)}, [{street name and number - optional}, ]{city}, [{state/region/province - optional}, ][{postal code - optional}, ]{country **can contain a comma**}` values (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`), can also be `{City/state/province/region}, {Country}`
  - Status: TODO, **postal code and first part of address missing from our model if we want to make a map of study locations**
 
 `Study Documents`
