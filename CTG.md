@@ -121,8 +121,8 @@ Explanation of the various fields comes from these CTG pages:
  - Status: Almost fully or fully parsed for `StudyFeature` items, perhaps some normalisation to be done?
 
 `Other IDs`
- - Desc: TODO
- - Format: TODO
+ - Desc: Other IDs linked to the trial (other registries, NIH grant number, protocol number, etc.)
+ - Format: Pipe-separated list of IDs, eventually with whitespaces/id label (e.g. `Protocol Number: N3300A`)
  - Status: **TODO**
 
 `Start Date`
