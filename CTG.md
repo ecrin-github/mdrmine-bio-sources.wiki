@@ -133,27 +133,27 @@ Explanation of the various fields comes from these CTG pages:
 `Primary Completion Date`
  - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure
  - Format: `2022-12` or `2022-12-15`
- - Status: Parsed and used for `Study.endDate` if `Completion Date` is empty, day set to 1st of the month if date is only comprised of year and month
+ - Status: Parsed and used for `Study.endDate` and for the results summary DO if `Completion Date` is empty, day set to 1st of the month if date is only comprised of year and month
 
 `Completion Date`
  - Desc: Actual or estimated date on which the last participant was examined or received an intervention to collect final data for the primary outcome measure, secondary outcome measures, and adverse events (=the last participant's last visit)
  - Format: `2022-12` or `2022-12-15`
- - Status: Parsed and used for `Study.endDate` (with `Completion Date`), day set to 1st of the month if date is only comprised of year and month
+ - Status: Parsed and used for `Study.endDate` and for the results summary DO (with `Completion Date`), day set to 1st of the month if date is only comprised of year and month
 
 `First Posted`
  - Desc: Date on which the trial record was first made available on the CTG website
  - Format: `2022-12-15`
- - Status:
+ - Status: Fully parsed and used for the registry entry DO
 
 `Results First Posted`
  - Desc: Trial results made available date
  - Format: `2022-12-15`
- - Status:
+ - Status: Fully parsed and used for the results summary DO
 
 `Last Update Posted`
  - Desc: Study record last update date
  - Format: `2022-12-15`
- - Status: 
+ - Status: **TODO**
 
 `Locations`
  - Desc: Locations where the study is taking place
