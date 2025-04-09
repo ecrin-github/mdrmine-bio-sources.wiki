@@ -157,8 +157,8 @@ Explanation of the various fields comes from these CTG pages:
 
 `Locations`
  - Desc: Locations where the study is taking place
- - Format: Pipe-separated list consisting mostly of `{place (hospital/university)}, [{street name and number - optional}, ]{city}, [{state/region/province - optional}, ][{postal code - optional}, ]{country **can contain a comma**}` values (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`), can also be `{City/state/province/region}, {Country}`
- - Status: TODO, **postal code and first part of address missing from our model if we want to make a map of study locations**
+ - Format: Pipe-separated list consisting mostly of `{place (hospital/university) **may contain a comma**}, [{street name and number - optional}, ]{city}, [{state/region/province - optional}, ][{postal code - optional}, ]{country **may contain a comma**}` values (e.g. `Southwest Regional Wound Care Center, Lubbock, Texas, 79410, United States`), can also be `{City/state/province/region}, {Country}`, {place} and {city} can also be `Many locations` or similar values
+ - Status: Partially parsed and used for `Location` items, no link to CV, limited normalisation/handling of the various formats and values, **postal code, street, and state missing from our model if we want to make a map of study locations**
 
 `Study Documents`
  - Desc: Direct links to study documents (study protocols, SAPs, ICFs), there may be multiple documents of the same "type" (e.g. 2 SAPs documents)
