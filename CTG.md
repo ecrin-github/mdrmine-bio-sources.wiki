@@ -28,7 +28,7 @@ Explanation of the various fields comes from these CTG pages:
 `Study URL`
  - Desc: Link to study on CTG website
  - Format: `https://clinicaltrials.gov/study/NCT04961996`
- - Status: 
+ - Status: Fully parsed and used (raw value) for registry entry DO instance
 
 `Acronym`
  - Desc: Study acronym
@@ -48,7 +48,7 @@ Explanation of the various fields comes from these CTG pages:
 `Study Results`
  - Desc: Indicates if the record includes summary results or not
  - Format: `YES` or `NO`
- - Status: **Unused**
+ - Status: Fully parsed and used to create or not the results summary DO
 
 `Conditions`
  - Desc: Study health conditions
@@ -153,7 +153,7 @@ Explanation of the various fields comes from these CTG pages:
 `Last Update Posted`
  - Desc: Study record last update date
  - Format: `2022-12-15`
- - Status:
+ - Status: 
 
 `Locations`
  - Desc: Locations where the study is taking place
