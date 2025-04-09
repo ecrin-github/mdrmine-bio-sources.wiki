@@ -153,7 +153,7 @@ Explanation of the various fields comes from these CTG pages:
 `Last Update Posted`
  - Desc: Study record last update date
  - Format: `2022-12-15`
- - Status: **TODO**
+ - Status: Fully parsed and used for the registry entry DO and the results summary DO
 
 `Locations`
  - Desc: Locations where the study is taking place
