@@ -161,6 +161,6 @@ Explanation of the various fields comes from these CTG pages:
  - Status: Partially parsed and used for `Location` items, no link to CV, limited normalisation/handling of the various formats and values, **postal code, street, and state missing from our model if we want to make a map of study locations**
 
 `Study Documents`
- - Desc: Direct links to study documents (study protocols, SAPs, ICFs), there may be multiple documents of the same "type" (e.g. 2 SAPs documents)
+ - Desc: Direct links to study documents (study protocols, SAPs, ICFs), there may be multiple documents of the same "type" (e.g. 2 SAPs documents), or documents with multiple types (e.g. study protocol + SAP in the same document)
  - Format: Pipe-separated list of values of `{name/type of document}, {url to CTG CDN}` format
- - Status: 
+ - Status: Almost fully or fully parsed and used to create `DataObject` + `ObjectInstance` items
