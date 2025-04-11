@@ -67,23 +67,23 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Commercial use data restrictions`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates if there are restrictions for commercial use of the data or not
+ - Format: `No`, `Yes`, or `Not Applicable`
+ - Status: **TODO, `ObjDataset.consentNonCommercial`**
 
 `Commercial use specimen restrictions`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates if there are restrictions for commercial use of the specimen or not?
+ - Format: `No`, `Yes`, or `Not Applicable`
+ - Status: **TODO, ?*
 
 `Conclusions`
- - Desc: 
- - Format: 
+ - Desc: Study conclusions (outcomes?)
+ - Format: Free text or `n/a`
  - Status: 
 
 `Conditions`
- - Desc: 
- - Format: 
+ - Desc: Study health conditions
+ - Format: Comma-separated list of condition names (**CV?**)
  - Status: 
 
 `Data restrictions based on area of research`
