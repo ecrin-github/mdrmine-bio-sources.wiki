@@ -66,6 +66,16 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Format: 
  - Status: 
 
+`Commercial use data restrictions`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Commercial use specimen restrictions`
+ - Desc: 
+ - Format: 
+ - Status: 
+
 `Conclusions`
  - Desc: 
  - Format: 
@@ -76,12 +86,27 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Format: 
  - Status: 
 
+`Data restrictions based on area of research`
+ - Desc: 
+ - Format: 
+ - Status: 
+
 `Design`
  - Desc: 
  - Format: 
  - Status: 
 
 `Extra Study Details`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Genetic use area of research restrictions`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Genetic use of specimens allowed?`
  - Desc: 
  - Format: 
  - Status: 
@@ -101,6 +126,16 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Format: 
  - Status: 
 
+`IRB approval required for data`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Ingestion Status`
+ - Desc: 
+ - Format: 
+ - Status: 
+
 `Is public use dataset`
  - Desc: 
  - Format: 
@@ -112,6 +147,16 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `NHLBI Division`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Network`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Non-genetic use specimen restrictions based on area of use`
  - Desc: 
  - Format: 
  - Status: 
@@ -147,6 +192,11 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Related studies`
+ - Desc: 
+ - Format: 
+ - Status: 
+
+`Specific Consent Restrictions`
  - Desc: 
  - Format: 
  - Status: 
