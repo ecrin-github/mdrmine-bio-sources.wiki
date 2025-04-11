@@ -27,14 +27,14 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Fully parsed and used (raw value) for `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item
 
 `Available resources`
- - Desc: 
+ - Desc: **TODO check with other fields?**
  - Format: `Study Datasets`, `Specimens and Study Datasets`, `Specimens`
- - Status: 
+ - Status: **TODO**
 
 `Collection Type`
  - Desc: Indicates if a study is a BioLINCC study or external one
  - Format: `Open BioLINCC Study` or `Non-BioLINCC Resource`
- - Status: 
+ - Status: **Unused, not in our model?**
 
 `Accession Number`
  - Desc: BioLINCC ID (for BioLINCC studies)
@@ -42,9 +42,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Fully parsed and used as `Study.primaryIdentifier`
 
 `Background`
- - Desc: Study context/description
+ - Desc: Study context
  - Format: Free text
- - Status: 
+ - Status: Fully parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
 
 `BioLINCC URL`
  - Desc: Link to study page on BioLINCC website
@@ -162,9 +162,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Objectives`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Study objectives
+ - Format: Free text
+ - Status: Fully parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
 
 `Parent Study Contact Email`
  - Desc: 
