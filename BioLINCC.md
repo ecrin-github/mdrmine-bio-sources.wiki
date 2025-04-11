@@ -1,6 +1,14 @@
 BioLINCC (Biologic Specimen and Data Repository Information Coordinating Center) dataset
 
-TODO: info about how to get the data (context behind dataset)
+TODO: context behind dataset
+
+Direct link to export data from BioLINCC search results: https://biolincc.nhlbi.nih.gov/studies/?d=accession_number&d=acronym&d=available_resources&d=background&d=biolincc_url&d=covid_study&d=clinical_trial_urls&d=cohort_type&d=period&d=conclusions&d=conditions&d=data_restrictions_commuse&d=specimen_restrictions_commuse&d=data_restrictions_area_of_research&d=specimen_restrictions_genetic&d=specimen_genetic_allowed&d=specimen_restrictions_nongenetic&d=specific_consent_restrictions&d=design&d=extra_study_details_headers&d=hiv_study&d=has_specimens&d=has_data&d=restrictions_irb_approval&d=ingestion_status&d=is_public_use_dataset&d=mat_types&d=nhlbi_division&d=network&d=objectives&d=study_contact_email&d=study_contact_name&d=participants&d=publication_urls&d=publications&d=related_studies&d=name&d=date_open_data&d=date_open_specimens&d=website&d=study_year_ranges_text&d=study_period&d=study_type&is_not_initial=Yes&page_size=500&s=rank&so=name&so=acronym&so=available_resources&so=period&_export
+
+Export process:
+- Go on the study search page: https://biolincc.nhlbi.nih.gov/studies/
+- Click on `Table Display Options` and select all columns
+- Click on `Update columns`
+- Click on `Export these results` 
 
 ---------------------------------------------------
 
@@ -20,12 +28,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Available resources`
  - Desc: 
- - Format: 
+ - Format: `Study Datasets`, `Specimens and Study Datasets`, `Specimens`
  - Status: 
 
 `Collection Type`
- - Desc: 
- - Format: 
+ - Desc: TODO: check if correlation with ID
+ - Format: `Open BioLINCC Study` or `Non-BioLINCC Resource`
  - Status: 
 
 `Accession Number`
@@ -34,19 +42,19 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Fully parsed and used as `Study.primaryIdentifier`
 
 `Background`
- - Desc: 
- - Format: 
+ - Desc: Study context/description
+ - Format: Free text
  - Status: 
 
 `BioLINCC URL`
- - Desc: 
+ - Desc: Link to study page on BioLINCC website
  - Format: 
  - Status: 
 
 `COVID study classification`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates if the study is COVID-related or not
+ - Format: `non-COVID`, `COVID`, or empty
+ - Status: **Unused, not in our model, covered by other fields? (title, description, health condition, etc.)**
 
 `Clinical trial urls`
  - Desc: 
