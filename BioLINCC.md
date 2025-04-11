@@ -32,13 +32,13 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Collection Type`
- - Desc: TODO: check if correlation with ID
+ - Desc: Indicates if a study is a BioLINCC study or external one
  - Format: `Open BioLINCC Study` or `Non-BioLINCC Resource`
  - Status: 
 
 `Accession Number`
- - Desc: BioLINCC ID
- - Format: `HLB00010000a`, can be empty
+ - Desc: BioLINCC ID (for BioLINCC studies)
+ - Format: `HLB00010000a`, empty for non-BioLINCC studies
  - Status: Fully parsed and used as `Study.primaryIdentifier`
 
 `Background`
@@ -48,22 +48,22 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `BioLINCC URL`
  - Desc: Link to study page on BioLINCC website
- - Format: 
+ - Format: `https://biolincc.nhlbi.nih.gov/studies/acip/`, the last past is constructed from `Acronym`
  - Status: 
 
 `COVID study classification`
  - Desc: Indicates if the study is COVID-related or not
- - Format: `non-COVID`, `COVID`, or empty
+ - Format: `non-COVID`, `COVID`, `COVID-related`, or empty
  - Status: **Unused, not in our model, covered by other fields? (title, description, health condition, etc.)**
 
 `Clinical trial urls`
  - Desc: 
- - Format: 
+ - Format: Comma-separated list of CTG URLs, e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
  - Status: 
 
 `Cohort type`
- - Desc: 
- - Format: 
+ - Desc: Age inclusion criteria
+ - Format: `Adult`, `Pediatric`, `Both`, or empty for non-BioLINCC studies
  - Status: 
 
 `Commercial use data restrictions`
