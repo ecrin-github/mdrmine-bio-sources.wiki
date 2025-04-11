@@ -6,17 +6,17 @@ TODO: info about how to get the data (context behind dataset)
 
 ## List of data fields with description, info on data type/structure, and current parsing status
 
-TODO: get doc/page explaining the various fields?
+Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.gov/media/guidelines/handbook.pdf), but no real explanation of the various fields anywhere. Some fields inferred from CTG data
 
 `Study Name`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Study title, assuming it's the public title comparing to CTG data
+ - Format: Free text, contains the title acronym in parentheses, usually at the end
+ - Status: Fully parsed and used (raw value) for `Study.displayTitle` and to create a `Title` item
 
 `Acronym`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Study acronym
+ - Format: Very short text, usually all caps, can have whitespaces
+ - Status: Fully parsed and used (raw value) for `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item
 
 `Available resources`
  - Desc: 
