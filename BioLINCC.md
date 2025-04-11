@@ -29,9 +29,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Accession Number`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: BioLINCC ID
+ - Format: `HLB00010000a`, can be empty
+ - Status: Fully parsed and used as `Study.primaryIdentifier`
 
 `Background`
  - Desc: 
