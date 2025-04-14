@@ -54,7 +54,7 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Fully parsed (raw value) and used for protocol DO `ObjectIdentifier`
 
 `Title of the trial`
-- Desc: Study title (scientific title?)
+- Desc: Study scientific title
 - Format: Free text
 - Status: Fully parsed and used as display and scientific title
 
