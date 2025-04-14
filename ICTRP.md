@@ -36,9 +36,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 ## List of data fields with description, info on data type/structure, and current parsing status
 
 `TrialID`
-- Desc: Main trial ID
-- Format: Registry ID
-- Status: Parsed and used, country code suffix removed for EUCTR trials
+- Desc: Main trial ID, from the source registry used
+- Format: `CTIS2022-500186-27-00`, EUCTR2004-000007-18`, **TODO: more info on ID prefixing**
+- Status: Parsed and used for `Study.primaryIdentifier` and registry-specific fields (`Study.euctrID`, `Study.ctisID`, `Study.nctID`), country code suffix and prefix removed for EUCTR trials, prefix removed for CTIS trials
 
 `Last_update`
 - Desc: Date of last update to the trial data
