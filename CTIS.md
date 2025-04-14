@@ -84,7 +84,7 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 - Status: Fully parsed and used
 
 `Number of participants enrolled`
-- Desc: Global trial planned enrolment
+- Desc: Global trial planned enrolment (in the EEA only?)
 - Format: Number
 - Status: Fully parsed and used
 
