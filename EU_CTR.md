@@ -391,11 +391,11 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `secondary_ids.secondary_id.sec_id`
 - Desc: Trial secondary ID number
-- Format: Free text, valid IDs should not contain whitespaces
+- Format: Free text, valid IDs should not contain whitespaces, can be a project code, see `secondary_ids.secondary_id.issuing_authority` for possible ID types
 - Status: Partially parsed and used (see `secondary_ids.secondary_id`), some filtering of N/A and placeholder values
 
 `secondary_ids.secondary_id.issuing_authority`
-- Desc: Secondary ID issuing authority (type)
+- Desc: Secondary ID issuing authority (type/registry)
 - Format: Mostly values from a limited list but can be anything, most common are `Sponsor Protocol Code`, which seems to appear for every trial, `EUCTR Parent ID` which is there for almost half of the trials, `US NCT Number`, `ISRCTN Number`, and `IND` or `IND number`
 - Status: Partially parsed and used (see `secondary_ids.secondary_id`), no normalisation/link to CV, some filtering of N/A and placeholder values
 
