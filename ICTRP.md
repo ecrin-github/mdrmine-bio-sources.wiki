@@ -37,7 +37,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `TrialID`
 - Desc: Main trial ID, from the source registry used
-- Format: `CTIS2022-500186-27-00`, EUCTR2004-000007-18`, **TODO: more info on ID prefixing**
+- Format: `CTIS2022-500186-27-00`, EUCTR2004-000007-18`, **TODO: more info on ID prefixing**, can be null? check with `secondaryIDs`
 - Status: Parsed and used for `Study.primaryIdentifier` and registry-specific fields (`Study.euctrID`, `Study.ctisID`, `Study.nctID`), country code suffix and prefix removed for EUCTR trials, prefix removed for CTIS trials
 
 `Last_update`
