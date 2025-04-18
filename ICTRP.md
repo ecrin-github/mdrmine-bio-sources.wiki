@@ -46,8 +46,8 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Parsed and used in various places
 
 `SecondaryIDs`
-- Desc: List of various secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
-- Format: Semicolon-separated list of IDs (e.g. `001621-H;10001621`), single value without semicolons, can be a free text value (e.g. `Clinical Trials.gov identifier: NCT01227889`) or garbage/placeholders (e.g. `NCT00000000`), or a "null-like" value (e.g. `nil known`, `not available`)
+- Desc: List of various secondary IDs
+- Format: Semicolon-separated list of IDs (e.g. `001621-H;10001621`) or single value without semicolons, can be an award/project grant number (e.g. `P30CA015704`, `U10CA180821`), the study department/field? (e.g. `SMPHMEDICINEHEM-ONC`, `DSIR 84-CTS`), a protocol code (e.g. `9785-CL-0123`), a free text value (e.g. `Clinical Trials.gov identifier: NCT01227889`), garbage/placeholders (e.g. `NCT00000000`, `BAY80-6946` (molecule)), or a "null-like" value (e.g. `nil known`, `not available`)
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
