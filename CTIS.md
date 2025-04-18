@@ -43,6 +43,16 @@ Trial number | Protocol code | Title of the trial | Overall trial status | Locat
 
 ## List of data fields with description, info on data type/structure, and current parsing status
 
+Most fields explained here:
+
+- https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf
+- https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-full-trial-information_en.pdf
+- https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-trial-documents_en.pdf
+- https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-trial-results_en.pdf
+- https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-locations-contact-points_en.pdf
+
+Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.aemps.gob.es/legislacion/espana/investigacionClinica/docs/CTIS-Guidance.pdf
+
 `Trial number`
 - Desc: CTIS trial ID
 - Format: `2023-504518-31-00`
