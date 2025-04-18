@@ -37,7 +37,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `TrialID`
 - Desc: Main trial ID, from the source registry used
-- Format: `CTIS2022-500186-27-00`, EUCTR2004-000007-18`, **TODO: more info on ID prefixing**, can be null? check with `secondaryIDs`
+- Format: Most of the time an ID format (e.g. `CTIS2022-500186-27-00`, EUCTR2004-000007-18`), can be a "null-like" value (e.g. `nil known`, `not available`)? or just NULL, to check, can also be a free text value? to check with `SecondaryIDs`  **TODO: more info on ID prefixing**
 - Status: Parsed and used for `Study.primaryIdentifier` and registry-specific fields (`Study.euctrID`, `Study.ctisID`, `Study.nctID`), country code suffix and prefix removed for EUCTR trials, prefix removed for CTIS trials
 
 `Last_update`
@@ -47,7 +47,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 
 `SecondaryIDs`
 - Desc: List of various secondary IDs, can contain IDs not unique to 1 trial (e.g. project ID, P30CA015704)
-- Format: Semicolon-separated list (e.g. `001621-H;10001621`), single value without semicolons or NULL
+- Format: Semicolon-separated list of IDs (e.g. `001621-H;10001621`), single value without semicolons, can be a free text value (e.g. `Clinical Trials.gov identifier: NCT01227889`) or garbage/placeholders (e.g. `NCT00000000`), or a "null-like" value (e.g. `nil known`, `not available`)
 - Status: **Parsed but unused as there are non-unique IDs**
 
 `public_title`
