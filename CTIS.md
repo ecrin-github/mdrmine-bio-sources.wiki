@@ -54,8 +54,8 @@ Most fields explained here:
 Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.aemps.gob.es/legislacion/espana/investigacionClinica/docs/CTIS-Guidance.pdf
 
 `Trial number`
-- Desc: CTIS trial ID
-- Format: `2023-504518-31-00`
+- Desc: CTIS trial ID, created when submitting to CTIS (even if EudraCT number exists)
+- Format: `2023-504518-31-00`, last 2 digits indicate a re-submission (`00` for no re-submission, `01` for 1 re-submission, etc.)
 - Status: Fully parsed and used
 
 `Protocol code`
