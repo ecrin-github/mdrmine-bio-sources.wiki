@@ -55,7 +55,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 
 `Trial number`
 - Desc: CTIS trial ID, created when submitting to CTIS (even if EudraCT number exists)
-- Format: `2023-504518-31-00`, last 2 digits indicate a re-submission (`00` for no re-submission, `01` for 1 re-submission, etc.)
+- Format: `2023-504518-31-00`, first 4 digits is year of submission, the next 6 digits are sequential? (= incremented id common for all trials), last 2 digits indicate a re-submission (`00` for no re-submission, `01` for 1 re-submission, etc.)
 - Status: Fully parsed and used
 
 `Protocol code`
