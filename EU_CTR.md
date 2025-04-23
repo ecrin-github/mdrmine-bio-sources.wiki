@@ -387,7 +387,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_ids.secondary_id`
 - Desc: Trial secondary ID number and issuing authority
 - Format: Contains one `secondary_ids.secondary_id.sec_id` and one `secondary_ids.secondary_id.issuing_authority` field
-- Status: Partially parsed and used as to create `StudyIdentifier` items, and used when issuing authority is `Sponsor Protocol Code` to create protocol DO with an `ObjectIdentifier`
+- Status: Partially parsed and used to set `Study.nctID`, create `StudyIdentifier` items, and used when issuing authority is `Sponsor Protocol Code` to create protocol DO with an `ObjectIdentifier`, not parsing depending on ID type otherwise
 
 `secondary_ids.secondary_id.sec_id`
 - Desc: Trial secondary ID number
