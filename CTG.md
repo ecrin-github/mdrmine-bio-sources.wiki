@@ -123,7 +123,7 @@ Explanation of the various fields comes from these CTG pages:
 `Other IDs`
  - Desc: Other IDs linked to the trial (other registries, NIH grant number, protocol number, etc.)
  - Format: Pipe-separated list of IDs, eventually with whitespaces/id label (e.g. `Protocol Number: N3300A`)
- - Status: Partially parsed and used, EUCTR ID to `Study.euctr_id` and CTIS ID to `Study.ctis_id`, **otherwise unused for duplicate identifier reasons (as in other sources**
+ - Status: Partially parsed and used, EUCTR ID to `Study.euctr_id` and CTIS ID to `Study.ctis_id`, other IDs used to create `StudyIdentifier` items (not parsing depending on the type of ID (protocol, etc.))
 
 `Start Date`
  - Desc: Actual or estimated study start date
