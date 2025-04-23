@@ -38,7 +38,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `TrialID`
 - Desc: Main trial ID, from the source registry used
 - Format: Most of the time an ID format (e.g. `CTIS2022-500186-27-00`, `EUCTR2004-000007-18`), can be a "null-like" value (e.g. `nil known`, `not available`)? or just NULL, to check, can also be a free text value? to check with `SecondaryIDs`  **TODO: more info on ID prefixing**
-- Status: Parsed and used for `Study.primaryIdentifier` and registry-specific fields (`Study.euctrID`, `Study.ctisID`, `Study.nctID`), country code suffix and prefix removed for EUCTR trials, prefix removed for CTIS trials
+- Status: Partially parsed and used with `SecondaryIDs` for `Study.primaryIdentifier`, `Study.euctrID`, `Study.nctID`, prefix and suffix removed for EUCTR and CTIS ids, only CTIS ID is used as `primaryIdentifier`, other IDs are used for `StudyIdentifier` items (not parsing depending on id "type")
 
 `Last_update`
 - Desc: Date of last update to the trial data
@@ -48,7 +48,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `SecondaryIDs`
 - Desc: List of various secondary IDs
 - Format: Semicolon-separated list of IDs (e.g. `001621-H;10001621`) or single value without semicolons, can be an award/project grant number (e.g. `P30CA015704`, `U10CA180821`), the study department/field? (e.g. `SMPHMEDICINEHEM-ONC`, `DSIR 84-CTS`), a protocol code (e.g. `9785-CL-0123`), a free text value (e.g. `Clinical Trials.gov identifier: NCT01227889`), garbage/placeholders (e.g. `NCT00000000`, `BAY80-6946` (molecule)), or a "null-like" value (e.g. `nil known`, `not available`)
-- Status: **Parsed but unused as there are non-unique IDs**
+- Status: See `TrialID`
 
 `public_title`
 - Desc: Lay title or duplicate of `Scientific_title`
