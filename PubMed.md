@@ -9,48 +9,48 @@ Code to download PubMed IDs and transforming them into [InterMine XML items](htt
 These classes and fields are all from the core InterMine model.
 
 `Publication.abstractText`
-- Desc: 
-- Format: 
+- Desc: Publication abstract
+- Format: Free text
 
 `Publication.doi`
-- Desc: 
-- Format: 
+- Desc: DOI
+- Format: DOI
 
 `Publication.firstAuthor`
-- Desc: 
-- Format: 
+- Desc: Publication main author
+- Format: `{last name} {first name} {middle name initial, optional}`
 
 `Publication.issue`
-- Desc: 
-- Format: 
+- Desc: Publication issue number
+- Format: Usually a number, or other formats: `17-18`, `6S`, `4 Suppl 3`, `48 Pt B`
 
 `Publication.journal`
-- Desc: 
-- Format: 
+- Desc: Publication journal name
+- Format: Free text (shortened) name of journal
 
 `Publication.month`
-- Desc: 
-- Format: 
+- Desc: Study publication month
+- Format: First 3 letters of month
 
 `Publication.pages`
-- Desc: 
-- Format: 
+- Desc: Study publication page number
+- Format: Most of the time a number or range, can sometimes contain letters (e.g. `e031532`)
 
 `Publication.pubMedId`
-- Desc: 
-- Format: 
+- Desc: Publication PubMed ID
+- Format: 8-digit number (e.g. `16310551`)
 
 `Publication.title`
-- Desc: 
-- Format: 
+- Desc: Study publication title
+- Format: Free text
 
 `Publication.volume`
-- Desc: 
-- Format: 
+- Desc: Publication volume number
+- Format: See `Publication.issue`
 
 `Publication.year`
-- Desc: 
-- Format: 
+- Desc: Study publication year
+- Format: Number
 
 `Author.firstName`
 - Desc: 
