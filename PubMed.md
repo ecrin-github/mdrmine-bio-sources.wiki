@@ -4,7 +4,7 @@ Code to download PubMed IDs and transforming them into [InterMine XML items](htt
 
 ---
 
-### List of data fields with description and info on data type/structure
+### List core InterMine model fields populated by PubMed data with description and info on data type/structure
 
 These classes and fields are all from the core InterMine model.
 
@@ -53,21 +53,21 @@ These classes and fields are all from the core InterMine model.
 - Format: Number
 
 `Author.firstName`
-- Desc: 
-- Format: 
+- Desc: /
+- Format: Always empty
 
 `Author.initials`
-- Desc: 
-- Format: 
+- Desc: /
+- Format: Always empty
 
 `Author.lastName`
-- Desc: 
-- Format: 
+- Desc: /
+- Format: Always empty
 
 `Author.name`
-- Desc: 
-- Format: 
+- Desc: Author name
+- Format: Usually `{last name} {first name} {middle name initial, optional}`, can also be a group of people (e.g. `A5288 team`)
 
 `MeshTerm.name`
-- Desc: 
-- Format: 
+- Desc: MeSH CV term, "MeSH (Medical Subject Headings) is the NLM controlled vocabulary thesaurus used for indexing articles for PubMed."
+- Format: Free text terms (can contain commas), comma-separated for sub-categories (e.g. `Anemia, Hemolytic, Autoimmune`)
