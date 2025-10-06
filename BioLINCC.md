@@ -28,7 +28,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Available resources`
  - Desc: **TODO check with other fields?**
- - Format: `Study Datasets`, `Specimens and Study Datasets`, `Specimens`
+ - Format: `Study Datasets`, `Specimens and Study Datasets`, or `Specimens`
  - Status: **TODO**
 
 `Collection Type`
@@ -49,7 +49,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `BioLINCC URL`
  - Desc: Link to study page on BioLINCC website
  - Format: `https://biolincc.nhlbi.nih.gov/studies/acip/`, the last past is constructed from `Acronym`
- - Status: 
+ - Status: Fully parsed and used to create a registry entry DO instance
 
 `COVID study classification`
  - Desc: Indicates if the study is COVID-related or not
@@ -57,14 +57,14 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: **Unused, not in our model, covered by other fields? (title, description, health condition, etc.)**
 
 `Clinical trial urls`
- - Desc: 
+ - Desc: Links to ClinicalTrials.gov registry entries
  - Format: Comma-separated list of CTG URLs, e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
- - Status: 
+ - Status: **TODO**
 
 `Cohort type`
  - Desc: Age inclusion criteria
  - Format: `Adult`, `Pediatric`, `Both`, or empty for non-BioLINCC studies
- - Status: 
+ - Status: Fully parsed and used for `Study.minAge`, `Study.minAgeUnit`, `Study.maxAge`, `Study.maxAgeUnit`
 
 `Commercial use data restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the data or not
@@ -74,7 +74,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Commercial use specimen restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the specimen or not?
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: **TODO, ?*
+ - Status: **TODO, ?**
 
 `Conclusions`
  - Desc: Study conclusions (outcomes?)
