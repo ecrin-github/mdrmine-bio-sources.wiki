@@ -87,14 +87,14 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Partially parsed and used to create `StudyCondition` items, no link to any CV, no handling of commas in values
 
 `Data restrictions based on area of research`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates if there are restrictions for data access based on the area of research?
+ - Format: `No`, `Yes`, or `Not Applicable`
+ - Status: **TODO, `ObjDataset.consentResearchType?`**
 
 `Design`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Study features and general trial description, can contain IEC and primary/secondary outcomes
+ - Format: Free text
+ - Status: TODO, usage?
 
 `Extra Study Details`
  - Desc: 
@@ -103,12 +103,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Genetic use area of research restrictions`
  - Desc: 
- - Format: 
+ - Format: `Not Applicable`, `Yes`, or `No`
  - Status: 
 
 `Genetic use of specimens allowed?`
  - Desc: 
- - Format: 
+ - Format: `Not Applicable`, `Yes`, `Yes, For Some Specimens`, or `No`
  - Status: 
 
 `HIV study classification`
