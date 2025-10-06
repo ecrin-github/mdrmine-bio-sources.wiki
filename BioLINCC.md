@@ -83,8 +83,8 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Conditions`
  - Desc: Study health conditions
- - Format: Comma-separated list of condition names (**CV?**)
- - Status: Partially parsed and used to create `StudyCondition` items, no link to any CV
+ - Format: Comma-separated list of condition names (**CV?**), can have commas in values, e.g. `Diabetes Mellitus, Diabetes Mellitus, Type 2`
+ - Status: Partially parsed and used to create `StudyCondition` items, no link to any CV, no handling of commas in values
 
 `Data restrictions based on area of research`
  - Desc: 
