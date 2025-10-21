@@ -76,7 +76,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Location(s) and recruitment status`
 - Desc: Study countries and their status
 - Format: Comma-separated tuples of format `country:status`
-- Status: Partially parsed and used, no link to CV countries
+- Status: Almost fully parsed and used to create StudyCountry items with link to CV countries not everything matches to a CV country
 
 `Age group`
 - Desc: "General" age ranges inclusion criteria
