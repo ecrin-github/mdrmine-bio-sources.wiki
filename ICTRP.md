@@ -178,7 +178,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Countries`
 - Desc: List of study countries
 - Format: Semicolon-separated list of country names
-- Status: Partially parsed and used (no CV reference and no standardisation of country name)
+- Status: Almost fully parsed and used to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
 
 `Conditions`
 - Desc: List of study conditions
