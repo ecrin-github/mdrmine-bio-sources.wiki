@@ -277,7 +277,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `countries.country2`
 - Desc: Study country
 - Format: Country/region name (e.g. `European Union`)
-- Status: Partially parsed, no normalisation of country names/link to CV countries
+- Status: Almost fully parsed and used to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
 
 `health_condition_code`
 - Desc: List of MeSH Tree codes and terms for the health condition of `main.hc_freetext`
