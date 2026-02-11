@@ -112,9 +112,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: **TODO, could be used for **ObjDataset.consentDetails?**
 
 `HIV study classification`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates if the study is about HIV, is related to HIV, or neither
+ - Format: `non-HIV`, `HIV`, or `HIV-related`
+ - Status: **TODO, could be used for StudyCondition?**
 
 `Has Specimens`
  - Desc: 
