@@ -118,37 +118,37 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Has Specimens`
  - Desc: 
- - Format: 
+ - Format: `True` or `False`
  - Status: 
 
 `Has Study Datasets`
  - Desc: 
- - Format: 
+ - Format: `True` or `False`
  - Status: 
 
 `IRB approval required for data`
  - Desc: 
- - Format: 
+ - Format: `True` or `False`
  - Status: 
 
 `Ingestion Status`
  - Desc: 
- - Format: 
+ - Format: `Released` (or no value)
  - Status: 
 
 `Is public use dataset`
  - Desc: 
- - Format: 
+ - Format: `No` or `Yes`
  - Status: 
 
 `Material Types`
  - Desc: 
- - Format: 
+ - Format: Comma-separated list of "controlled" values
  - Status: 
 
 `NHLBI Division`
  - Desc: 
- - Format: 
+ - Format: `DCVS`, `DLD`, `DBDR`, `CTRIS`, or `All` 
  - Status: 
 
 `Network`
