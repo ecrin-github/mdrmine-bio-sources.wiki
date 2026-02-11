@@ -97,19 +97,19 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: TODO, usage?
 
 `Extra Study Details`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Indicates existing additional fields on the web entry regarding study (e.g. "Available Data", or "Additional Study Information"), the field value does not seem to be in the data though
+ - Format: Comma-separated list with values from a limited list of possible values
+ - Status: Unused
 
 `Genetic use area of research restrictions`
- - Desc: 
+ - Desc: Indicates if there are restrictions regarding area of research for genetic use
  - Format: `Not Applicable`, `Yes`, or `No`
- - Status: 
+ - Status: **TODO, should be used for ObjDataset.consentGeneticOnly?**
 
 `Genetic use of specimens allowed?`
- - Desc: 
+ - Desc: ?
  - Format: `Not Applicable`, `Yes`, `Yes, For Some Specimens`, or `No`
- - Status: 
+ - Status: **TODO, could be used for **ObjDataset.consentDetails?**
 
 `HIV study classification`
  - Desc: 
