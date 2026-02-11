@@ -117,24 +117,24 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: **TODO, could be used for StudyCondition?**
 
 `Has Specimens`
- - Desc: 
+ - Desc: Indicates if study has biospecimens data available (subject to request approval)
  - Format: `True` or `False`
  - Status: 
 
 `Has Study Datasets`
- - Desc: 
+ - Desc: Indicates if study has clinical data available (subject to request approval)
  - Format: `True` or `False`
  - Status: 
 
 `IRB approval required for data`
- - Desc: 
+ - Desc: Likely indicates if an Institutional Review Board (IRB) must approve data access requests
  - Format: `True` or `False`
  - Status: 
 
 `Ingestion Status`
- - Desc: 
+ - Desc: ?
  - Format: `Released` (or no value)
- - Status: 
+ - Status: Unused
 
 `Is public use dataset`
  - Desc: 
