@@ -58,8 +58,8 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 
 `Clinical trial urls`
  - Desc: Links to ClinicalTrials.gov registry entries
- - Format: Comma-separated list of CTG URLs, e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
- - Status: **TODO**
+ - Format: Comma-separated list of CTG URLs (most of the time only 1 URL), e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
+ - Status: Parsed and used to create registry DO instances, could possibly be used to merge trials with CTG, but multiple BioLINCC studies point to the same NCT IDs
 
 `Cohort type`
  - Desc: Age inclusion criteria
