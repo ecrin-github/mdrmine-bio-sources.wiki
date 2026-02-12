@@ -137,29 +137,29 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Unused
 
 `Is public use dataset`
- - Desc: 
+ - Desc: TODO
  - Format: `No` or `Yes`
  - Status: 
 
 `Material Types`
- - Desc: 
- - Format: Comma-separated list of "controlled" values
+ - Desc: Types of biospecimens collected?
+ - Format: Comma-separated list of "controlled" values (e.g. `Plasma, Serum, Urine`)
  - Status: 
 
 `NHLBI Division`
- - Desc: 
+ - Desc: Relevant NHLBI Division for the area of research of the study
  - Format: `DCVS`, `DLD`, `DBDR`, `CTRIS`, or `All` 
  - Status: 
 
 `Network`
- - Desc: 
- - Format: 
+ - Desc: Clinical trial network/study program
+ - Format: Value among "controlled" values (e.g. `Asthma Clinical Research Network (ACRN)`)
  - Status: 
 
 `Non-genetic use specimen restrictions based on area of use`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Likely indicates if there are restrictions for non-genetic specimen use based on research area
+ - Format: `Not Applicable`, `No`, or `Yes`
+ - Status: Unused, not in our model?
 
 `Objectives`
  - Desc: Study objectives
@@ -167,33 +167,33 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Fully parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
 
 `Parent Study Contact Email`
- - Desc: 
- - Format: 
+ - Desc: Study contact email?
+ - Format: Email
  - Status: 
 
 `Parent Study Contact Name`
- - Desc: 
- - Format: 
+ - Desc: Study contact person name
+ - Format: Free text, name sometimes with title and affiliation, e.g. `Dr. Eser Tolunay, NHLBI`
  - Status: 
 
 `Participants`
- - Desc: 
- - Format: 
+ - Desc: Info about participants: number of participants in total, in each group, inclusion/exclusion criteria, etc.
+ - Format: Free text
  - Status: 
 
 `Publication urls`
- - Desc: 
- - Format: 
+ - Desc: PubMed study publications links
+ - Format: Comma-separated list of URLs
  - Status: 
 
 `Publications`
- - Desc: 
- - Format: 
+ - Desc: Study publications info in various formats
+ - Format: Free text, can be a link, citation(s), HTML links to publications or documents with lists of publications related to the study
  - Status: 
 
 `Related studies`
- - Desc: 
- - Format: 
+ - Desc: List of related studies
+ - Format: Comma-separated list of studies (free text) - note: studies can also contain commas
  - Status: 
 
 `Specific Consent Restrictions`
