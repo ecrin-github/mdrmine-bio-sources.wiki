@@ -137,9 +137,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Unused
 
 `Is public use dataset`
- - Desc: TODO
+ - Desc: ? (not if dataset is public or not)
  - Format: `No` or `Yes`
- - Status: 
+ - Status: Unused
 
 `Material Types`
  - Desc: Types of biospecimens collected?
@@ -197,36 +197,36 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Specific Consent Restrictions`
- - Desc: 
- - Format: 
+ - Desc: Indicates specific restrictions for data use
+ - Format: Free text (sometimes `None` or `None.`)
  - Status: 
 
 `Study Open Date (Data)`
- - Desc: 
- - Format: 
+ - Desc: Date at which clinical data was made available for request?
+ - Format: `MM/DD/YYYY 00:00:00`
  - Status: 
 
 `Study Open Date (Specimens)`
- - Desc: 
- - Format: 
+ - Desc: Date at which biospecimen data was made available for request?
+ - Format: `MM/DD/YYYY 00:00:00`
  - Status: 
 
 `Study Website`
- - Desc: 
- - Format: 
+ - Desc: Link to study or clinical trial network website
+ - Format: URL
  - Status: 
 
 `Study Years`
- - Desc: 
- - Format: 
+ - Desc: Studies start and end years
+ - Format: Mostly `YYYY-YYYY` (if only 1 study), but can also be a comma-separated list of those values with protocol number/study in parentheses (e.g. `2010-2011 (Protocol 2), 2010-2014 (Protocol 1), 2011-2014 (Protocol 3 and Protocol 4)`), last `YYYY` can also be replaced by `Ongoing`
  - Status: 
 
 `Study period`
- - Desc: 
- - Format: 
+ - Desc: Same as `Study Years` but sometimes with more granularity
+ - Format: Free text, no standard format
  - Status: 
 
 `Study type`
- - Desc: 
- - Format: 
- - Status: 
+ - Desc: Study type (not clinical study type)
+ - Format: `Clinical Trial`, `Epidemiology Study`, `Clinical Trial/Epidemiology Study`, `Program Evaluation`
+ - Status: **TODO: clarification needed on what to map these values too, one could assume that the existence of "Clinical Trial/Epidemiology" would mean clinical trial is interventional and epidemiology study is observational**
