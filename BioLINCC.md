@@ -27,9 +27,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Fully parsed and used (raw value) for `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item
 
 `Available resources`
- - Desc: **TODO check with other fields?**
+ - Desc: Same field as `Has Specimens` and `Has Study Datasets` but text instead of boolean
  - Format: `Study Datasets`, `Specimens and Study Datasets`, or `Specimens`
- - Status: **TODO**
+ - Status: Unused, see `Has Specimens` and `Has Study Datasets`
 
 `Collection Type`
  - Desc: Indicates if a study is a BioLINCC study or external one
@@ -179,7 +179,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Participants`
  - Desc: Info about participants: number of participants in total, in each group, inclusion/exclusion criteria, etc.
  - Format: Free text
- - Status: 
+ - Status: Partially used, raw value used to set `Study.iec`
 
 `Publication urls`
  - Desc: PubMed study publications links
