@@ -219,12 +219,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study Years`
  - Desc: Studies start and end years
  - Format: Mostly `YYYY-YYYY` (if only 1 study), but can also be a comma-separated list of those values with protocol number/study in parentheses (e.g. `2010-2011 (Protocol 2), 2010-2014 (Protocol 1), 2011-2014 (Protocol 3 and Protocol 4)`), last `YYYY` can also be replaced by `Ongoing`
- - Status: 
+ - Status: Fully parsed and used to set `Study.startDate` and `Study.endDate`, however these are just years so we have to add an arbitrary month and day to make these dates (01-01 for startDate and 12-31 for endDate)
 
 `Study period`
  - Desc: Same as `Study Years` but sometimes with more granularity
  - Format: Free text, no standard format
- - Status: 
+ - Status: **TODO, could be used to set `Study.startDate` and `Study.endDate`**
 
 `Study type`
  - Desc: Study type (not clinical study type)
