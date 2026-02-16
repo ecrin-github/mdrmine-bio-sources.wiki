@@ -10,6 +10,8 @@ Export process:
 - Click on `Update columns`
 - Click on `Export these results` 
 
+Note: exported data is missing `Dataset(s) Last Updated` field
+
 ---------------------------------------------------
 
 ## List of data fields with description, info on data type/structure, and current parsing status
