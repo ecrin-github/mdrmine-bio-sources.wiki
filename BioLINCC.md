@@ -229,4 +229,4 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study type`
  - Desc: Study type (not clinical study type)
  - Format: `Clinical Trial`, `Epidemiology Study`, `Clinical Trial/Epidemiology Study`, `Program Evaluation`
- - Status: **TODO: clarification needed on what to map these values too, one could assume that the existence of "Clinical Trial/Epidemiology" would mean clinical trial is interventional and epidemiology study is observational**
+ - Status: Parsed and used for `Study.type`
