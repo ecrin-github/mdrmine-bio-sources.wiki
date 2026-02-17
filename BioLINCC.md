@@ -71,7 +71,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Commercial use data restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the data or not
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: **TODO, `ObjDataset.consentNonCommercial`**
+ - Status: Parsed and used for `ObjDataset.restrictCommercial`
 
 `Commercial use specimen restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the specimen or not?
@@ -91,7 +91,8 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Data restrictions based on area of research`
  - Desc: Indicates if there are restrictions for data access based on the area of research?
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: **TODO, `ObjDataset.consentResearchType?`**
+ - Status: Parsed and used for `ObjDataset.restrictResearchType`
+
 
 `Design`
  - Desc: Study features and general trial description, can contain IEC and primary/secondary outcomes
@@ -126,12 +127,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Has Study Datasets`
  - Desc: Indicates if study has clinical data available (subject to request approval)
  - Format: `True` or `False`
- - Status: 
+ - Status: Parsed and used to create `DataObject` + `ObjDataset` items
 
 `IRB approval required for data`
- - Desc: Likely indicates if an Institutional Review Board (IRB) must approve data access requests
+ - Desc: Indicates if an Institutional Review Board (IRB) from the applicant's institution must review and approve data access requests or not, in case the IRB only needs to state the project is exempt from review (see Table 3.1 in the [BioLINCC user guide](https://biolincc.nhlbi.nih.gov/media/BioLINCC_User_Guide_05Jan2026.pdf))
  - Format: `True` or `False`
- - Status: 
+ - Status: Parsed and used for `ObjDataset.consentDetails`
 
 `Ingestion Status`
  - Desc: ?
