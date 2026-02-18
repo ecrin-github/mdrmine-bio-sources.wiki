@@ -151,7 +151,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `NHLBI Division`
  - Desc: Relevant NHLBI Division for the area of research of the study
  - Format: `DCVS`, `DLD`, `DBDR`, `CTRIS`, or `All` 
- - Status: 
+ - Status: **TODO: unused, could be used for `Organisation`?**
 
 `Network`
  - Desc: Clinical trial network/study program
@@ -216,7 +216,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study Website`
  - Desc: Link to study or clinical trial network website
  - Format: URL
- - Status: 
+ - Status: Parsed and used to create `DataObject` + `ObjectInstance` items
 
 `Study Years`
  - Desc: Studies start and end years
