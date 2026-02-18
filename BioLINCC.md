@@ -76,7 +76,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Commercial use specimen restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the specimen or not?
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: **TODO, ?**
+ - Status: Parsed and used for `ObjDataset.restrictCommercial`
 
 `Conclusions`
  - Desc: Study conclusions (outcomes?)
@@ -93,7 +93,6 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Format: `No`, `Yes`, or `Not Applicable`
  - Status: Parsed and used for `ObjDataset.restrictResearchType`
 
-
 `Design`
  - Desc: Study features and general trial description, can contain IEC and primary/secondary outcomes
  - Format: Free text
@@ -107,12 +106,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Genetic use area of research restrictions`
  - Desc: Indicates if there are restrictions regarding area of research for genetic use
  - Format: `Not Applicable`, `Yes`, or `No`
- - Status: **TODO, should be used for ObjDataset.consentGeneticOnly?**
+ - Status: Parsed and used for `ObjDataset.restrictResearchType` and `ObjDataset.consentDetails`
 
 `Genetic use of specimens allowed?`
  - Desc: ?
  - Format: `Not Applicable`, `Yes`, `Yes, For Some Specimens`, or `No`
- - Status: **TODO, could be used for **ObjDataset.consentDetails?**
+ - Status: Parsed and used for `ObjDataset.consentDetails?`
 
 `HIV study classification`
  - Desc: Indicates if the study is about HIV, is related to HIV, or neither
@@ -122,7 +121,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Has Specimens`
  - Desc: Indicates if study has biospecimens data available (subject to request approval)
  - Format: `True` or `False`
- - Status: 
+ - Status: Parsed and used to create or not `DataObject` + `ObjDataset` items
 
 `Has Study Datasets`
  - Desc: Indicates if study has clinical data available (subject to request approval)
@@ -147,7 +146,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Material Types`
  - Desc: Types of biospecimens collected?
  - Format: Comma-separated list of "controlled" values (e.g. `Plasma, Serum, Urine`)
- - Status: 
+ - Status: Used to create an `ObjectDescription` item
 
 `NHLBI Division`
  - Desc: Relevant NHLBI Division for the area of research of the study
@@ -162,7 +161,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Non-genetic use specimen restrictions based on area of use`
  - Desc: Likely indicates if there are restrictions for non-genetic specimen use based on research area
  - Format: `Not Applicable`, `No`, or `Yes`
- - Status: Unused, not in our model?
+ - Status: Parsed and used for `ObjDataset.restrictResearchType` and `ObjDataset.consentDetails`
 
 `Objectives`
  - Desc: Study objectives
@@ -202,17 +201,17 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Specific Consent Restrictions`
  - Desc: Indicates specific restrictions for data use
  - Format: Free text (sometimes `None` or `None.`)
- - Status: 
+ - Status: Parsed and used for `ObjDataset.consentDetails` (for both IPD and biospecimens datasets)
 
 `Study Open Date (Data)`
  - Desc: Date at which clinical data was made available for request?
  - Format: `MM/DD/YYYY 00:00:00`
- - Status: 
+ - Status: Parsed and used for `DataObject.publicationYear`
 
 `Study Open Date (Specimens)`
  - Desc: Date at which biospecimen data was made available for request?
  - Format: `MM/DD/YYYY 00:00:00`
- - Status: 
+ - Status: Parsed and used for `DataObject.publicationYear`
 
 `Study Website`
  - Desc: Link to study or clinical trial network website
