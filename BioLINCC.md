@@ -154,7 +154,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: **TODO: unused, could be used for `Organisation`?**
 
 `Network`
- - Desc: Clinical trial network/study program
+ - Desc: Clinical trial network/research program
  - Format: Value among "controlled" values (e.g. `Asthma Clinical Research Network (ACRN)`)
  - Status: Partially parsed and used to create `Organisation` items, no link to ROR and no `contribType` for now
 
