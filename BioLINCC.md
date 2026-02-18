@@ -156,7 +156,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Network`
  - Desc: Clinical trial network/study program
  - Format: Value among "controlled" values (e.g. `Asthma Clinical Research Network (ACRN)`)
- - Status: 
+ - Status: Partially parsed and used to create `Organisation` items, no link to ROR and no `contribType` for now
 
 `Non-genetic use specimen restrictions based on area of use`
  - Desc: Likely indicates if there are restrictions for non-genetic specimen use based on research area
@@ -174,7 +174,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: 
 
 `Parent Study Contact Name`
- - Desc: Study contact person name
+ - Desc: Study contact person name?
  - Format: Free text, name sometimes with title and affiliation, e.g. `Dr. Eser Tolunay, NHLBI`
  - Status: 
 
@@ -196,7 +196,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Related studies`
  - Desc: List of related studies
  - Format: Comma-separated list of studies (free text) - note: studies can also contain commas
- - Status: 
+ - Status: **TODO: should be used for `Relationship` items**
 
 `Specific Consent Restrictions`
  - Desc: Indicates specific restrictions for data use
