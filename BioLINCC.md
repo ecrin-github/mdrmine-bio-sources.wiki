@@ -171,12 +171,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Parent Study Contact Email`
  - Desc: Study contact email?
  - Format: Email
- - Status: 
+ - Status: Unused, not in the MDR model
 
 `Parent Study Contact Name`
  - Desc: Study contact person name?
  - Format: Free text, name sometimes with title and affiliation, e.g. `Dr. Eser Tolunay, NHLBI`
- - Status: 
+ - Status: Parsed and used for `Person.fullName`
 
 `Participants`
  - Desc: Info about participants: number of participants in total, in each group, inclusion/exclusion criteria, etc.
