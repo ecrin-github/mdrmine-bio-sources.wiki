@@ -21,12 +21,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study Name`
  - Desc: Study title, assuming it's the public title comparing to CTG data
  - Format: Free text, contains the title acronym in parentheses, usually at the end
- - Status: Fully parsed and used (raw value) for `Study.displayTitle` and to create a `Title` item
+ - Status: Parsed and used (raw value) for `Study.displayTitle` and to create a `Title` item
 
 `Acronym`
  - Desc: Study acronym
  - Format: Very short text, usually all caps, can have whitespaces
- - Status: Fully parsed and used (raw value) for `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item
+ - Status: Parsed and used (raw value) for `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item
 
 `Available resources`
  - Desc: Same field as `Has Specimens` and `Has Study Datasets` but text instead of boolean
@@ -41,17 +41,17 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Accession Number`
  - Desc: BioLINCC ID (for BioLINCC studies)
  - Format: `HLB00010000a`, empty for non-BioLINCC studies
- - Status: Fully parsed and used as `Study.primaryIdentifier`
+ - Status: Parsed and used as `Study.primaryIdentifier`
 
 `Background`
  - Desc: Study context
  - Format: Free text
- - Status: Fully parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
+ - Status: Parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
 
 `BioLINCC URL`
  - Desc: Link to study page on BioLINCC website
  - Format: `https://biolincc.nhlbi.nih.gov/studies/acip/`, the last past is constructed from `Acronym`
- - Status: Fully parsed and used to create a registry entry DO instance
+ - Status: Parsed and used to create a registry entry DO instance
 
 `COVID study classification`
  - Desc: Indicates if the study is COVID-related or not
@@ -61,12 +61,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Clinical trial urls`
  - Desc: Links to ClinicalTrials.gov registry entries
  - Format: Comma-separated list of CTG URLs (most of the time only 1 URL), e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
- - Status: Parsed and used to create registry DO instances, could possibly be used to merge trials with CTG, but multiple BioLINCC studies point to the same NCT IDs
+ - Status: Partially parsed and used to create registry DO instances, as well as to set `Study.nctID` if study doesn't already have an ID and NCT ID has not been seen before (there are duplicate between studies)
 
 `Cohort type`
  - Desc: Age inclusion criteria
  - Format: `Adult`, `Pediatric`, `Both`, or empty for non-BioLINCC studies
- - Status: Fully parsed and used for `Study.minAge`, `Study.minAgeUnit`, `Study.maxAge`, `Study.maxAgeUnit`
+ - Status: Parsed and used for `Study.minAge`, `Study.minAgeUnit`, `Study.maxAge`, `Study.maxAgeUnit`
 
 `Commercial use data restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the data or not
@@ -166,7 +166,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Objectives`
  - Desc: Study objectives
  - Format: Free text
- - Status: Fully parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
+ - Status: Parsed and used (raw value) to construct `Study.briefDescription` with `Objectives`
 
 `Parent Study Contact Email`
  - Desc: Study contact email?
@@ -184,14 +184,14 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Partially used, raw value used to set `Study.iec`
 
 `Publication urls`
- - Desc: PubMed study publications links
+ - Desc: PubMed study publications links (mostly), can also be PubMed Central links or even other publications websites
  - Format: Comma-separated list of URLs
- - Status: 
+ - Status: Partially parsed and used to create `Publication` items for PubMed links, **other links are unused**
 
 `Publications`
  - Desc: Study publications info in various formats
  - Format: Free text, can be a link, citation(s), HTML links to publications or documents with lists of publications related to the study
- - Status: 
+ - Status: **Unused**
 
 `Related studies`
  - Desc: List of related studies
@@ -221,7 +221,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study Years`
  - Desc: Studies start and end years
  - Format: Mostly `YYYY-YYYY` (if only 1 study), but can also be a comma-separated list of those values with protocol number/study in parentheses (e.g. `2010-2011 (Protocol 2), 2010-2014 (Protocol 1), 2011-2014 (Protocol 3 and Protocol 4)`), last `YYYY` can also be replaced by `Ongoing`
- - Status: Fully parsed and used to set `Study.startDate` and `Study.endDate`, however these are just years so we have to add an arbitrary month and day to make these dates (01-01 for startDate and 12-31 for endDate)
+ - Status: Parsed and used to set `Study.startDate` and `Study.endDate`, however these are just years so we have to add an arbitrary month and day to make these dates (01-01 for startDate and 12-31 for endDate)
 
 `Study period`
  - Desc: Same as `Study Years` but sometimes with more granularity
