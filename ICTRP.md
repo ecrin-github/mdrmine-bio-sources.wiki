@@ -1,8 +1,34 @@
 ### Download directory
-Files available here:
+Files available here, the access to the data has become paid since 2025:
 https://worldhealthorg-my.sharepoint.com/:f:/g/personal/karamg_who_int/Eg8Fm2P5H7lCnJjDZaVLXcQBsBgP3tYXdMQITaidjK05uw?id=%2Fpersonal%2Fkaramg%5Fwho%5Fint%2FDocuments%2FICTRP%20weekly%20updates
 
-there are periodic updates and periodic full dumps of the data
+There are periodic updates and periodic full dumps of the data.
+
+These are the data providers to the ICTRP ([from the WHO website](https://www.who.int/tools/clinical-trials-registry-platform/network/data-providers)):
+- Australian New Zealand Clinical Trials Registry (ANZCTR)
+- Brazilian Clinical Trials Registry (ReBec)
+- Chinese Clinical Trial Register (ChiCTR)
+- Clinical Research Information Service (CRiS), Republic of Korea
+- ClinicalTrials.gov*
+- Clinical Trials Information System (CTIS), European Medicines Agency
+- Clinical Trials Registry - India (CTRI)
+- Cuban Public Registry of Clinical Trials (RPCEC)
+- EU Clinical Trials Register (EU-CTR), European Medicines Agency
+- German Clinical Trials Register (DRKS)
+- Iranian Registry of Clinical Trials (IRCT)
+- ISRCTN
+- International Traditional Medicine Clinical Trial Registry (ITMCTR)
+- Japan Primary Registries Network (JPRN/jRCT)
+- Lebanese Clinical Trials Registry (LBCTR)
+- Overview of Medical Research in the Netherlands (OMON)
+- Pan African Clinical Trial Registry (PACTR)
+- Peruvian Clinical Trials Registry (REPEC)
+- Sri Lanka Clinical Trials Registry (SLCTR)
+- Thai Clinical Trials Register (TCTR)
+
+*Note: the USA has formally exited WHO as of January 22, 2026 (after a one-year notice period), but the WHO website still lists ClinicalTrials.gov as a data provider. However, they seem to have removed it from the [primary registries page](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries).
+
+[Other national registries whose data is not in WHO](https://www.who.int/tools/clinical-trials-registry-platform/network/other-registries) (due to not meeting the requirements of the ICMJE)
 
 -----------
 ### Header file
