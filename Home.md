@@ -43,3 +43,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - 37k studies
   - Mostly English language, some studies are in Malay
   - No export, very few fields displayed in search results, a dozen or so fields when viewing an individual study
+- [Clinical Trial Registry of Pakistan (CTRP)](https://ctr.dra.gov.pk/)
+  - 64 studies
+  - English language
+  - Export function but only to PDF
+  - 7 fields displayed in search results, 20-30 when viewing a single study
