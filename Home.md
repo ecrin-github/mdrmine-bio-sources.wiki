@@ -5,11 +5,11 @@ Check out the data description for the various sources: [CTIS](./CTIS), [EU_CTR]
 Check out also: [merging priorities explanation](./Merging-priorities), [Notes on handling duplicate studies](./Notes-on-handling-duplicate-studies)
 
 #### List of other sources/registries not included in MDRMine so far
-- [ISRCTN (UK)](https://www.isrctn.com/search?q=)
+- [ISRCTN](https://www.isrctn.com/search?q=) (UK)
   - 27k studies
   - Registry already included already in WHO, but has a lot more data: 76 fields
   - See [ISRCTN](./ISRCTN)
-- [Yoda (Yale University)](https://yoda.yale.edu/trials-search/)
+- [Yoda](https://yoda.yale.edu/trials-search/)(Yale University)
   - ~500 studies
   - No export
   - Most if not all trials have NCT IDs
@@ -30,6 +30,12 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Data should already be included in parsed sources
 - [Jordan Food & Drug Administration - National Clinical Trial Registry](https://services.jfda.jo/JFDA/ClinicalTrialRegistry/OlineSearchTrail.aspx)
   - \>700 studies
-  - Mostly English language
+  - Mostly English language, some Arabic
   - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
   - There is a [2021 export of the registry's data on Jordan's Open Governement Data website](https://opendata.gov.jo/en/dataset/national-registry-of-clinical-pharmacological-studies-840-2021), with 222 studies and 33 fields
+- [INA-CRR](https://ina-crr.kemkes.go.id/en/studi) (Indonesia)
+  - 1.3k studies
+  - Mostly English language, some Indonesian as well
+  - Export all results function to .xslx
+  - 42 fields
+  - [Previous website](https://ina-registry.org/index.php?act=registry_trials) (before December 2023) seems to have a bit more studies (1.8k), but no export function
