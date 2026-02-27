@@ -33,9 +33,13 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Mostly English language, some Arabic
   - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
   - There is a [2021 export of the registry's data on Jordan's Open Governement Data website](https://opendata.gov.jo/en/dataset/national-registry-of-clinical-pharmacological-studies-840-2021), with 222 studies and 33 fields
-- [INA-CRR](https://ina-crr.kemkes.go.id/en/studi) (Indonesia)
+- [Indonesia Clinical Research Registry (INA-CRR)](https://ina-crr.kemkes.go.id/en/studi) (Indonesia)
   - 1.3k studies
   - Mostly English language, some Indonesian as well
   - Export all results function to .xslx
   - 42 fields
   - [Previous website](https://ina-registry.org/index.php?act=registry_trials) (before December 2023) seems to have a bit more studies (1.8k), but no export function
+- [National Medical Research Register (NMRR)](https://nmrr.gov.my/) (Malaysia)
+  - 37k studies
+  - Mostly English language, some studies are in Malay
+  - No export, very few fields displayed in search results, a dozen or so fields when viewing an individual study
