@@ -29,7 +29,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - No export, very few data (results and single study page)
   - Data should already be included in parsed sources
 - [Jordan Food & Drug Administration - National Clinical Trial Registry](https://services.jfda.jo/JFDA/ClinicalTrialRegistry/OlineSearchTrail.aspx)
-  - >700 studies
+  - \>700 studies
   - Mostly English language
   - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
   - There is a [2021 export of the registry's data on Jordan's Open Governement Data website](https://opendata.gov.jo/en/dataset/national-registry-of-clinical-pharmacological-studies-840-2021), with 222 studies and 33 fields
