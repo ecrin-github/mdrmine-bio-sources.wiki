@@ -53,3 +53,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function (.xls) but seems to only be able to export a single study
   - 25 fields
+- [HSA Clinical Trials Register - Singapore](https://eservice.hsa.gov.sg/prism/ct_r/enquiry.do?action=advancedSearch)
+  - 500 studies
+  - English language
+  - No export function
+  - Only 5 fields displayed in search results, about a dozen when viewing an individual study
