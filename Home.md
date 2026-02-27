@@ -32,4 +32,4 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - >700 studies
   - Mostly English language
   - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
-  - There is a [2021 export of the regitry's data on Jordan's Open Governement Data website](https://opendata.gov.jo/en/dataset/national-registry-of-clinical-pharmacological-studies-840-2021), with 222 studies and 33 fields
+  - There is a [2021 export of the registry's data on Jordan's Open Governement Data website](https://opendata.gov.jo/en/dataset/national-registry-of-clinical-pharmacological-studies-840-2021), with 222 studies and 33 fields
