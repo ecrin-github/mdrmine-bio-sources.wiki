@@ -22,4 +22,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Spanish language
   - Export function but only exports 7 fields from 4k studies
   - [Bi-annual data export from the Ministry of Health website](https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis) which has more studies (5.2k) and more fields (23)
-  
+- [Essais cliniques - Sante.fr](https://www.sante.fr/essais-cliniques/resultats) (France)
+  - 18k studies
+  - Online platform to search trials whose recruitment is open or to come (in France)
+  - No export, very few data (results and single study page)
+  - Data should already be included in parsed sources
