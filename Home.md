@@ -8,6 +8,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
 - [ISRCTN (UK)](https://www.isrctn.com/search?q=)
   - 27k studies
   - Registry already included already in WHO, but has a lot more data: 76 fields
+  - See [ISRCTN](./ISRCTN)
 - [Yoda (Yale University)](https://yoda.yale.edu/trials-search/)
   - ~500 studies
   - No export
