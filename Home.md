@@ -28,3 +28,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Online platform to search trials whose recruitment is open or to come (in France)
   - No export, very few data (results and single study page)
   - Data should already be included in parsed sources
+- [Jordan Food & Drug Administration - National Clinical Trial Registry](https://services.jfda.jo/JFDA/ClinicalTrialRegistry/OlineSearchTrail.aspx)
+  - >700 studies
+  - Mostly English language
+  - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
