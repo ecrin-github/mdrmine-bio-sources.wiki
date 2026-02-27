@@ -58,3 +58,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - No export function
   - Only 5 fields displayed in search results, about a dozen when viewing an individual study
+- [South African National Clinical Trials Register (SANCTR)](https://sanctr.samrc.ac.za/Search_v2.aspx)
+  - 4.7k studies
+  - English language
+  - Export function, works when selecting studies, "Download all" does not seem to work however
+  - 106 fields
