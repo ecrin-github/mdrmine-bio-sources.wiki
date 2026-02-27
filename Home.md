@@ -4,6 +4,12 @@ Check out the data description for the various sources: [CTIS](./CTIS), [EU_CTR]
 
 Check out also: [merging priorities explanation](./Merging-priorities), [Notes on handling duplicate studies](./Notes-on-handling-duplicate-studies)
 
+#### Lists of clinical trial registries
+- [WHO Primary registries](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries)
+- [WHO "Other registries"](https://www.who.int/tools/clinical-trials-registry-platform/network/other-registries) (not included in WHO data)
+- [Wikipedia's national and regional registries list](https://en.wikipedia.org/wiki/List_of_clinical_trial_registries)
+- [Regularly updated Clinical Trials Registers, Databases and Portals list by Julie Glanville and Carol Lefebvre](https://sites.google.com/a/york.ac.uk/yhectrialsregisters/home/clinicaltrials?authuser=0)
+
 #### List of other sources/registries not included in MDRMine so far
 - [ISRCTN](https://www.isrctn.com/search?q=) (UK)
   - 27k studies
@@ -69,3 +75,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Export function (.xls)
   - Many fields (something like 80) across 9 tables (Excel tabs) linked by an ID
   - The ID mentioned above looks like a EU_CTR/CTIS ID, data should already be included in these sources
+- [Tanzania Clinical Trial Register (TzCTR)](https://imis2.tmda.go.tz/#/public/clinical-trials)
+  - 120 studies
+  - English language
+  - No export function
+  - 12 fields displayed in search results, many more when viewing an individual study
