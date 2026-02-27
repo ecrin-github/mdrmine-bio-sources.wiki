@@ -9,7 +9,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - 27k studies
   - Registry already included already in WHO, but has a lot more data: 76 fields
   - See [ISRCTN](./ISRCTN)
-- [Yoda](https://yoda.yale.edu/trials-search/)(Yale University)
+- [Yoda](https://yoda.yale.edu/trials-search/) (Yale University)
   - ~500 studies
   - No export
   - Most if not all trials have NCT IDs
@@ -48,3 +48,8 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function but only to PDF
   - 7 fields displayed in search results, 20-30 when viewing a single study
+- [Philippine Health Research Registry (PHRR)](https://registry.healthresearch.ph/index.php/registry?view=main&layout=result)
+  - \>900 studies
+  - English language
+  - Export function (.xls) but seems to only be able to export a single study
+  - 25 fields
