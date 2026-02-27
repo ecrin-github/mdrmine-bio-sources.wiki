@@ -14,5 +14,12 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Most if not all trials have NCT IDs
 - [RCT/Russia state of registry medecines](https://grls.rosminzdrav.ru/CIPermitionReg.aspx)
   - 11k studies (Ministry of Health) + 3.5k studies (Federal Service for Surveillance in Healthcare)
+  - Russian language
   - No export 
   - 16 displayed fields
+- [Registro Nacional de Investigaciones en Salud (RENIS)](https://sisa.msal.gov.ar/sisa/#sisa) (Argentina)
+  - 4/5k studies
+  - Spanish language
+  - Export function but only exports 7 fields from 4k studies
+  - [Bi-annual data export from the Ministry of Health website](https://datos.salud.gob.ar/dataset/registro-nacional-de-investigaciones-en-salud-renis) which has more studies (5.2k) and more fields (23)
+  
