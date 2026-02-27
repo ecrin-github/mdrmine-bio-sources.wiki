@@ -63,3 +63,9 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function, works when selecting studies, "Download all" does not seem to work however
   - 106 fields
+- [Registro Español de Estudios Clínicos (REEC)](https://reec.aemps.es/reec/public/advancedsearch.html) (Spain)
+  - 11k studies
+  - English language
+  - Export function (.xls)
+  - Many fields (something like 80) across 9 tables (Excel tabs) linked by an ID
+  - The ID mentioned above looks like a EU_CTR/CTIS ID, data should already be included in these sources
