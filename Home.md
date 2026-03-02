@@ -80,3 +80,10 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - No export function
   - 12 fields displayed in search results, many more when viewing an individual study
+- [Clinical Study Data Request (CSDR)](https://clinicalstudydatarequest.com/SearchAllPostings.aspx)
+  - 3k studies
+  - Studies are already listed in other registries, but available for data sharing, and include "Datasets and Documents Available for this Study" fields
+  - English language
+  - Export function (.xls)
+  - 20 fields
+OMON?
