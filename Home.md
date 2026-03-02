@@ -19,7 +19,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - ~500 studies
   - No export
   - Most if not all trials have NCT IDs
-- [RCT/Russia state of registry medecines](https://grls.rosminzdrav.ru/CIPermitionReg.aspx)
+- [RCT/Russia state of registry medecines](https://grls.rosminzdrav.ru/CIPermitionReg.aspx) (Russia)
   - 11k studies (Ministry of Health) + 3.5k studies (Federal Service for Surveillance in Healthcare)
   - Russian language
   - No export 
@@ -34,7 +34,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Online platform to search trials whose recruitment is open or to come (in France)
   - No export, very few data (results and single study page)
   - Data should already be included in parsed sources
-- [Jordan Food & Drug Administration - National Clinical Trial Registry](https://services.jfda.jo/JFDA/ClinicalTrialRegistry/OlineSearchTrail.aspx)
+- [Jordan Food & Drug Administration - National Clinical Trial Registry](https://services.jfda.jo/JFDA/ClinicalTrialRegistry/OlineSearchTrail.aspx) (Jordan)
   - \>700 studies
   - Mostly English language, some Arabic
   - No export, very few fields displayed in search results but a lot of fields when viewing an individual study
@@ -49,7 +49,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - 37k studies
   - Mostly English language, some studies are in Malay
   - No export, very few fields displayed in search results, a dozen or so fields when viewing an individual study
-- [Clinical Trial Registry of Pakistan (CTRP)](https://ctr.dra.gov.pk/)
+- [Clinical Trial Registry of Pakistan (CTRP)](https://ctr.dra.gov.pk/) (Pakistan)
   - 64 studies
   - English language
   - Export function but only to PDF
@@ -59,12 +59,12 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function (.xls) but seems to only be able to export a single study
   - 25 fields
-- [HSA Clinical Trials Register - Singapore](https://eservice.hsa.gov.sg/prism/ct_r/enquiry.do?action=advancedSearch)
+- [HSA Clinical Trials Register - Singapore](https://eservice.hsa.gov.sg/prism/ct_r/enquiry.do?action=advancedSearch) (Singapore)
   - 500 studies
   - English language
   - No export function
   - Only 5 fields displayed in search results, about a dozen when viewing an individual study
-- [South African National Clinical Trials Register (SANCTR)](https://sanctr.samrc.ac.za/Search_v2.aspx)
+- [South African National Clinical Trials Register (SANCTR)](https://sanctr.samrc.ac.za/Search_v2.aspx) (South Africa)
   - 4.7k studies
   - English language
   - Export function, works when selecting studies, "Download all" does not seem to work however
@@ -75,7 +75,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Export function (.xls)
   - Many fields (something like 80) across 9 tables (Excel tabs) linked by an ID
   - The ID mentioned above looks like a EU_CTR/CTIS ID, data should already be included in these sources
-- [Tanzania Clinical Trial Register (TzCTR)](https://imis2.tmda.go.tz/#/public/clinical-trials)
+- [Tanzania Clinical Trial Register (TzCTR)](https://imis2.tmda.go.tz/#/public/clinical-trials) (Tanzania)
   - 120 studies
   - English language
   - No export function
