@@ -26,7 +26,7 @@ These are the data providers to the ICTRP ([from the WHO website](https://www.wh
 - Sri Lanka Clinical Trials Registry (SLCTR)
 - Thai Clinical Trials Register (TCTR)
 
-*Note: the USA has formally exited WHO as of January 22, 2026 (after a one-year notice period), but the WHO website still lists ClinicalTrials.gov as a data provider. However, they seem to have removed it from the [primary registries page](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries). The [ICTRP search page does seem to confirm they are still getting data from CTG](https://trialsearch.who.int/Default.aspx) as of February 2026.
+*Note: the USA has formally exited WHO as of January 22, 2026 (after a one-year notice period), but the WHO website still lists ClinicalTrials.gov as a data provider. However, they seem to have removed it from the [primary registries page](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries). The [ICTRP search page](https://trialsearch.who.int/Default.aspx) does seem to confirm they are still getting data from CTG as of February 2026.
 
 [Other national registries whose data is not in WHO](https://www.who.int/tools/clinical-trials-registry-platform/network/other-registries) (due to not meeting the requirements of the ICMJE)
 
