@@ -46,7 +46,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - 42 fields
   - [Previous website](https://ina-registry.org/index.php?act=registry_trials) (before December 2023) seems to have a bit more studies (1.8k), but no export function
 - [National Medical Research Register (NMRR)](https://nmrr.gov.my/) (Malaysia)
-  - 37k studies
+  - 16k interventional/observational studies, the site contains non-clinical research as well
   - Mostly English language, some studies are in Malay
   - No export, very few fields displayed in search results, a dozen or so fields when viewing an individual study
 - [Clinical Trial Registry of Pakistan (CTRP)](https://ctr.dra.gov.pk/) (Pakistan)
@@ -88,3 +88,4 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - Export function (.xls)
   - 20 fields
 - OMON?
+- TODO: Pharmaceutical and device industry registers
