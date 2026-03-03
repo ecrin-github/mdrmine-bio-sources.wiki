@@ -59,6 +59,7 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function (.xls) but seems to only be able to export a single study
   - 25 fields
+  - Note: [HERDIN](https://www.herdin.ph/index.php?option=com_herdin&view=publiclistowp&layout=list&type=clinical&searchstr=&status=) lists slightly more trials (1k) and a lot of fields on individual study view but data can only be exported in PDF
 - [HSA Clinical Trials Register - Singapore](https://eservice.hsa.gov.sg/prism/ct_r/enquiry.do?action=advancedSearch) (Singapore)
   - 500 studies
   - English language
@@ -86,4 +87,4 @@ Check out also: [merging priorities explanation](./Merging-priorities), [Notes o
   - English language
   - Export function (.xls)
   - 20 fields
-OMON?
+- OMON?
