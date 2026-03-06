@@ -1,15 +1,15 @@
-### how to get the data 
-1. go to https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en
+## How to get the data 
+1. Go to https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en
 
-1. search with no conditions, plus check all the needed fields to display (all?)
+1. Search with no conditions, plus check all the needed fields to display (all?)
 
-1.  Download them as csv. 
+1. Download them as csv. 
 
-on 02/12/2024 there are 7816 records.
+as of 02/12/2024 there are 7816 records.
 
 Note: this is a "limited" export of the data: when viewing an individual record on the website you have access to much more info, but there is no way to get this data as of 26/03/2025.
 
-### header for the csv file
+## Header for the csv file
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -26,18 +26,12 @@ href="file:///C:/Users/SCONTR~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 
 <body link="#467886" vlink="#96607D">
 
-
 Trial number | Protocol code | Title of the trial | Overall trial status | Location(s) and recruitment status | Age group | Age range secondary identifier | Gender | Number of participants enrolled | Trial region | Medical conditions | Therapeutic area | Trial phase | Product | Primary endpoint | Secondary endpoints | Decision date | Start date | End date | Global end of the trial | Trial results | Sponsor/Co-Sponsors | Sponsor type | Last updated
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-
-
-
 
 </body>
 
 </html>
-
-### TODO: check if all fields are needed (and eventually order them?)
 
 ---------------------------------------------------
 
@@ -56,47 +50,47 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Trial number`
 - Desc: CTIS trial ID, created when submitting to CTIS (even if EudraCT number exists)
 - Format: `2023-504518-31-00`, first 4 digits is year of submission, the next 6 digits are sequential? (= incremented id common for all trials), last 2 digits indicate a re-submission (`00` for no re-submission, `01` for 1 re-submission, etc.)
-- Status: Almost fully parsed and used, ID is used as `Study.primaryIdentifier` without the re-submission suffix (the re-submission info is not stored), in case of 2 trials with the same ID but different re-submission number, highest number is used, otherwise trial is skipped
+- Status: Almost fully parsed, ID is used as `Study.primaryIdentifier` without the re-submission suffix (**the re-submission info is not stored**), in case of 2 trials with the same ID but different re-submission number, highest number is used, otherwise trial is skipped
 
 `Protocol code`
 - Desc: Sponsor protocol code
 - Format: some ID or acronym (e.g. `BRONCHIPHARMA I`)
-- Status: Fully parsed (raw value) and used for protocol DO `ObjectIdentifier`
+- Status: Fully parsed (raw value) for protocol's `StudyObject.objectId`
 
 `Title of the trial`
 - Desc: Study scientific title
 - Format: Free text
-- Status: Fully parsed and used as display and scientific title
+- Status: Fully parsed to set `Study.displayTitle` + create a `Title` item (scientific title)
 
 `Overall trial status`
 - Desc: Global trial status
 - Format: Free text from a limited list of possible values
-- Status: Partially parsed (no normalisation of values) and used
+- Status: Partially parsed (no normalisation of values) to set `Study.status`
 
 `Location(s) and recruitment status`
 - Desc: Study countries and their status
 - Format: Comma-separated tuples of format `country:status`
-- Status: Almost fully parsed and used to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
+- Status: Almost fully parsed to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
 
 `Age group`
 - Desc: "General" age ranges inclusion criteria
 - Format: Comma-separated range text from a limited list of possible ranges (e.g. `0-17 years, 18-64 years`)
-- Status: Partially parsed and used with `Age range secondary identifier` and but partially used, no support in model for discontinuous age ranges
+- Status: Partially parsed with `Age range secondary identifier` for `Study`'s `minAge`, `minAgeUnit`, `maxAge`, `maxAgeUnit`, no support in model for discontinuous age ranges
 
 `Age range secondary identifier`
 - Desc: More precise age ranges inclusion criteria
 - Format: Comma-separated range text from a limited list of possible ranges (e.g. `2-5 years, 6-11 years`)
-- Status: Partially parsed and used with `Age group`, no support in model for discontinuous age ranges
+- Status: See `Age group`
 
 `Gender`
 - Desc: Gender inclusion criteria
 - Format: Either `Female`, `Male`, or `Female, Male`
-- Status: Fully parsed and used
+- Status: Fully parsed to set `Study.genderElig`
 
 `Number of participants enrolled`
 - Desc: Global trial planned enrolment (in the EEA only?)
 - Format: Number
-- Status: Fully parsed and used
+- Status: Fully parsed to set `Study.plannedEnrolment`
 
 `Trial region`
 - Desc: Indicates if trial takes place only in EEA countries or also in non-EEA countries
@@ -106,52 +100,52 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Medical conditions`
 - Desc: Study conditions
 - Format: Name of medical condition
-- Status: Partially parsed and used, no matching with MedDRA or other medical terms CV
+- Status: Partially parsed to create `StudyCondition` items, no matching with MedDRA or other medical terms CV
 
 `Therapeutic area`
 - Desc: Study topics
 - Format: List of topics (MeSH Tree codes and labels) of this format `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`
-- Status: Partially parsed and used, no matching with MeSH tree codes
+- Status: Partially parsed to create `Topic` items, no matching with MeSH tree codes
 
 `Trial phase`
 - Desc: Study phase(s)
 - Format: Semi-structured text (e.g. `Human Pharmacology (Phase I)- Bioequivalence Study`, `Phase I and Phase II (Integrated)- First administration to humans`)
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to create `StudyFeature` items (phase type)
 
 `Product`
 - Desc: List of products
 - Format: Semi-structured text likely of format `{product name}, {description},{product name}, {description}`
-- Status: Partially parsed and used to set `Study.interventions`, construct `Study.briefDescription`, and create `Topic` items, no link to CV
+- Status: Partially parsed to set `Study.interventions`, construct `Study.description`, and create `Topic` items, no link to CV
 
 `Primary endpoint`
 - Desc: Study primary outcome
 - Format: Free text
-- Status: Parsed and used (raw value to `Study.primaryOutcome` field and used to construct `Study.briefDescription`)
+- Status: Parsed (raw value) to set `Study.primaryOutcome` and construct `Study.description`
 
 `Secondary endpoints`
 - Desc: Study secondary outcomes
 - Format: Free text
-- Status: Parsed and used (raw value to `Study.secondaryOutcomes` field)
+- Status: Parsed (raw value) to set `Study.secondaryOutcomes` field
 
 `Decision date`
 - Desc: Ethics decision date
 - Format: `13/07/2023`
-- Status: Fully parsed and almost fully of fully used for the ethics approval notification DO + `ObjectDate`
+- Status: Almost fully or fully parsed for the ethics approval notification's `StudyObject.datePublished`
 
 `Start date`
 - Desc: Trial start date
 - Format: `13/07/2023`
-- Status: Fully parsed and used
+- Status: Fully parsed to set `Study.startDate`
 
 `End date`
 - Desc: Last end date of all countries involved in the trial?
 - Format: `13/07/2023`
-- Status: Fully parsed and almost fully or fully used with `Global end of the trial` to set `Study.endDate`
+- Status: Almost fully or fully parsed with `Global end of the trial` to set `Study.endDate`
 
 `Global end of the trial`
 - Desc: "Official" global trial end date?
 - Format: `13/07/2023`
-- Status: Fully parsed and almost fully or fully used with `End date` to set `Study.endDate`
+- Status: Almost fully or fully parsed with `End date` to set `Study.endDate`
 
 `Trial results`
 - Desc: Same field as `results_yes_no` in WHO data, unclear what this indicates
@@ -161,14 +155,14 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Sponsor/Co-Sponsors`
 - Desc: Trial sponsors
 - Format: Comma(+space)-separated list of sponsor names
-- Status: Partially parsed and used, no link to CV (ROR)
+- Status: Partially parsed with `Sponsor type` to create `Organisation` items, no link to CV (ROR)
 
 `Sponsor type`
 - Desc: Type of sponsor organisation
 - Format: Comma(+space)-separated list of sponsor types from a limited list of possible values (e.g. `Pharmaceutical company`, `Hospital/Clinic/Other health care facility`, etc.)
-- Status: Partially parsed and used, no normalisation
+- Status: Partially parsed with `Sponsor/Co-Sponsors` to create `Organisation` items, no normalisation
 
 `Last updated`
 - Desc: Date of trial data last update
 - Format: `13/07/2023`
-- Status: Fully parsed and used for registry entry DO updated `ObjectDate`
+- Status: Fully parsed for registry entry's `StudyObject.dateUpdated`
