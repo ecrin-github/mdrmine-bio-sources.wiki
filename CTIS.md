@@ -5,7 +5,7 @@
 
 1. Download them as csv. 
 
-as of 02/12/2024 there are 7816 records.
+As of 12/02/2024 there are 7816 records.
 
 Note: this is a "limited" export of the data: when viewing an individual record on the website you have access to much more info, but there is no way to get this data as of 26/03/2025.
 
