@@ -239,12 +239,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Primary_Outcome`
 - Desc: Study primary outcome
 - Format: Free text
-- Status: Parsed (raw value to `Study.primaryOutcome` field)
+- Status: Parsed (raw value) to set `Study.primaryOutcome` and construct `Study.description`
 
 `Secondary_Outcomes`
 - Desc: Study secondary outcomes
 - Format: Free text
-- Status: Parsed and used (raw value along with `results_adverse_events` to set `Study.secondaryOutcomes`)
+- Status: Parsed (raw value) with `results_adverse_events` to set `Study.secondaryOutcomes`
 
 `Bridging_flag`
 - Desc: Bridging/bridged study ID?
@@ -274,22 +274,22 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_actual_enrollment`
 - Desc: Actual enrolment (for whole trial)
 - Format: Number, most of the time (can be separated in phases)
-- Status: Almost fully parsed and used (need to handle non-number cases)
+- Status: Almost fully parsed (need to handle non-number cases) to set `Study.actualEnrolment`
 
 `results_url_link`
 - Desc: Link to registry trial/results page
 - Format: URL
-- Status: Partially parsed and used (not filtering out all placeholders/links to trial summary)
+- Status: Partially parsed (not filtering out all placeholders/links to trial summary) for results summary's `StudyObject.accessUrl`
 
 `results_summary`
 - Desc: Study results summary
 - Format: Free text
-- Status: **Unused, should be used to create an `ObjectDescription` item to add to the results DO**
+- Status: **Unused, should be used for result summary's `StudyObject.details`**
 
 `results_date_posted`
 - Desc: Date when the results were posted (made available)
 - Format: Varying date formats
-- Status: Fully parsed and used
+- Status: Fully parsed to set results summary's `StudyObject.datePublished` and `StudyObject.publicationYear`, and registry entry and protocol's `StudyObject.publicationYear`. Also used to check if results exist.
 
 `results_date_first_publication`
 - Desc: Date of results first publication?
@@ -299,47 +299,47 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_baseline_char`
 - Desc: Study baseline characteristics results
 - Format: Free text, sometimes only listing the baseline characteristics (no results)
-- Status: **Unused, could be used to create an `ObjectDescription` item to add to the results DO**
+- Status: **Unused, could be used to add to the results `StudyObject.details`**
 
 `results_participant_flow`
 - Desc: Study participation dropout/follow-up (flow)
 - Format: Free text
-- Status: **Unused, could be added to `Study.briefDescription` or to create an `ObjectDescription` item to add to the results DO**
+- Status: **Unused, could be added to `Study.description` or to add to the results `StudyObject.details`**
 
 `results_adverse_events`
 - Desc: Study adverse events results
 - Format: Free text
-- Status: Parsed (raw value along with `Secondary_Outcomes` to set `Study.secondaryOutcomes`)
+- Status: See `Secondary_Outcomes`
 
 `results_outcome_measures`
 - Desc: Study outcome measures
 - Format: Free text
-- Status: **Unused, could be added to primary/secondary outcomes or used to create an `ObjectDescription` item to add to the results DO**
+- Status: **Unused, could be added to primary/secondary outcomes or to the results `StudyObject.details`**
 
 `results_url_protocol`
 - Desc: Link to the study protocol
 - Format: URL
-- Status: Partially parsed and used for the protocol DO (usually a link to study summary and not results specifically, which is not ideal)
+- Status: Partially parsed and used for the protocol's `StudyObject.accessUrl` (usually a link to study summary and not results specifically, which is not ideal)
 
 `results_IPD_plan`
 - Desc: Plan to share IPD or not
 - Format: Free text
-- Status: Parsed and used with some basic formatting to set `Study.dataSharingStatement` with `results_IPD_description`
+- Status: Parsed (raw value, minus `NULL`) to set `Study.planToShareIPD`
 
 `results_IPD_description`
 - Desc: Reason to not share if no plan to share, otherwise access details/sharing plan details
 - Format: Free text
-- Status: Parsed and used with some basic formatting to set `Study.dataSharingStatement` with `results_IPD_plan`
+- Status: Parsed (raw value, minus `NULL`) to set `Study.dataSharingStatement`
 
 `results_date_completed`
 - Desc: Date of the end of the trial? - "Date of the global end of the trial" for EUCTR trials
 - Format: Varying date formats
-- Status: **Partially parsed and used, could be used to set `Study.endDate` if appropriate**
+- Status: Partially parsed to set results summary's `StudyObject.dateCreated`, **could also be used to set `Study.endDate` if appropriate**
 
 `results_yes_no`
 - Desc: Mandatory field for WHO trials?
 - Format: `yes` (9%) or empty value (91%)
-- Status: **Unused**
+- Status: **Unused, field should be added to MDR model probably**
 
 `Ethics_Status`
 - Desc: List of ethics approval status (for each country)
