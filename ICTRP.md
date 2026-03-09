@@ -45,17 +45,12 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <body link="#467886" vlink="#96607D">
 
-
 TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | Public_Contact_Firstname | Public_Contact_Lastname | Public_Contact_Address | Public_Contact_Email | Public_Contact_Tel | Public_Contact_Affiliation | Scientific_Contact_Firstname | Scientific_Contact_Lastname | Scientific_Contact_Address | Scientific_Contact_Email | Scientific_Contact_Tel | Scientific_Contact_Affiliation | study_type | study_design | phase | Date_registration | Date_enrollement | Target_size | Recruitment_status | Primary_sponsor | Secondary_sponsors | Source_Support | Countries | Conditions | Interventions | Agemin | Agemax | Gender | Inclusion_Criteria | Exclusion_Criteria | Primary_Outcome | Secondary_Outcomes | Bridging_flag | Bridged_type | Childs | type_enrolment | Retrospective_flag | results_actual_enrollment | results_url_link | results_summary | results_date_posted | results_date_first_publication | results_baseline_char | results_participant_flow | results_adverse_events | results_outcome_measures | results_url_protocol | results_IPD_plan | results_IPD_description | results_date_completed | results_yes_no | Ethics_Status | Ethics_Approval_Date | Ethics_Contact_Name | Ethics_Contact_Address | Ethics_Contact_Phone | Ethics_Contact_Email
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-
-
-
 
 </body>
 
 </html>
-
 
 ---------------------------------------------------
 
@@ -64,12 +59,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `TrialID`
 - Desc: Main trial ID, from the source registry used
 - Format: Most of the time an ID format (e.g. `CTIS2022-500186-27-00`, `EUCTR2004-000007-18`), can be a "null-like" value (e.g. `nil known`, `not available`)? or just NULL, to check, can also be a free text value? to check with `SecondaryIDs`  **TODO: more info on ID prefixing**
-- Status: Partially parsed and used with `SecondaryIDs` for `Study.primaryIdentifier`, `Study.euctrID`, `Study.nctID`, prefix and suffix removed for EUCTR and CTIS ids, only CTIS ID is used as `primaryIdentifier`, other IDs are used for `StudyIdentifier` items (not parsing depending on id "type")
+- Status: Partially parsed with `SecondaryIDs` to set `Study.primaryIdentifier`, `Study.euctrID`, `Study.nctID`, prefix and suffix removed for EUCTR and CTIS ids, only CTIS ID is used as `primaryIdentifier`, other IDs are used for `StudyIdentifier` items
 
 `Last_update`
 - Desc: Date of last update to the trial data
 - Format: `3 April 2012`
-- Status: Parsed and used in various places
+- Status: Parsed to set registry entry's `StudyObject.dateUpdated`
 
 `SecondaryIDs`
 - Desc: List of various secondary IDs
@@ -79,27 +74,27 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `public_title`
 - Desc: Lay title or duplicate of `Scientific_title`
 - Format: Free text
-- Status: Fully parsed (raw value) and used
+- Status: Parsed (raw value) to set `Study.displayTitle` and create a `Title` item of `Public` type
 
 `Scientific_title`
 - Desc: Full title
 - Format: Free text
-- Status: Fully parsed (raw value) and used
+- Status: Parsed (raw value) to set `Study.displayTitle` if `public_title` is empty and create a `Title` item of `Scientific` type
 
 `url`
 - Desc: URL of trial registry page
 - Format: https://clinicaltrials.gov/ct2/show/NCT06032923, https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058509, etc.
-- Status: Fully parsed and used
+- Status: Fully parsed (raw value) to set registry entry's `StudyObject.accessUrl`
 
 `Public_Contact_Firstname`
 - Desc: List of public contact persons (first names) or organisations
 - Format: Semicolon-separated list of first names of people, or organisation names, possibly other values as contact fields are messy, should match number of items (even empty) in `Public_Contact_Lastname` but does not always do
-- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
+- Status: Partially parsed with `Public_Contact_Lastname` and `Public_Contact_Affiliation` to create `Person` items of `Public contact` `contribType`, not differentiating orgs from persons, no CV link, hard fields to parse properly
 
 `Public_Contact_Lastname`
 - Desc: List of public contact persons or organisations
 - Format: Semicolon-separated list of last names of people if `Public_Contact_Firstname` was set, otherwise full names of people (sometimes with trailing title), or organisation names, should match number of items (even empty) in `Public_Contact_Firstname` but does not always do
-- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
+- Status: See `Public_Contact_Firstname`
 
 `Public_Contact_Address`
 - Desc: 
@@ -119,17 +114,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Public_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of public contact people
 - Format: Semicolon-separated list of organisation names, does not necessarily match the number of items of the previous public contact fields
-- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class), no CV link
+- Status: See `Public_Contact_Firstname` (no reference to any Organisation class)
 
 `Scientific_Contact_Firstname`
 - Desc: List of scientific contact persons (first names) or organisations
 - Format: See `Public_Contact_Firstname`
-- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
+- Status: Partially parsed with `Scientific_Contact_Lastname` and `Scientific_Contact_Affiliation` to create `Person` items of `Scientific contact` `contribType`, not differentiating orgs from persons, no CV link, hard fields to parse properly
 
 `Scientific_Contact_Lastname`
 - Desc: List of scientific contact persons or organisations
 - Format: See `Public_Contact_Lastname`
-- Status: Partially parsed and used, not differentiating orgs from persons, no CV link, hard field to parse properly
+- Status: See `Scientific_Contact_Firstname`
 
 `Scientific_Contact_Address`
 - Desc: 
@@ -149,97 +144,97 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Scientific_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of scientific contact people
 - Format: See 'Public_Contact_Affiliation`
-- Status: Partially parsed and used, used only as a string for `personAffiliation` field of `StudyPeople` class (not reference to any Organisation class), no CV link
+- Status: See `Scientific_Contact_Firstname` (no reference to any Organisation class)
 
 `study_type`
 - Desc: Study type
 - Format: [List of all possible values and their mapping to standardised values](https://ecrineu-my.sharepoint.com/:x:/g/personal/leopold_cudilla_ecrin_org/EbBaUXKA2K1Ktx3lrUP2y60BgKTNoLksMvcagHq_wjIv7Q?e=4cZ8DK)
-- Status: Fully parsed and used
+- Status: Fully parsed to set `Study.type`
 
 `study_design`
 - Desc: List of study features
 - Format: Whitespace separated feature type + value list, e.g. `Allocation: Randomized. Intervention model: Parallel Assignment. Primary purpose: Treatment. Masking: Double (Participant, Investigator).`. Can also be less structured/free text? To check
-- Status: Partially parsed (only for interventional studies) and used
+- Status: Partially parsed (only for interventional studies) to create `StudyFeature` items, also used to construct `Study.description`
 
 `phase`
 - Desc: Study phase(s)
 - Format: Text with varying structure
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to create a `StudyFeature` item of `Phase` `featureType`
 
 `Date_registration`
 - Desc: Date of creation of database record (might not be true for all registries, is at least the case for EUCTR)
 - Format: `28/04/2005`, other possible formats?
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed for registry entry's `StudyObject.dateCreated`
 
 `Date_enrollement`
 - Desc: Start date of the trial (might not be true for all registries), is the "Date of Competent Authority Decision" in EUCTR
 - Format: Varying date formats
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to set `Study.startDate` and for the current country's `StudyCountry.compAuthorityDecisionDate`
 
 `Target_size`
 - Desc: Planned enrolment (for whole trial)
 - Format: Number, most of the time (can be separated in phases)
-- Status: Almost fully parsed and used (need to handle non-number cases)
+- Status: Almost fully parsed (need to handle non-number cases) to set `Study.plannedEnrolment` and for the current country's `StudyCountry.plannedEnrolment`
 
 `Recruitment_status`
 - Desc: Trial status
 - Format: Text from a limited list of possible values
-- Status: Raw value used (no standardisation), need to logically replace values for EUCTR trials
+- Status: Raw value used (no standardisation) for `Study.status`, need to logically replace values for EUCTR trials
 
 `Primary_sponsor`
 - Desc: Trial primary sponsor
 - Format: Free text of organisation/person name
-- Status: Partially parsed and used (not differentiating orgs from persons + no CV link)
+- Status: Partially parsed (not differentiating orgs from persons + no CV link) to create `Organisation` items of `Sponsor` `contribType` 
 
 `Secondary_sponsors`
 - Desc: Trial secondary sponsor(s)
 - Format: Free text of organisation/person name, can be a semicolon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
-- Status: Partially parsed and used (not differentiating orgs from persons + not separating list items + no CV link)
+- Status: Partially parsed (not differentiating orgs from persons + not separating list items + no CV link) to create `Organisation` items of `Sponsor` `contribType` 
 
 `Source_Support`
 - Desc: Scientific support organisation
 - Format: Type/source of funding (e.g. `Self-funded` or `Korea Health Industry Development Institute`), can also be `Please refer to primary and secondary sponsors`
-- Status: Partially parsed and used (creating a `StudyOrganisation` object which is not so appropriate)
+- Status: Partially parsed (creating a `StudyOrganisation` object which is not always appropriate + no CV link) to create `Organisation` items of `Study funder` `contribType` 
 
 `Countries`
 - Desc: List of study countries
 - Format: Semicolon-separated list of country names
-- Status: Almost fully parsed and used to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
+- Status: Almost fully parsed to create `StudyCountry` items with link to CV countries, not everything matches to a CV country
 
 `Conditions`
 - Desc: List of study conditions
 - Format: Semicolon-separated list of condition names
-- Status: Partially parsed and used, no CV link/standardisation
+- Status: Partially parsed to create `StudyCondition` items, no CV link/standardisation
 
 `Interventions`
 - Desc: Description of study interventions
 - Format: Free text
-- Status: Parsed (raw value to `Study.interventions` field), could be used to create `StudyTopic` items
+- Status: Parsed (raw value) to set `Study.interventions` and construct `Study.description`, could be used to create `StudyTopic` items
 
 `Agemin`
 - Desc: Minimum age inclusion criteria
 - Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to set `Study.minAge` and `Study.minAgeUnit`
 
 `Agemax`
 - Desc: Maximum age inclusion criteria
 - Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to set `Study.maxAge` and `Study.maxAgeUnit`
 
 `Gender`
 - Desc: Gender inclusion criteria
 - Format: Text from a limited list of possible values
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to set `Study.genderElig`
 
 `Inclusion_Criteria`
 - Desc: Inclusion criteria list/description, can contain age IC for example (even if `Agemin` or `Agemax` are empty)
 - Format: Free text
-- Status: Rudimentary formatting to set `Study.iec` field, could extract info from the text
+- Status: Rudimentary formatting to construct `Study.iec` with `Exclusion_Criteria`, could extract info from the text
 
 `Exclusion_Criteria`
 - Desc: Exclusion criteria list/description
 - Format: Free text
-- Status: Rudimentary formatting to set `Study.iec` field, could extract info from the text
+- Status: See `Inclusion_Criteria`
 
 `Primary_Outcome`
 - Desc: Study primary outcome
