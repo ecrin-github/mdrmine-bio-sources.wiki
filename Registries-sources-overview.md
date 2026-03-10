@@ -1,5 +1,12 @@
 TODO: metadata about datasets currently parsed
 
+#### Lists of clinical trial registries
+- [WHO Primary registries](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries)
+- [WHO "Other registries"](https://www.who.int/tools/clinical-trials-registry-platform/network/other-registries) (not included in WHO data)
+- [Wikipedia's national and regional registries list](https://en.wikipedia.org/wiki/List_of_clinical_trial_registries)
+- [Regularly updated Clinical Trials Registers, Databases and Portals list](https://sites.google.com/a/york.ac.uk/yhectrialsregisters/home/clinicaltrials?authuser=0) by Julie Glanville and Carol Lefebvre
+- [List of registries of the Global Compliance Portal](https://disclosure.global/dashboard/registries?protocolRequirement=mandatory&page=1&pageSize=10)
+
 #### List of other sources/registries not included in MDRMine so far
 - [ISRCTN](https://www.isrctn.com/search?q=) (UK)
   - 27k trials
