@@ -322,12 +322,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria`
 - Desc: Trial inclusion/exclusion criteria fields
 - Format: List of unique fields
-- Status: Mostly parsed and used
+- Status: Mostly parsed (see fields below)
 
 `criteria.inclusion_criteria`
 - Desc: Trial inclusion criteria
 - Format: Semi-structured text, first part listing general IC (varying structures), and a second part with age IC of fixed structure
-- Status: Parsed and used (raw value) with `criteria.exclusion_criteria` to set `Study.IEC` and partially used the second part to set `Study.minAge` and `Study.maxAge`, not using the number of subjects per age range
+- Status: Parsed (raw value) with `criteria.exclusion_criteria` to construct `Study.iec` and partially parsing of the second part to set `Study.minAge` and `Study.maxAge`, not using the number of subjects per age range
 
 `criteria.agemin`
 - Desc: /
@@ -342,12 +342,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria.gender`
 - Desc: Gender inclusion criteria
 - Format: `Female: {yes/no}\nMale: {yes/no}`
-- Status: Almost fully or fully parsed and used
+- Status: Almost fully or fully parsed to set `Study.genderElig`
 
 `criteria.exclusion_criteria`
 - Desc: Trial exclusion criteria
 - Format: Free text
-- Status: Parsed and used (raw value) with `criteria.inclusion_criteria` to set `Study.IEC`
+- Status: Parsed (raw value) with `criteria.inclusion_criteria` to construct `Study.iec`
 
 `primary_outcome`
 - Desc: Trial primary outcomes
@@ -357,7 +357,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `primary_outcome.prim_outcome`
 - Desc: Trial primary outcome
 - Format: Free text of objectives or primary endpoints or timepoints of evaluation
-- Status: Almost fully or fully parsed and used to construct `Study.primaryOutcome`
+- Status: Almost fully or fully parsed to construct `Study.primaryOutcome`
 
 `secondary_outcome`
 - Desc: Trial secondary outcomes
@@ -367,7 +367,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_outcome.sec_outcome`
 - Desc: Trial secondary outcome
 - Format: Free text of secondary endpoints or timepoints of evaluation
-- Status: Almost fully or fully parsed and used to construct `Study.primaryOutcomes`
+- Status: Almost fully or fully parsed to construct `Study.secondaryOutcomes`
 
 `secondary_sponsor`
 - Desc: Trial secondary sponsors
@@ -377,7 +377,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_sponsor.sponsor_name`
 - Desc: Trial secondary sponsor
 - Format: Secondary sponsor name
-- Status: Partially parsed and used, no link to CV
+- Status: Partially parsed to create `Organisation` items of `Sponsor` `contribType`, no link to CV
 
 `secondary_ids`
 - Desc: Trial secondary IDs
@@ -387,12 +387,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_ids.secondary_id`
 - Desc: Trial secondary ID number and issuing authority
 - Format: Contains one `secondary_ids.secondary_id.sec_id` and one `secondary_ids.secondary_id.issuing_authority` field
-- Status: Partially parsed and used to set `Study.nctID`, create `StudyIdentifier` items, and used when issuing authority is `Sponsor Protocol Code` to create protocol DO with an `ObjectIdentifier`, not parsing depending on ID type otherwise
+- Status: Partially parsed to set `Study.nctID`, create `StudyIdentifier` items, and used when issuing authority is `Sponsor Protocol Code` to create a protocol `StudyObject` with an `objectId`, not parsing depending on ID type otherwise
 
 `secondary_ids.secondary_id.sec_id`
 - Desc: Trial secondary ID number
 - Format: Free text, valid IDs should not contain whitespaces, can be a project code, see `secondary_ids.secondary_id.issuing_authority` for possible ID types
-- Status: Partially parsed and used (see `secondary_ids.secondary_id`), some filtering of N/A and placeholder values
+- Status: Partially parsed (see `secondary_ids.secondary_id`), some filtering of N/A and placeholder values
 
 `secondary_ids.secondary_id.issuing_authority`
 - Desc: Secondary ID issuing authority (type/registry)
@@ -407,7 +407,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `source_support.source_name`
 - Desc: Source of monetary or material support for the clinical trial (organisation)
 - Format: Name of the organisation
-- Status: Partially parsed and used, no normalisation/link to CV
+- Status: Partially parsed to create `Organisation` items of `Study Funder` `contribType`, no normalisation/link to CV
 
 `ethics_reviews`
 - Desc: Trial ethics review (single) for the current trial country (from country code in ID)
@@ -417,17 +417,17 @@ Therapeutic use (Phase IV): {yes/no}`
 `ethics_reviews.ethics_review`
 - Desc: Trial ethics review for the current trial country
 - Format: List of unique fields
-- Status: Almost fully or fully parsed
+- Status: Almost fully or fully parsed (see fields below)
 
 `ethics_reviews.ethics_review.status`
 - Desc: Trial ethics committee review status for the current trial country
 - Format: `Approved` or `Not Approved`
-- Status: Almost fully or fully parsed and used to set current `StudyCountry` `status` field
+- Status: Almost fully or fully parsed to set current country's `StudyCountry.status`
 
 `ethics_reviews.ethics_review.approval_date`
 - Desc: Ethics committee decision date for the current trial country, seems to be equal to `main.date_enrolment`
 - Format: `23/05/2018`
-- Status: Almost fully or fully parsed and used to set current `StudyCountry` `ethicsCommitteeDecisionDate` field
+- Status: Almost fully or fully parsed to set current country's `StudyCountry.ethicsCommitteeDecisionDate`
 
 `ethics_reviews.ethics_review.contact_name`
 - Desc: /
