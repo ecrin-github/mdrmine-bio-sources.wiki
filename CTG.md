@@ -1,17 +1,17 @@
-ClinicalTrials.gov dataset
-
-TODO: info about how to get the data (context behind dataset)
+ClinicalTrials.gov (US) dataset
 
 https://clinicaltrials.gov/data-api/how-download-study-records
-
----------------------------------------------------
-
-## List of data fields with description, info on data type/structure, and current parsing status
 
 Explanation of the various fields comes from these CTG pages:
 - https://clinicaltrials.gov/ (info icon next to field labels)
 - https://clinicaltrials.gov/study-basics/how-to-read-study-record
 - https://clinicaltrials.gov/study-basics/how-to-read-study-results
+
+Note: wiki has been written for CSV data and is outdated, will be updated when source data used is the JSON data
+
+---------------------------------------------------
+
+## List of data fields with description, info on data type/structure, and current parsing status
 
 <br>
 
