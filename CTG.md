@@ -2,6 +2,8 @@ ClinicalTrials.gov (US) dataset
 
 https://clinicaltrials.gov/data-api/how-download-study-records
 
+Dataset metadata schema: https://clinicaltrials.gov/api/v2/studies/metadata
+
 Explanation of the various fields comes from these CTG pages:
 - https://clinicaltrials.gov/ (info icon next to field labels)
 - https://clinicaltrials.gov/study-basics/how-to-read-study-record
