@@ -13,7 +13,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
 
 ---------------------------------------------------
 
-## List of data fields with description, info on data type/structure, and current parsing status (JSON, to be parsed)
+## List of data fields with description, info on data type/structure, and current parsing status (JSON, 342 fields, to be parsed)
 
 - `protocolSection`
     - `identificationModule`
