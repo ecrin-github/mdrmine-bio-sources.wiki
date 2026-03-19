@@ -2,7 +2,9 @@ ClinicalTrials.gov (US) dataset
 
 https://clinicaltrials.gov/data-api/how-download-study-records
 
-Dataset metadata schema, containing links to field definitions: https://clinicaltrials.gov/api/v2/studies/metadata
+Dataset metadata schema, containing links to field definitions:
+- Web page - https://clinicaltrials.gov/data-api/about-api/study-data-structure
+- JSON - https://clinicaltrials.gov/api/v2/studies/metadata
 
 More explanation of the various fields:
 - https://clinicaltrials.gov/ (info icon next to field labels)
