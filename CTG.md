@@ -83,7 +83,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: 
         - `overallStatus`
             - Desc: 
-            - Format: 
+            - Format: One of `ACTIVE_NOT_RECRUITING`, `APPROVED_FOR_MARKETING`, `AVAILABLE`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `NO_LONGER_AVAILABLE`, `RECRUITING`, `SUSPENDED`, `TEMPORARILY_NOT_AVAILABLE`, `TERMINATED`, `UNKNOWN`, `WITHDRAWN`, `WITHHELD`
             - Status: 
         - `lastKnownStatus`
             - Desc: 
