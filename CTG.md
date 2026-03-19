@@ -20,9 +20,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
 - `protocolSection`
     - `identificationModule`
         - `nctId`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Study NCT ID
+            - Format: NCT + 8-digit number (e.g. `NCT04961996`)
+            - Status: Fully parsed (raw value) to set `Study.nctID`
         - `nctIdAliases`
             - Desc: 
             - Format: 
@@ -42,9 +42,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `secondaryIdInfos`
             - `id`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Other IDs (not necessarily unique) linked to the trial (other registries, NIH grant number, protocol number, etc.)
+                - Format: ID, eventually with whitespaces/label (e.g. `Project Grant GNT1057968`, `PEPCAD II/CRI/05/-01/c-c`)
+                - Status: Partially parsed, EUCTR ID to `Study.euctrID` and CTIS ID to `Study.primaryIdentifier`, other IDs used to create `StudyIdentifier` items, should use other `secondaryIdInfos` fields to better infer ID type
             - `type`
                 - Desc: 
                 - Format: 
@@ -58,17 +58,17 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Format: 
                 - Status: 
         - `briefTitle`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Short (public?) study title
+            - Format: Free text
+            - Status: Fully parsed to set `Study.displayTitle` with `acronym` to follow study titles on the CTG website, and to create a `Title` item of `Public` type
         - `officialTitle`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Official (scientific) study title
+            - Format: Free text
+            - Status: Fully parsed to set `Study.displayTitle` if `briefTitle` is empty, and to create a `Title` item of `Scientific` type
         - `acronym`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Study acronym
+            - Format: Very short text, usually all caps, can have whitespaces
+            - Status: Fully parsed to set `Study.displayTitle` with `briefTitle` (acronym in brackets after `briefTitle`) to follow study titles on the CTG website, and to create a `Title` item of `Acronym` type
         - `organization`
             - `fullName`
                 - Desc: 
@@ -84,9 +84,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Format: 
             - Status: 
         - `overallStatus`
-            - Desc: 
+            - Desc: Study status
             - Format: One of `ACTIVE_NOT_RECRUITING`, `APPROVED_FOR_MARKETING`, `AVAILABLE`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `NO_LONGER_AVAILABLE`, `RECRUITING`, `SUSPENDED`, `TEMPORARILY_NOT_AVAILABLE`, `TERMINATED`, `UNKNOWN`, `WITHDRAWN`, `WITHHELD`
-            - Status: 
+            - Status: Partially parsed (raw value) to set `Study.status`, no normalisation
         - `lastKnownStatus`
             - Desc: 
             - Format: 
@@ -282,18 +282,18 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: 
     - `descriptionModule`
         - `briefSummary`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Short study summary
+            - Format: Free text
+            - Status: Parsed (raw value) to set `Study.description`
         - `detailedDescription`
             - Desc: 
             - Format: 
             - Status: 
     - `conditionsModule`
         - `conditions`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: List of study health conditions
+            - Format: Array of conditions names (short strings)
+            - Status: Partially parsed (raw value) to create `StudyCondition` items, no normalisation and limited association to MeSH terms through `derivedSection.conditionBrowseModule`, the MeSH terms don't necessarily exactly match the condition names
         - `keywords`
             - Desc: 
             - Format: 
@@ -1406,13 +1406,13 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
     - `conditionBrowseModule`
         - `meshes`
             - `id`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: MeSH ID
+                - Format: MeSH ID (e.g. `D054058`, `D000067877`)
+                - Status: Partially parsed for `StudyCondition` items, see `protocolSection.conditionsModule.conditions`
             - `term`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: MeSH Heading
+                - Format: Short text value
+                - Status: Partially parsed for `StudyCondition` items, see `protocolSection.conditionsModule.conditions`
         - `ancestors`
             - `id`
                 - Desc: 
