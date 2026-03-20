@@ -211,7 +211,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `responsibleParty`
             - `type`
                 - Desc: 
-                - Format: 
+                - Format: One of `PRINCIPAL_INVESTIGATOR`, `SPONSOR`, `SPONSOR_INVESTIGATOR`
                 - Status: 
             - `investigatorFullName`
                 - Desc: 
@@ -240,7 +240,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
             - `class`
                 - Desc: 
-                - Format: 
+                - Format: One of `AMBIG`, `FED`, `INDIV`, `INDUSTRY`, `NETWORK`, `NIH`, `OTHER`, `OTHER_GOV`, `UNKNOWN`
                 - Status: 
         - `collaborators`
             - `name`
@@ -249,7 +249,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
             - `class`
                 - Desc: 
-                - Format: 
+                - Format: Same as `leadSponsor`.`class`?
                 - Status: 
     - `oversightModule`
         - `oversightHasDmc`
