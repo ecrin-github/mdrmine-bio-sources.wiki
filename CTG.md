@@ -212,11 +212,11 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `type`
                 - Desc: 
                 - Format: One of `PRINCIPAL_INVESTIGATOR`, `SPONSOR`, `SPONSOR_INVESTIGATOR` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-ResponsiblePartyType))
-                - Status: 
+                - Status: Fully parsed to create either a `Person` or `Organisation` item and set its `contribType` field (with formatted value)
             - `investigatorFullName`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: PI full name, if `responsibleParty.type` is not `SPONSOR` (always?)
+                - Format: Free text (name, sometimes with title)
+                - Status: Fully parsed to create a `Person` item and set `Person.fullName`
             - `investigatorTitle`
                 - Desc: 
                 - Format: 
@@ -235,22 +235,22 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `leadSponsor`
             - `name`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Name of the study's lead sponsor
+                - Format: Free text (organisation of person name)
+                - Status: Fully parsed to create either a `Person` or `Organisation` item depending on its `class`, and set its `fullName` or `name` field respectively
             - `class`
-                - Desc: 
+                - Desc: Type of the study's lead sponsor
                 - Format: One of `AMBIG`, `FED`, `INDIV`, `INDUSTRY`, `NETWORK`, `NIH`, `OTHER`, `OTHER_GOV`, `UNKNOWN` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
-                - Status: 
+                - Status: Partially parsed to set `Organisation.type` if the sponsor is an organisation, no link to CV, used to create a sponsor `Person` if value is `INDIV`, lead sponsor may also be a person instead of an organisation if value is `AMBIG`, `OTHER`, or `UNKNOWN`, but for now they're treated as `Organisation` 
         - `collaborators`
             - `name`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Other organisation (or sometimes person) providing support (funding, design, implementation, data analysis or reporting)
+                - Format: Free text (max 160 characters)
+                - Status: Fully parsed to create either a `Person` or `Organisation` item of `Collaborating person` or `Collaborating organisation` `contribType` depending on its `class`, and set its `fullName` or `name` field respectively
             - `class`
-                - Desc: 
-                - Format: Same as `leadSponsor`.`class` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
-                - Status: 
+                - Desc: Type of collaborator
+                - Format: Same as `leadSponsor.class` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
+                - Status: Same as `leadSponsor.class`
     - `oversightModule`
         - `oversightHasDmc`
             - Desc: 
@@ -477,25 +477,25 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Format: 
             - Status: 
         - `sex`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Gender inclusion criteria
+            - Format: `FEMALE`, `MALE`, or `ALL`
+            - Status: Fully parsed to set `Study.genderElig`
         - `genderBased`
             - Desc: 
-            - Format: 
+            - Format: `Yes` or `No`
             - Status: 
         - `genderDescription`
             - Desc: 
             - Format: 
             - Status: 
         - `minimumAge`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: The numerical value, if any, for the minimum age a potential participant must meet to be eligible for the clinical study
+            - Format: `{numerical_value} {unit}`, unit is singular is numerical value is 1. Units range from minute(s) to year(s)
+            - Status: Almost fully or fully parsed to set `Study.minAge` and `Study.minAgeUnit`
         - `maximumAge`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: The numerical value, if any, for the maximum age a potential participant can be to be eligible for the clinical study
+            - Format: `{numerical_value} {unit}`, unit is singular is numerical value is 1. Units range from minute(s) to year(s)
+            - Status: Almost fully or fully parsed to set `Study.maxAge` and `Study.maxAgeUnit`
         - `stdAges`
             - Desc: 
             - Format: 
