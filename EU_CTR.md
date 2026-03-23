@@ -53,7 +53,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 
 `main.reg_name`
 - Desc: Name of registry
-- Format: Always `EUCTR`
+- Format: Always `EUCTR`. **Note: in the `20251208` data dump, some trials have `Clinical Trials Information System` value for this field, and the structure for their other fields can be different.**
 - Status: Unused
 
 `main.date_registration`
