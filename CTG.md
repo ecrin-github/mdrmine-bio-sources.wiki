@@ -300,9 +300,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: 
     - `designModule`
         - `studyType`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Study type (interventional, observational, or expanded access)
+            - Format: One of `INTERVENTIONAL`, `OBSERVATIONAL`, `EXPANDED_ACCESS` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-StudyType))
+            - Status: Fully parsed and used to set `Study.type`
         - `nPtrsToThisExpAccNctId`
             - Desc: 
             - Format: 
