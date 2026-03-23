@@ -85,7 +85,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: 
         - `overallStatus`
             - Desc: Study status
-            - Format: One of `ACTIVE_NOT_RECRUITING`, `APPROVED_FOR_MARKETING`, `AVAILABLE`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `NO_LONGER_AVAILABLE`, `RECRUITING`, `SUSPENDED`, `TEMPORARILY_NOT_AVAILABLE`, `TERMINATED`, `UNKNOWN`, `WITHDRAWN`, `WITHHELD`
+            - Format: One of `ACTIVE_NOT_RECRUITING`, `APPROVED_FOR_MARKETING`, `AVAILABLE`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `NO_LONGER_AVAILABLE`, `RECRUITING`, `SUSPENDED`, `TEMPORARILY_NOT_AVAILABLE`, `TERMINATED`, `UNKNOWN`, `WITHDRAWN`, `WITHHELD` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-Status))
             - Status: Partially parsed (raw value) to set `Study.status`, no normalisation
         - `lastKnownStatus`
             - Desc: 
@@ -211,7 +211,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `responsibleParty`
             - `type`
                 - Desc: 
-                - Format: One of `PRINCIPAL_INVESTIGATOR`, `SPONSOR`, `SPONSOR_INVESTIGATOR`
+                - Format: One of `PRINCIPAL_INVESTIGATOR`, `SPONSOR`, `SPONSOR_INVESTIGATOR` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-ResponsiblePartyType))
                 - Status: 
             - `investigatorFullName`
                 - Desc: 
@@ -240,7 +240,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
             - `class`
                 - Desc: 
-                - Format: One of `AMBIG`, `FED`, `INDIV`, `INDUSTRY`, `NETWORK`, `NIH`, `OTHER`, `OTHER_GOV`, `UNKNOWN`
+                - Format: One of `AMBIG`, `FED`, `INDIV`, `INDUSTRY`, `NETWORK`, `NIH`, `OTHER`, `OTHER_GOV`, `UNKNOWN` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
                 - Status: 
         - `collaborators`
             - `name`
@@ -249,7 +249,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
             - `class`
                 - Desc: 
-                - Format: Same as `leadSponsor`.`class`?
+                - Format: Same as `leadSponsor`.`class` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
                 - Status: 
     - `oversightModule`
         - `oversightHasDmc`
