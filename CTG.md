@@ -329,9 +329,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Format: 
             - Status: 
         - `phases`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Study phase(s)
+            - Format: List containing values from `NA`, `PHASE1`, `PHASE2`, `PHASE3`, `PHASE4`, `EARLY_PHASE1` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-Phase))
+            - Status: Fully parsed to create `StudyFeature` items of `Phase` `featureType`
         - `designInfo`
             - `allocation`
                 - Desc: 
@@ -381,13 +381,13 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `enrollmentInfo`
             - `count`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The estimated total number of participants to be enrolled (target number) or the actual total number of participants that are enrolled in the clinical study.
+                - Format: (Positive) integer, current max is `188814085`
+                - Status: Fully parsed to set either `Study.actualEnrolment` or `Study.plannedEnrolment` depending on `enrollmentInfo.type`
             - `type`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Enrolment type, actual number or target number 
+                - Format: `ACTUAL` or `ESTIMATED` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-EnrollmentType))
+                - Status: Fully parsed to set either `Study.actualEnrolment` if value is `ACTUAL`, or `Study.plannedEnrolment` otherwise (empty or `ESTIMATED`)
     - `armsInterventionsModule`
         - `armGroups`
             - `label`
