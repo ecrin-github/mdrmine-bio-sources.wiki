@@ -408,13 +408,13 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `interventions`
             - `type`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Intervention type
+                - Format: One of 11 possible values, [see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-InterventionType)
+                - Status: Partially parsed for `Topic.type`, minor formatting of the values, no link to CV
             - `name`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Brief name of the intervention
+                - Format: Free text (200 characters max)
+                - Status: Partially parsed for `Topic.value`, minor formatting of the values, , no normalisation and limited association to MeSH terms through `derivedSection.interventionBrowseModule`, the MeSH terms don't necessarily exactly match the intervention names
             - `description`
                 - Desc: 
                 - Format: 
@@ -1408,11 +1408,11 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `id`
                 - Desc: MeSH ID
                 - Format: MeSH ID (e.g. `D054058`, `D000067877`)
-                - Status: Partially parsed for `StudyCondition` items, see `protocolSection.conditionsModule.conditions`
+                - Status: Partially parsed for `StudyCondition.originalCTCode`, see `protocolSection.conditionsModule.conditions`
             - `term`
                 - Desc: MeSH Heading
                 - Format: Short text value
-                - Status: Partially parsed for `StudyCondition` items, see `protocolSection.conditionsModule.conditions`
+                - Status: Partially used to match with `protocolSection.conditionsModule.conditions` for `StudyCondition` items
         - `ancestors`
             - `id`
                 - Desc: 
@@ -1451,13 +1451,13 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
     - `interventionBrowseModule`
         - `meshes`
             - `id`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: MeSH ID
+                - Format: MeSH ID (e.g. ``, ``)
+                - Status: Partially parsed for `Topic.ctCode`, see `protocolSection.armsInterventionsModule.interventions`
             - `term`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: MeSH Heading
+                - Format: Short text value
+                - Status: Partially used to match with `protocolSection.armsInterventionsModule.interventions.name` for `Topic` items
         - `ancestors`
             - `id`
                 - Desc: 
