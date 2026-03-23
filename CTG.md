@@ -430,43 +430,43 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
     - `outcomesModule`
         - `primaryOutcomes`
             - `measure`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Name of the specific primary outcome measure
+                - Format: Free text (max 254 characters)
+                - Status: Almost fully of fully parsed to construct `Study.primaryOutcome` with sibling fields
             - `description`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Description of the metric used to characterize the specific primary outcome measure, if not included in the primary outcome measure title
+                - Format: Free text (max 999 characters)
+                - Status: Almost fully of fully parsed to construct `Study.primaryOutcome` with sibling fields
             - `timeFrame`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Time point(s) at which the measurement is assessed for the specific metric used
+                - Format: Free text (max 254 characters)
+                - Status: Almost fully of fully parsed to construct `Study.primaryOutcome` with sibling fields
         - `secondaryOutcomes`
             - `measure`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.otherOutcomes` fields
             - `description`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.otherOutcomes` fields
             - `timeFrame`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.otherOutcomes` fields
         - `otherOutcomes`
             - `measure`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.secondaryOutcomes` fields
             - `description`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.secondaryOutcomes` fields
             - `timeFrame`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: See `primaryOutcomes`
+                - Format: See `primaryOutcomes`
+                - Status: Almost fully of fully parsed to construct `Study.secondaryOutcomes` with sibling fields and `outcomesModule.secondaryOutcomes` fields
     - `eligibilityModule`
         - `eligibilityCriteria`
             - Desc: 
