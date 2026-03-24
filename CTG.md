@@ -334,42 +334,42 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: Fully parsed to create `StudyFeature` items of `Phase` `featureType`
         - `designInfo`
             - `allocation`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The method by which participants are assigned to arms in a clinical trial
+                - Format: One of `RANDOMIZED`, `NON_RANDOMIZED`, `NA` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignAllocation))
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Allocation` `featureType`)
             - `interventionModel`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The strategy for assigning interventions to participants
+                - Format: One of `SINGLE_GROUP`, `PARALLEL`, `CROSSOVER`, `FACTORIAL`, `SEQUENTIAL` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-InterventionalAssignment))
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Intervention model` `featureType`)
             - `interventionModelDescription`
                 - Desc: 
                 - Format: 
                 - Status: 
             - `primaryPurpose`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The main objective of the intervention(s) being evaluated by the clinical trial
+                - Format: One of `TREATMENT`, `PREVENTION`, `DIAGNOSTIC`, `ECT`, `SUPPORTIVE_CARE`, `SCREENING`, `HEALTH_SERVICES_RESEARCH`, `BASIC_SCIENCE`, `DEVICE_FEASIBILITY`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-PrimaryPurpose))
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Primary purpose` `featureType`)
             - `observationalModel`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Primary strategy for participant identification and follow-up (observational studies)
+                - Format: One of `COHORT`, `CASE_CONTROL`, `CASE_ONLY`, `CASE_CROSSOVER`, `ECOLOGIC_OR_COMMUNITY`, `FAMILY_BASED`, `DEFINED_POPULATION`, `NATURAL_HISTORY`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-ObservationalModel))
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Observational model` `featureType`)
             - `timePerspective`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Temporal relationship of observation period to time of participant enrollment (observational studies)
+                - Format: One of `RETROSPECTIVE`, `PROSPECTIVE`, `CROSS_SECTIONAL`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignTimePerspective))
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Time perspective` `featureType`)
             - `maskingInfo`
                 - `masking`
-                    - Desc: 
-                    - Format: 
-                    - Status: 
+                    - Desc: Number of parties involved in the clinical trial who are prevented from having knowledge of the interventions assigned to individual participants
+                    - Format: One of `NONE`, `SINGLE`, `DOUBLE`, `TRIPLE`, `QUADRUPLE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignMasking))
+                    - Status: Parsed with minor formatting to create a `StudyFeature` item (`Masking model` `featureType`), `featureValue` is contructed with `maskingInfo.whoMasked`
                 - `maskingDescription`
                     - Desc: 
                     - Format: 
                     - Status: 
                 - `whoMasked`
-                    - Desc: 
-                    - Format: 
-                    - Status: 
+                    - Desc: The party or parties involved in the clinical trial who are prevented from having knowledge of the interventions assigned to individual participants
+                    - Format: One of `PARTICIPANT`, `CARE_PROVIDER`, `INVESTIGATOR`, `OUTCOMES_ASSESSOR` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-WhoMasked))
+                    - Status: See `maskingInfo.masking`
         - `bioSpec`
             - `retention`
                 - Desc: 
