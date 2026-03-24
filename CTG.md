@@ -86,7 +86,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `overallStatus`
             - Desc: Study status
             - Format: One of `ACTIVE_NOT_RECRUITING`, `APPROVED_FOR_MARKETING`, `AVAILABLE`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `NO_LONGER_AVAILABLE`, `RECRUITING`, `SUSPENDED`, `TEMPORARILY_NOT_AVAILABLE`, `TERMINATED`, `UNKNOWN`, `WITHDRAWN`, `WITHHELD` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-Status))
-            - Status: Partially parsed (raw value) to set `Study.status`, no normalisation
+            - Status: Partially parsed (minimal formatting) to set `Study.status`, no normalisation
         - `lastKnownStatus`
             - Desc: 
             - Format: 
@@ -545,17 +545,17 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `locations`
             - `facility`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Full name of the organization where the clinical study is being conducted
+                - Format: Free text (254 characters max)
+                - Status: Parsed to set `Location.facility`, no link to CV?
             - `status`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The recruitment status of each participating facility in a clinical study
+                - Format: One of `ACTIVE_NOT_RECRUITING`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `RECRUITING`, `SUSPENDED`, `TERMINATED`, `WITHDRAWN`, `AVAILABLE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-RecruitmentStatus))
+                - Status: Partially parsed (minimal formatting) to set `Location.status`, no normalisation
             - `city`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Name of the city where the clinical study is being conducted
+                - Format: City name, probably normalised?
+                - Status: Parsed to set `Location.city`
             - `state`
                 - Desc: 
                 - Format: 
@@ -565,9 +565,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Format: 
                 - Status: 
             - `country`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Name of the country where the clinical study is being conducted
+                - Format: Country name, probably normalised?
+                - Status: Partially parsed to set `Location.countryName` and `Location.country` with a reference to a CV country, not all country names match to a CV country
             - `contacts`
                 - `name`
                     - Desc: 
