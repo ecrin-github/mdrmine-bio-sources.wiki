@@ -22,7 +22,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `nctId`
             - Desc: Study NCT ID
             - Format: NCT + 8-digit number (e.g. `NCT04961996`)
-            - Status: Fully parsed (raw value) to set `Study.nctID`
+            - Status: Fully parsed (raw value) to set `Study.nctID`, also used to create a `StudyObject` item and set its `accessUrl`
         - `nctIdAliases`
             - Desc: 
             - Format: 
@@ -161,18 +161,18 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Format: 
             - Status: 
         - `resultsFirstSubmitDate`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: The date on which the study sponsor or investigator first submits a study record with summary results information
+            - Format: `2016-12-15`
+            - Status: Fully parsed to set the registry entry's `StudyObject.dateCreated`
         - `resultsFirstSubmitQcDate`
             - Desc: 
             - Format: 
             - Status: 
         - `resultsFirstPostDateStruct`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The date on which summary results information was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded
+                - Format: `2016-12-15`
+                - Status: Fully parsed to set the registry entry's `StudyObject.datePublished`
             - `type`
                 - Desc: 
                 - Format: 
@@ -200,9 +200,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Status: 
         - `lastUpdatePostDateStruct`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The most recent date on which changes to a study record were made available on ClinicalTrials.gov
+                - Format: `2016-12-15`
+                - Status: Fully parsed to set the registry entry's `StudyObject.dateUpdated`
             - `type`
                 - Desc: 
                 - Format: 
