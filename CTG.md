@@ -115,26 +115,26 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `startDateStruct`
             - `date`
                 - Desc: Actual or estimated study start date
-                - Format: PartialDate, i.e. `2022-12` or `2022-12-15`
-                - Status: Parsed and used for `Study.startDate`, day set to 1st of the month if date is only comprised of year and month
+                - Format: PartialDate, i.e. `2022-12` (majority) or `2022-12-15`
+                - Status: Parsed to set `Study.startDate`, day set to 1st of the month if date is only comprised of year and month
             - `type`
                 - Desc: 
                 - Format: 
                 - Status: 
         - `primaryCompletionDateStruct`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Actual or estimated date at which final participant was examined/received an intervention for data collection for the primary outcome
+                - Format: PartialDate, i.e. `2022-12` (majority) or `2022-12-15`
+                - Status: Parsed to set `Study.endDate` if `completionDateStruct.date` is null, day set to 1st of the month if date is only comprised of year and month
             - `type`
                 - Desc: 
                 - Format: 
                 - Status: 
         - `completionDateStruct`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Actual or estimated date at which final participant was examined/received an intervention for data collection for all outcomes and adverse events
+                - Format: PartialDate, i.e. `2022-12` or `2022-12-15`
+                - Status: Parsed to set `Study.endDate`, day set to 1st of the month if date is only comprised of year and month
             - `type`
                 - Desc: 
                 - Format: 
