@@ -114,9 +114,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `startDateStruct`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Actual or estimated study start date
+                - Format: PartialDate, i.e. `2022-12` or `2022-12-15`
+                - Status: Parsed and used for `Study.startDate`, day set to 1st of the month if date is only comprised of year and month
             - `type`
                 - Desc: 
                 - Format: 
