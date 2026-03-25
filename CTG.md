@@ -596,9 +596,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
     - `referencesModule`
         - `references`
             - `pmid`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: PubMed citations of publications related to the protocol: background and/or results
+                - Format: PubMed ID
+                - Status: Fully parsed to create a `Publication` item and set its pubMedId
             - `type`
                 - Desc: 
                 - Format: 
