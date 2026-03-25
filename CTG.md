@@ -22,7 +22,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `nctId`
             - Desc: Study NCT ID
             - Format: NCT + 8-digit number (e.g. `NCT04961996`)
-            - Status: Fully parsed (raw value) to set `Study.nctID`, also used to create registry entry and results summary `StudyObject` items and set their `accessUrl`
+            - Status: Fully parsed (raw value) to set `Study.nctID`, also used to create `StudyObject` items and construct their `accessUrl`
         - `nctIdAliases`
             - Desc: 
             - Format: 
@@ -1326,33 +1326,33 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Format: 
                 - Status: 
             - `hasProtocol`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Indicate if document includes Study Protocol
+                - Format: Boolean
+                - Status: Parsed to create a `StudyObject` of `Study protocol` `type`
             - `hasSap`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Indicate is document includes Statistical Analysis Plan
+                - Format: Boolean
+                - Status: Parsed to create a `StudyObject` of `Statistical analysis plan` `type`
             - `hasIcf`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Indicate if document includes Informed Consent Form
+                - Format: Boolean
+                - Status: Parsed to create a `StudyObject` of `Informed consent form` `type`
             - `label`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Study document title, can be used to differentiate documents of the same type
+                - Format: Free text
+                - Status: Fully parsed (raw value) to set `StudyObject.displayTitle`
             - `date`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The date on which the uploaded document was most recently updated and, if needed, approved by a human subjects protection review board
+                - Format: `2016-12-15`
+                - Status: Fully parsed (raw value) to set `StudyObject.dateCreated`
             - `uploadDate`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: Date the document was uploaded to the Protocol Registration and Results System (PRS)
+                - Format: `2016-12-15T11:18`
+                - Status: Fully parsed to set `StudyObject.datePublished`
             - `filename`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: PDF filename with extension
+                - Format: `{file_name}.pdf`, {file_name} is composed of documents types and a number (e.g. `Prot_SAP_001.pdf`)
+                - Status: Fully parsed to construct `StudyObject.accessUrl` &rarr; `https://cdn.clinicaltrials.gov/large-docs/{nctId's last 2 digits}/{nctId}/{filename}`
             - `size`
                 - Desc: 
                 - Format: 
