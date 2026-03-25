@@ -627,46 +627,46 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
         - `availIpds`
             - `id`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The unique identifier used by a data repository for the data set or supporting information
+                - Format: Free text (max 30 characters)
+                - Status: Partially parsed to set `StudyObject.objectId` if `availIpds.type` is IPD and `ipdSharingStatementModule.ipdSharing` is `YES` but `ipdSharingStatementModule.url` is empty, should also be set even if `ipdSharingStatementModule.url` is not empty and matches one in `availIpds.url`
             - `type`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The type of data set or supporting information being shared
+                - Format: Free text, or one of `Individual Participant Data Set`, `Study Protocol`, `Statistical Analysis Plan`, `Informed Consent Form`, `Data Monitoring Committee Charter`, `Clinical Study Report`, `Analytic Code` 
+                - Status: See `availIpds.url`, no extensive checking of all possible free text values for IPD
             - `url`
-                - Desc: 
-                - Format: 
-                - Status: 
+                - Desc: The web address used to request or access the data set or supporting information
+                - Format: URL? (max 3999 characters)
+                - Status: (Partially?) parsed to set `StudyObject.accessUrl` if `availIpds.type` is IPD and `ipdSharingStatementModule.ipdSharing` is `YES` but `ipdSharingStatementModule.url` is empty, no checking of URL relevance/validity, only first URL with IPD type used if multiple are found
             - `comment`
                 - Desc: 
                 - Format: 
                 - Status: 
     - `ipdSharingStatementModule`
         - `ipdSharing`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Indicate whether there is a plan to make individual participant data (IPD) collected in this study, including data dictionaries, available to other researchers (typically after the end of the study)
+            - Format: One of `YES, `NO`, or `UNDECIDED` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-IpdSharing))
+            - Status: Parsed (minor formatting) to set `Study.planToShareIPD` and create a `StudyObject` of `Individual Participant Data` `type` if `YES` (and has `ipdSharingStatementModule.url` or `availIpds.url`)
         - `description`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: If Plan to Share IPD is "Yes," brief description of what specific individual participant data sets are to be shared (for example, all collected IPD, all IPD that underlie results in a publication). If the Plan to Share IPD is "No" or "Undecided," an explanation may be provided for why IPD will not be shared or why it is not yet decided
+            - Format: Free text (max 1000 characters)
+            - Status: Parsed (minor formatting) to construct `Study.dataSharingStatement`
         - `infoTypes`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: The type(s) of supporting information that will be shared, in addition to the individual participant data set and data dictionaries for the IPD itself
+            - Format: List containing any of `STUDY_PROTOCOL`, `SAP`, `ICF`, `CSR`, `ANALYTIC_CODE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-IpdSharingInfoType))
+            - Status: Parsed (minor formatting) to construct `Study.dataSharingStatement`
         - `timeFrame`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: A description of when the IPD and any additional supporting information will become available and for how long, including the start and end dates or period of availability
+            - Format: Free text (max 1000 characters)
+            - Status: Parsed (minor formatting) to construct `Study.dataSharingStatement`
         - `accessCriteria`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Describe by what access criteria IPD and any additional supporting information will be shared, including with whom, for what types of analyses, and by what mechanism. Information about who will review requests and criteria for reviewing requests may also be provided
+            - Format: Free text (max 1000 characters)
+            - Status: Parsed (minor formatting) to construct `Study.dataSharingStatement`
         - `url`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: The web address, if any, used to find additional information about the plan to share IPD
+            - Format: URL? (max 3999 characters)
+            - Status: (Partially?) parsed to set `StudyObject.accessUrl`, no checking of URL relevance/validity
 - `resultsSection`
     - `participantFlowModule`
         - `preAssignmentDetails`
