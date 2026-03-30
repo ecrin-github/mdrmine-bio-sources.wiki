@@ -6,7 +6,7 @@ Check out the data description for the various sources:
 - [ICTRP](./ICTRP)
 - [CTG](./CTG)
 - [BioLINCC](./BioLINCC)
-- [PubMed](./PubMed)
+- [CSDR](./CSDR)
 
 Check out also:
 - [Registries/sources overview (included registries not currently used in MDRMine)](./Registries-and-sources-overview)
