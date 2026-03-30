@@ -1,12 +1,13 @@
 ### Mdrmine-bio-sources wiki
 
 Check out the data description for the various sources: 
-- [CTIS](./CTIS)
-- [EU_CTR](./EU_CTR)
-- [ICTRP](./ICTRP)
-- [CTG](./CTG)
+- [Clinical Trials Information System (CTIS)](./CTIS)
+- [EU Clinical Trials Register (EU_CTR)](./EU_CTR)
+- [International Clinical Trials Registry Platform (ICTRP)](./ICTRP)
+- [ClinicalTrials.gov (CTG)](./CTG)
 - [BioLINCC](./BioLINCC)
-- [CSDR](./CSDR)
+- [ClinicalStudyDataRequest.com (CSDR)](./CSDR)
+- [PubMed](./PubMed)
 
 Check out also:
 - [Registries/sources overview (included registries not currently used in MDRMine)](./Registries-and-sources-overview)
