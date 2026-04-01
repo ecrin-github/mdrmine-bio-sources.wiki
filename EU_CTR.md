@@ -396,7 +396,7 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `secondary_ids.secondary_id.issuing_authority`
 - Desc: Secondary ID issuing authority (type/registry)
-- Format: Mostly values from a limited list but can be anything, most common are `Sponsor Protocol Code`, which seems to appear for every trial, `EUCTR Parent ID` which is there for almost half of the trials, `US NCT Number`, `ISRCTN Number`, and `IND` or `IND number`
+- Format: Free text (as of 2026-04-01, there are 837 unique values), most common are `Sponsor Protocol Code`, which seems to appear for every trial, `EUCTR Parent ID` which is there for almost half of the trials, `US NCT Number`, `ISRCTN Number`, and `IND` or `IND number`
 - Status: Partially parsed and used (see `secondary_ids.secondary_id`), no normalisation/link to CV, some filtering of N/A and placeholder values
 
 `source_support`
