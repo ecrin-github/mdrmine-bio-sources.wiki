@@ -644,8 +644,8 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
                 - Status: 
     - `ipdSharingStatementModule`
         - `ipdSharing`
-            - Desc: Indicate whether there is a plan to make individual participant data (IPD) collected in this study, including data dictionaries, available to other researchers (typically after the end of the study)
-            - Format: One of `YES, `NO`, or `UNDECIDED` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-IpdSharing))
+            - Desc: Indicates whether there is a plan to make individual participant data (IPD) collected in this study, including data dictionaries, available to other researchers (typically after the end of the study)
+            - Format: One of `YES`, `NO`, or `UNDECIDED` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-IpdSharing))
             - Status: Parsed (minor formatting) to set `Study.planToShareIPD` and create a `StudyObject` of `Individual Participant Data` `type` if `YES` (and has `ipdSharingStatementModule.url` or `availIpds.url`)
         - `description`
             - Desc: If Plan to Share IPD is "Yes," brief description of what specific individual participant data sets are to be shared (for example, all collected IPD, all IPD that underlie results in a publication). If the Plan to Share IPD is "No" or "Undecided," an explanation may be provided for why IPD will not be shared or why it is not yet decided
