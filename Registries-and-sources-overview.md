@@ -95,5 +95,7 @@ TODO: metadata about datasets currently parsed
   - Voluntary-based registration, trials could also be registered on ICTRP Primary registries
   - No export function
   - 3 fields on results page, 26 fields on single study view
-- OMON?
+- OMON? Fresh? NFDI4Health?
+- TODO: registries included in ICTRP
+- TODO: Immport
 - TODO: Pharmaceutical and device industry registers? Disease-specific registries?
