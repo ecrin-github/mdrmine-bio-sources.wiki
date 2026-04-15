@@ -74,7 +74,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 
 `Age group`
 - Desc: "General" age ranges inclusion criteria
-- Format: Comma-separated range text from a limited list of possible ranges (e.g. `0-17 years, 18-64 years`)
+- Format: Comma-separated range text from a limited list of ranges: `In utero`, `0-17 years`, `18-64 years`, `65+ years`
 - Status: Partially parsed with `Age range secondary identifier` for `Study`'s `minAge`, `minAgeUnit`, `maxAge`, `maxAgeUnit`, no support in model for discontinuous age ranges
 
 `Age range secondary identifier`
