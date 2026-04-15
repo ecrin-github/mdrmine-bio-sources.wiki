@@ -339,7 +339,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_yes_no`
 - Desc: Mandatory field for WHO trials?
 - Format: `yes` (9%) or empty value (91%)
-- Status: **Unused, field should be added to MDR model probably**
+- Status: Parsed to set `Study.hasResults` only if value is "yes", it could be considered to treat empty values as "no" (currently `hasResults` is left empty)
 
 `Ethics_Status`
 - Desc: List of ethics approval status (for each country)
