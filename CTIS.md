@@ -150,7 +150,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Trial results`
 - Desc: Same field as `results_yes_no` in WHO data, unclear what this indicates
 - Format: `Yes` or `No` (majority of no)
-- Status: **Unused**
+- Status: Fully parsed to set `Study.hasResults`
 
 `Sponsor/Co-Sponsors`
 - Desc: Trial sponsors
