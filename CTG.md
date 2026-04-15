@@ -1496,11 +1496,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
 - `hasResults`
     - Desc: Flag that indicates if a study has posted results on public site
     - Format: boolean (`true` or `false`)
-    - Status: Fully parsed to create a results summary `StudyObject` or not
+    - Status: Fully parsed to set `Study.hasResults` and to create a results summary `StudyObject` or not
 
-## List of data fields with description, info on data type/structure, and current parsing status (CSV)
-
-<br>
+## List of data fields with description, info on data type/structure, and current parsing status (CSV, unused as replaced with JSON data)
 
 `NCT Number`
  - Desc: Trial NCT ID
