@@ -497,9 +497,9 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - Format: `{numerical_value} {unit}`, unit is singular is numerical value is 1. Units range from minute(s) to year(s)
             - Status: Almost fully or fully parsed to set `Study.maxAge` and `Study.maxAgeUnit`
         - `stdAges`
-            - Desc: 
-            - Format: 
-            - Status: 
+            - Desc: Study age group calculated from `minimumAge` and `maximumAge`
+            - Format: One of `CHILD`, `ADULT`, `OLDER_ADULT` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-StandardAge))
+            - Status: Fully parsed to set `Study.ageGroup`
         - `studyPopulation`
             - Desc: 
             - Format: 
