@@ -214,12 +214,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Agemin`
 - Desc: Minimum age inclusion criteria
 - Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
-- Status: Almost fully or fully parsed to set `Study.minAge` and `Study.minAgeUnit`
+- Status: Almost fully or fully parsed to set `Study.minAge`, `Study.minAgeUnit`, and `Study.ageGroup`
 
 `Agemax`
 - Desc: Maximum age inclusion criteria
 - Format: Mostly `{value} {unit}` (e.g. `18 years`), sometimes with inequality sign
-- Status: Almost fully or fully parsed to set `Study.maxAge` and `Study.maxAgeUnit`
+- Status: Almost fully or fully parsed to set `Study.maxAge`, `Study.maxAgeUnit`, and `Study.ageGroup`
 
 `Gender`
 - Desc: Gender inclusion criteria
