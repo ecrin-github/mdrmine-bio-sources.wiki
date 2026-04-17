@@ -327,7 +327,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `criteria.inclusion_criteria`
 - Desc: Trial inclusion criteria
 - Format: Semi-structured text, first part listing general IC (varying structures), and a second part with age IC of fixed structure
-- Status: Parsed (raw value) with `criteria.exclusion_criteria` to construct `Study.iec` and partially parsing of the second part to set `Study.minAge` and `Study.maxAge`, not using the number of subjects per age range
+- Status: Parsed (raw value) with `criteria.exclusion_criteria` to construct `Study.iec` and partially parsing of the second part to set `Study`'s `minAge`, `maxAge`, `minAgeUnit`, `maxAgeUnit` and `ageGroup`, not using the number of subjects per age range
 
 `criteria.agemin`
 - Desc: /
