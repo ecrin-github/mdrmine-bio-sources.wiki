@@ -75,12 +75,12 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Age group`
 - Desc: "General" age ranges inclusion criteria
 - Format: Comma-separated range text from a limited list of ranges: `In utero`, `0-17 years`, `18-64 years`, `65+ years`
-- Status: Partially parsed with `Age range secondary identifier` for `Study`'s `minAge`, `minAgeUnit`, `maxAge`, `maxAgeUnit`, no support in model for discontinuous age ranges
+- Status: Fully parsed to set `Study`'s `minAge`, `minAgeUnit`, `maxAge`, `maxAgeUnit` and `ageGroup`
 
 `Age range secondary identifier`
 - Desc: More precise age ranges inclusion criteria
 - Format: Comma-separated range text from a limited list of possible ranges (e.g. `2-5 years, 6-11 years`)
-- Status: See `Age group`
+- Status: Unused, `Age group` is used to populate the study age fields, and age range is used as a fallback, but `Age group` seems to never be empty so this fallback does not happen in practice. `Age group` is chosen over this field as it seems more coherent with the study's actual age IC. This field is sometimes contradictory with `Age group`, or only specifies more precise age ranges for only one of the study's age groups.
 
 `Gender`
 - Desc: Gender inclusion criteria
