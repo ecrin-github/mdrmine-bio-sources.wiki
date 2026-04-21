@@ -113,9 +113,9 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 - Status: Almost fully or fully parsed to create `StudyFeature` items (phase type)
 
 `Product`
-- Desc: List of products
-- Format: Semi-structured text likely of format `{product name}, {description},{product name}, {description}`
-- Status: Partially parsed to set `Study.interventions`, construct `Study.description`, and create `Topic` items, no link to CV
+- Desc: Product or list of products
+- Format: Free text
+- Status: Partially parsed (raw value) to set `Study.interventionsDescription`, and create an `Intervention` item of `Drug` `type`, no proper extraction of data from the free text, no link to CV
 
 `Primary endpoint`
 - Desc: Study primary outcome
