@@ -99,8 +99,8 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 
 `Medical conditions`
 - Desc: Study conditions
-- Format: Name of medical condition
-- Status: Partially parsed to create `StudyCondition` items, no matching with MedDRA or other medical terms CV
+- Format: Free text, mostly just a name of a medical condition, multiple conditions might be comma-separated
+- Status: Partially parsed to create `StudyCondition` items, no matching with MedDRA or other medical terms CV, no separation of multiple conditions (single conditions can also contain commas)
 
 `Therapeutic area`
 - Desc: Study therapeutic areas
