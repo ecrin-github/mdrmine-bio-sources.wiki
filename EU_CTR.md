@@ -136,7 +136,7 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `main.i_freetext`
 - Desc: Trial product(s)
-- Format: Newline-separated tuples of format `{field}: {value}`, products are separated by an empty line (=2 newlines)
+- Format: Newline-separated tuples of format `{field}: {value}`, products are separated by an empty line (=2 newlines), `{value}` can rarely have newlines
 - Status: Partially parsed to set `Study.interventionsDescription` (raw value) and to create `Intervention` items of `Drug` `type`, no matching with CV
 
 `main.results_actual_enrolment`
