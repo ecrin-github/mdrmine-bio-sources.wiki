@@ -103,9 +103,9 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 - Status: Partially parsed to create `StudyCondition` items, no matching with MedDRA or other medical terms CV
 
 `Therapeutic area`
-- Desc: Study topics
-- Format: List of topics (MeSH Tree codes and labels) of this format `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`
-- Status: Partially parsed to create `Topic` items, no matching with MeSH tree codes
+- Desc: Study therapeutic areas
+- Format: List of MeSH Tree codes and labels of this format `"[""Diseases [C] - Hormonal diseases [C19]"",""Diseases [C] - Nutritional and Metabolic Diseases [C18]""]"`, never goes further than first level under MeSH category, MeSH category is C, E, F, G, or N
+- Status: **Unused, could possibly be used for `StudyCondition` but `Medical conditions` field already has the exact conditions, otherwise could maybe be used for a new class in the model?**
 
 `Trial phase`
 - Desc: Study phase(s)
