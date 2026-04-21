@@ -136,8 +136,8 @@ Therapeutic use (Phase IV): {yes/no}`
 
 `main.i_freetext`
 - Desc: Trial product(s)
-- Format: Newline-separated tuples of format `{field}: {value}`
-- Status: Partially parsed to set `Study.interventions` and to create `Topic` items of `Chemical Agent` `type`, no normalisation of values and matching with CV, no filtering of "empty" products
+- Format: Newline-separated tuples of format `{field}: {value}`, products are separated by an empty line (=2 newlines)
+- Status: Partially parsed to set `Study.interventionsDescription` (raw value) and to create `Intervention` items of `Drug` `type`, no matching with CV
 
 `main.results_actual_enrolment`
 - Desc: Global trial actual enrolment
