@@ -1408,7 +1408,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `id`
                 - Desc: MeSH ID
                 - Format: MeSH ID (e.g. `D054058`, `D000067877`)
-                - Status: Partially parsed for `StudyCondition.originalCTCode`, see `protocolSection.conditionsModule.conditions`
+                - Status: Partially parsed for `StudyCondition.mashCode`, see `protocolSection.conditionsModule.conditions`
             - `term`
                 - Desc: MeSH Heading
                 - Format: Short text value
