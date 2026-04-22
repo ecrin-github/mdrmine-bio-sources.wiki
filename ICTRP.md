@@ -159,7 +159,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `phase`
 - Desc: Study phase(s)
 - Format: Text with varying structure
-- Status: Almost fully or fully parsed to create a `StudyFeature` item of `Phase` `featureType`
+- Status: Almost fully or fully parsed to create a `StudyFeature` item of `Phase` `type`
 
 `Date_registration`
 - Desc: Date of creation of database record (might not be true for all registries, is at least the case for EUCTR)
@@ -209,7 +209,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Interventions`
 - Desc: Description of study interventions
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.interventions` and construct `Study.description`, could be used to create `StudyTopic` items
+- Status: Parsed (raw value) to set `Study.interventionsDescription` and construct `Study.description`, could be used to create `Intervention` items
 
 `Agemin`
 - Desc: Minimum age inclusion criteria
