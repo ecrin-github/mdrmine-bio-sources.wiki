@@ -331,16 +331,16 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `phases`
             - Desc: Study phase(s)
             - Format: List containing values from `NA`, `PHASE1`, `PHASE2`, `PHASE3`, `PHASE4`, `EARLY_PHASE1` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-Phase))
-            - Status: Fully parsed to create `StudyFeature` items of `Phase` `featureType`
+            - Status: Fully parsed to create `StudyFeature` items of `Phase` `type`
         - `designInfo`
             - `allocation`
                 - Desc: The method by which participants are assigned to arms in a clinical trial
                 - Format: One of `RANDOMIZED`, `NON_RANDOMIZED`, `NA` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignAllocation))
-                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Allocation` `featureType`)
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Allocation` `type`)
             - `interventionModel`
                 - Desc: The strategy for assigning interventions to participants
                 - Format: One of `SINGLE_GROUP`, `PARALLEL`, `CROSSOVER`, `FACTORIAL`, `SEQUENTIAL` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-InterventionalAssignment))
-                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Intervention model` `featureType`)
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Intervention model` `type`)
             - `interventionModelDescription`
                 - Desc: 
                 - Format: 
@@ -348,20 +348,20 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `primaryPurpose`
                 - Desc: The main objective of the intervention(s) being evaluated by the clinical trial
                 - Format: One of `TREATMENT`, `PREVENTION`, `DIAGNOSTIC`, `ECT`, `SUPPORTIVE_CARE`, `SCREENING`, `HEALTH_SERVICES_RESEARCH`, `BASIC_SCIENCE`, `DEVICE_FEASIBILITY`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-PrimaryPurpose))
-                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Primary purpose` `featureType`)
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Primary purpose` `type`)
             - `observationalModel`
                 - Desc: Primary strategy for participant identification and follow-up (observational studies)
                 - Format: One of `COHORT`, `CASE_CONTROL`, `CASE_ONLY`, `CASE_CROSSOVER`, `ECOLOGIC_OR_COMMUNITY`, `FAMILY_BASED`, `DEFINED_POPULATION`, `NATURAL_HISTORY`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-ObservationalModel))
-                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Observational model` `featureType`)
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Observational model` `type`)
             - `timePerspective`
                 - Desc: Temporal relationship of observation period to time of participant enrollment (observational studies)
                 - Format: One of `RETROSPECTIVE`, `PROSPECTIVE`, `CROSS_SECTIONAL`, `OTHER` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignTimePerspective))
-                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Time perspective` `featureType`)
+                - Status: Parsed with minor formatting to create a `StudyFeature` item (`Time perspective` `type`)
             - `maskingInfo`
                 - `masking`
                     - Desc: Number of parties involved in the clinical trial who are prevented from having knowledge of the interventions assigned to individual participants
                     - Format: One of `NONE`, `SINGLE`, `DOUBLE`, `TRIPLE`, `QUADRUPLE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-DesignMasking))
-                    - Status: Parsed with minor formatting to create a `StudyFeature` item (`Masking model` `featureType`), `featureValue` is contructed with `maskingInfo.whoMasked`
+                    - Status: Parsed with minor formatting to create a `StudyFeature` item (`Masking model` `type`), `value` is contructed with `maskingInfo.whoMasked`
                 - `maskingDescription`
                     - Desc: 
                     - Format: 
@@ -410,11 +410,11 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `type`
                 - Desc: Intervention type
                 - Format: One of 11 possible values, [see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-InterventionType)
-                - Status: Partially parsed for `Topic.type`, minor formatting of the values, no link to CV
+                - Status: Partially parsed for `Intervention.type`, minor formatting of the values, no link to CV
             - `name`
                 - Desc: Brief name of the intervention
                 - Format: Free text (200 characters max)
-                - Status: Partially parsed for `Topic.value`, minor formatting of the values, , no normalisation and limited association to MeSH terms through `derivedSection.interventionBrowseModule`, the MeSH terms don't necessarily exactly match the intervention names
+                - Status: Partially parsed for `Intervention.name`, minor formatting of the values, no normalisation and limited association to MeSH terms through `derivedSection.interventionBrowseModule`, the MeSH terms don't necessarily exactly match the intervention names
             - `description`
                 - Desc: 
                 - Format: 
@@ -1453,11 +1453,11 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `id`
                 - Desc: MeSH ID
                 - Format: MeSH ID (e.g. ``, ``)
-                - Status: Partially parsed for `Topic.ctCode`, see `protocolSection.armsInterventionsModule.interventions`
+                - Status: Partially parsed for `Intervention.meshCode`, see `protocolSection.armsInterventionsModule.interventions`
             - `term`
                 - Desc: MeSH Heading
                 - Format: Short text value
-                - Status: Partially used to match with `protocolSection.armsInterventionsModule.interventions.name` for `Topic` items
+                - Status: Partially used to match with `protocolSection.armsInterventionsModule.interventions.name` for `Intervention` items
         - `ancestors`
             - `id`
                 - Desc: 
@@ -1543,7 +1543,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
 `Interventions`
  - Desc: Trial interventions
  - Format: Pipe-separated list of `{INTERVENTION_TYPE}: {intervention}` tuples
- - Status: Partially parsed and used, raw value to `Study.interventions` and separated tuples for `Topic` items, not all tuples properly parsed
+ - Status: Partially parsed and used, raw value to `Study.interventionsDescription` and separated tuples for `Intervention` items, not all tuples properly parsed
 
 `Primary Outcome Measures`
  - Desc: Trial primary outcomes
