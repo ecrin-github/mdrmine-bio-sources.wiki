@@ -64,7 +64,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Cohort type`
  - Desc: Age inclusion criteria
  - Format: `Adult`, `Pediatric`, `Both`, or empty for non-BioLINCC studies
- - Status: Parsed to set `Study.minAge`, `Study.minAgeUnit`, `Study.maxAge`, `Study.maxAgeUnit`
+ - Status: Parsed to set `Study.minAge`, `Study.minAgeUnit`, `Study.maxAge`, `Study.maxAgeUnit`, and `Study.ageGroup`
 
 `Commercial use data restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the data or not
