@@ -59,7 +59,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.date_registration`
 - Desc: Date on which this record was first entered in the EudraCT database
 - Format: `13/12/2004`
-- Status: Fully parsed to set registry entry's `StudyObject.dateCreated` and also used as date to update info for trials with same ID but different suffixes
+- Status: **Unused**
 
 `main.primary_sponsor`
 - Desc: Primary trial sponsor
@@ -69,7 +69,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.public_title`
 - Desc: Lay trial title
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.displayTitle` and create a `Title` item of `Public` `type` 
+- Status: Parsed (raw value) to set `Study.title`
 
 `main.acronym`
 - Desc: /
@@ -79,12 +79,12 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.scientific_title`
 - Desc: Full trial title
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.displayTitle` if `main.public_title` is empty and create a `Title` item of `Scientific` `type` 
+- Status: Parsed (raw value) to set `Study.title` if `main.public_title` is empty and to set `Study.scientificTitle`
 
 `main.scientific_acronym`
 - Desc: Trial acronym (or short text)
 - Format: Short text or acronym
-- Status: Parsed (raw value) to set `Study.displayTitle` if `main.public_title` and `main.scientific_title` are empty and create a `Title` item of `Acronym` `type` 
+- Status: Parsed (raw value) to set `Study.title` if `main.public_title` and `main.scientific_title` are empty and to set `Study.acronym`
 
 `main.date_enrolment`
 - Desc: Trial start date, seems to be equal to `ethics_reviews.ethics_review.approval_date`
@@ -109,7 +109,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.url`
 - Desc: EUCTR website search page result using Trial ID to search
 - Format: URL (e.g. `https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-000798-71`)
-- Status: Parsed (raw value) for the registry entry's `StudyObject.accessUrl` and for the EUCTR ID's `StudyIdentifier.identifierLink`
+- Status: **Unused**
 
 `main.study_type`
 - Desc: Study type
@@ -127,7 +127,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 Therapeutic exploratory (Phase II): {yes/no}
 Therapeutic confirmatory - (Phase III): {yes/no}
 Therapeutic use (Phase IV): {yes/no}`
-- Status: Almost fully or fully parsed to create a `StudyFeature` item of `Phase` `featureType`
+- Status: Almost fully or fully parsed to create a `StudyFeature` item of `Phase` `type`
 
 `main.hc_freetext`
 - Desc: Trial health condition
@@ -147,22 +147,22 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.results_date_completed`
 - Desc: Trial global completion date
 - Format: `18/04/2012`
-- Status: Fully parsed to set `Study.endDate` and for the results summary's `StudyObject.dateCreated`
+- Status: Fully parsed to set `Study.endDate` and to set `RegistryResultsSummary.dateCreated`
 
 `main.results_url_link`
 - Desc: Link to EUCTR trial results page
 - Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001677-26/results`
-- Status: Fully parsed (raw value) to set results summary's `StudyObject.accessUrl`
+- Status: Fully parsed (raw value) to set `RegistryResultsSummary.accessUrl`
 
 `main.results_summary`
 - Desc: More of a trial summary than results summary
 - Format: Free text
-- Status: Almost fully parsed (raw value) to set `Study.briefDescription`
+- Status: Almost fully parsed (raw value) to set `Study.description`
 
 `main.results_date_posted`
 - Desc: Trial results publication date
 - Format: `18/04/2012`
-- Status: Fully parsed to set results summary's `StudyObject.datePublished`
+- Status: Fully parsed to set `RegistryResultsSummary.datePublished`
 
 `main.results_date_first_publication`
 - Desc: /
@@ -172,22 +172,22 @@ Therapeutic use (Phase IV): {yes/no}`
 `main.results_baseline_char`
 - Desc: Link to baseline characteristics section of trial results page
 - Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#baselineCharacteristicsSection`
-- Status: Unused, `main.results_url_link` used for results summary's `StudyObject.accessUrl`
+- Status: Unused, `main.results_url_link` used for `RegistryResultsSummary.accessUrl`
 
 `main.results_participant_flow`
 - Desc: Link to participant flow section of trial results page
 - Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#subjectDispositionSection`
-- Status: Unused, `main.results_url_link` used for results summary's `StudyObject.accessUrl`
+- Status: Unused, `main.results_url_link` used for `RegistryResultsSummary.accessUrl`
 
 `main.results_adverse_events`
 - Desc: Link to adverse events section of trial results page
 - Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#adverseEventsSection`
-- Status: Unused, `main.results_url_link` used for results summary's `StudyObject.accessUrl`
+- Status: Unused, `main.results_url_link` used for `RegistryResultsSummary.accessUrl`
 
 `main.results_outcome_measures`
 - Desc: Link to outcome measures section of trial results page
 - Format: `https://www.clinicaltrialsregister.eu/ctr-search/trial/2004-001253-29/results#endPointsSection`
-- Status: Unused, `main.results_url_link` used for results summary's `StudyObject.accessUrl`
+- Status: Unused, `main.results_url_link` used for `RegistryResultsSummary.accessUrl`
 
 `main.results_url_protocol`
 - Desc: /
@@ -222,7 +222,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `contacts.contact.firstname`
 - Desc: Contact full name
 - Format: Free text, can be either person or organisation name
-- Status: Partially parsed (raw value) to set `Person.fullName`, still no differentiation between person and organisation
+- Status: Partially parsed (raw value) to create a contact person `Person` item and set its `fullName`, still no differentiation between person and organisation
 
 `contacts.contact.middlename`
 - Desc: /
@@ -262,12 +262,12 @@ Therapeutic use (Phase IV): {yes/no}`
 `contacts.contact.email`
 - Desc: Contact email
 - Format: Email address
-- Status: Unused (not in our model)
+- Status: Parsed (invalid email addresses filtered out) to set contact person's `Person.email`
 
 `contacts.contact.affiliation`
 - Desc: Contact organisation
 - Format: Organisation name
-- Status: Partially parsed to set `Person.affiliation`, no normalisation/CV link
+- Status: Partially parsed to set contact person's `Person.affiliation`, no normalisation/CV link
 
 `countries`
 - Desc: Study countries
