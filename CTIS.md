@@ -55,12 +55,12 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Protocol code`
 - Desc: Sponsor protocol code
 - Format: some ID or acronym (e.g. `BRONCHIPHARMA I`)
-- Status: Fully parsed (raw value) for protocol's `StudyObject.objectId`
+- Status: Fully parsed (raw value) to create a `Protocol` item
 
 `Title of the trial`
 - Desc: Study scientific title
 - Format: Free text
-- Status: Fully parsed to set `Study.displayTitle` + create a `Title` item (scientific title)
+- Status: Fully parsed (raw value) to set `Study.title` and `Study.scientificTitle`
 
 `Overall trial status`
 - Desc: Global trial status
@@ -125,12 +125,12 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Secondary endpoints`
 - Desc: Study secondary outcomes
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.secondaryOutcomes` field
+- Status: Parsed (raw value) to set `Study.secondaryOutcomes`
 
 `Decision date`
 - Desc: Ethics decision date
 - Format: `13/07/2023`
-- Status: Almost fully or fully parsed for the ethics approval notification's `StudyObject.datePublished`
+- Status: Almost fully or fully parsed to create a `EthicsApprovalNotification` item and set its `datePublished`
 
 `Start date`
 - Desc: Trial start date
@@ -165,4 +165,4 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Last updated`
 - Desc: Date of trial data last update
 - Format: `13/07/2023`
-- Status: Fully parsed for registry entry's `StudyObject.dateUpdated`
+- Status: **Unused**
