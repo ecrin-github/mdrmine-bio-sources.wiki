@@ -167,9 +167,9 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
  - Status: Parsed (raw value) to construct `Study.description` with `Objectives`
 
 `Parent Study Contact Email`
- - Desc: Study contact email?
+ - Desc: Study contact email
  - Format: Email
- - Status: Unused, not in the MDR model
+ - Status: Parsed (non-valid emails are filtered out) to set contact person's `Person.email`
 
 `Parent Study Contact Name`
  - Desc: Study contact person name?
