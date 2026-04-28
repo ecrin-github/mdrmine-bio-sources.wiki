@@ -64,7 +64,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Last_update`
 - Desc: Date of last update to the trial data
 - Format: `3 April 2012`
-- Status: Parsed to set registry entry's `StudyObject.dateUpdated`
+- Status: **Unused**
 
 `SecondaryIDs`
 - Desc: List of various secondary IDs
@@ -74,17 +74,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `public_title`
 - Desc: Lay title or duplicate of `Scientific_title`
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.displayTitle` and create a `Title` item of `Public` type
+- Status: Parsed (raw value) to set `Study.title`
 
 `Scientific_title`
 - Desc: Full title
 - Format: Free text
-- Status: Parsed (raw value) to set `Study.displayTitle` if `public_title` is empty and create a `Title` item of `Scientific` type
+- Status: Parsed (raw value) to set `Study.scientificTitle` and `Study.title` if `public_title` is empty
 
 `url`
 - Desc: URL of trial registry page
 - Format: https://clinicaltrials.gov/ct2/show/NCT06032923, https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058509, etc.
-- Status: Fully parsed (raw value) to set registry entry's `StudyObject.accessUrl`
+- Status: **Unused**
 
 `Public_Contact_Firstname`
 - Desc: List of public contact persons (first names) or organisations
@@ -102,9 +102,9 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 - Status: Unused (not in our model)
 
 `Public_Contact_Email`
-- Desc: 
-- Format: 
-- Status: Unused (not in our model)
+- Desc: List of public contact persons or organisations emails
+- Format: Semicolon-separated list of emails (see fields above)
+- Status: Used to set contact person's `Person.email`
 
 `Public_Contact_Tel`
 - Desc: 
@@ -164,7 +164,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Date_registration`
 - Desc: Date of creation of database record (might not be true for all registries, is at least the case for EUCTR)
 - Format: `28/04/2005`, other possible formats?
-- Status: Almost fully or fully parsed for registry entry's `StudyObject.dateCreated`
+- Status: **Unused**
 
 `Date_enrollement`
 - Desc: Start date of the trial (might not be true for all registries), is the "Date of Competent Authority Decision" in EUCTR
@@ -279,17 +279,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_url_link`
 - Desc: Link to registry trial/results page
 - Format: URL
-- Status: Partially parsed (not filtering out all placeholders/links to trial summary) for results summary's `StudyObject.accessUrl`
+- Status: Partially parsed (not filtering out all placeholders/links to trial summary) to create a `RegistryResultsSummary` item and set its `accessUrl`
 
 `results_summary`
 - Desc: Study results summary
 - Format: Free text
-- Status: **Unused, should be used for result summary's `StudyObject.details`**
+- Status: **Unused, should be used for `RegistryResultsSummary**
 
 `results_date_posted`
 - Desc: Date when the results were posted (made available)
 - Format: Varying date formats
-- Status: Fully parsed to set results summary's `StudyObject.datePublished` and `StudyObject.publicationYear`, and registry entry and protocol's `StudyObject.publicationYear`. Also used to check if results exist.
+- Status: Fully parsed to set `RegistryResultsSummary.datePublished` and `RegistryResultsSummary.publicationYear`, and `Protocol.publicationYear`.
 
 `results_date_first_publication`
 - Desc: Date of results first publication?
@@ -299,12 +299,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_baseline_char`
 - Desc: Study baseline characteristics results
 - Format: Free text, sometimes only listing the baseline characteristics (no results)
-- Status: **Unused, could be used to add to the results `StudyObject.details`**
+- Status: **Unused, could be used for `RegistryResultsSummary`**
 
 `results_participant_flow`
 - Desc: Study participation dropout/follow-up (flow)
 - Format: Free text
-- Status: **Unused, could be added to `Study.description` or to add to the results `StudyObject.details`**
+- Status: **Unused, could be added to `Study.description` or could be used for `RegistryResultsSummary`**
 
 `results_adverse_events`
 - Desc: Study adverse events results
@@ -314,12 +314,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_outcome_measures`
 - Desc: Study outcome measures
 - Format: Free text
-- Status: **Unused, could be added to primary/secondary outcomes or to the results `StudyObject.details`**
+- Status: **Unused, could be added to primary/secondary outcomes or could be used for `RegistryResultsSummary`**
 
 `results_url_protocol`
 - Desc: Link to the study protocol
-- Format: URL
-- Status: Partially parsed and used for the protocol's `StudyObject.accessUrl` (usually a link to study summary and not results specifically, which is not ideal)
+- Format: URL (usually a link to study summary and not results specifically, which is not ideal)
+- Status: Partially parsed and used for `Protocol.accessUrl` 
 
 `results_IPD_plan`
 - Desc: Plan to share IPD or not
@@ -334,7 +334,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `results_date_completed`
 - Desc: Date of the end of the trial? - "Date of the global end of the trial" for EUCTR trials
 - Format: Varying date formats
-- Status: Partially parsed to set results summary's `StudyObject.dateCreated`, **could also be used to set `Study.endDate` if appropriate**
+- Status: Partially parsed to set `RegistryResultsSummary.dateCreated`, **could also be used to set `Study.endDate` if appropriate**
 
 `results_yes_no`
 - Desc: Mandatory field for WHO trials?
@@ -349,12 +349,12 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Ethics_Approval_Date`
 - Desc: Ethics decision date
 - Format: Single date or semicolon-separated list of dates of format `Apr 27 2023 12:00AM`
-- Status: **Unused, needs to be parsed to set `StudyCountry.ethicsCommitteeDecisionDate`**
+- Status: **Unused, needs to be parsed to set `StudyCountry.ethicsCommitteeDecisionDate` and/or `EthicsApprovalNotification`**
 
 `Ethics_Contact_Name`
 - Desc: Duplicate of `Ethics_Contact_Email`
 - Format: 
-- Status: Unused (not in our model)
+- Status: Unused
 
 `Ethics_Contact_Address`
 - Desc: Name of ethics committee
@@ -369,4 +369,4 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Ethics_Contact_Email`
 - Desc: Email of ethics committee
 - Format: Email or semicolon-separated list of emails
-- Status: Unused (not in our model)
+- Status: **Unused, could be used for `EthicsApprovalNotification`?**
