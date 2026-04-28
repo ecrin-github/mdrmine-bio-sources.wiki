@@ -19,12 +19,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Study Name`
  - Desc: Study title, assuming it's the public title comparing to CTG data
  - Format: Free text, contains the title acronym in parentheses, usually at the end
- - Status: Parsed (raw value) to set `Study.displayTitle` and to create a `Title` item of `Public` type
+ - Status: Parsed (raw value) to set `Study.title`
 
 `Acronym`
  - Desc: Study acronym
  - Format: Very short text, usually all caps, can have whitespaces
- - Status: Parsed (raw value) to set `Study.displayTitle` if `Study Name` is empty, and to create a `Title` item of `Acronym` type
+ - Status: Parsed (raw value) to set `Study.title` if `Study Name` is empty, and to set `Study.acronym`
 
 `Available resources`
  - Desc: Same field as `Has Specimens` and `Has Study Datasets` but text instead of boolean
@@ -39,7 +39,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Accession Number`
  - Desc: BioLINCC ID (for BioLINCC studies)
  - Format: `HLB00010000a`, empty for non-BioLINCC studies
- - Status: Parsed to set `Study.primaryIdentifier`
+ - Status: Parsed to create a `StudyIdentifier` item
 
 `Background`
  - Desc: Study context
@@ -49,7 +49,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `BioLINCC URL`
  - Desc: Link to study page on BioLINCC website
  - Format: `https://biolincc.nhlbi.nih.gov/studies/acip/`, the last past is constructed from `Acronym`
- - Status: Parsed for the registry entry's `StudyObject.accessUrl`
+ - Status: **Unused**
 
 `COVID study classification`
  - Desc: Indicates if the study is COVID-related or not
@@ -59,7 +59,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Clinical trial urls`
  - Desc: Links to ClinicalTrials.gov registry entries
  - Format: Comma-separated list of CTG URLs (most of the time only 1 URL), e.g. `https://clinicaltrials.gov/study/NCT01471522, https://clinicaltrials.gov/study/NCT01985360`, a few links incorrectly have the `/study` part of the URL twice. Some URLs have (useless?) query parameters, e.g. `https://clinicaltrials.gov/study/NCT00000544?term=Dietary+Approaches+to+Stop+Hypertension&rank=3`
- - Status: Partially parsed to create registry entry `StudyObject` items, as well as to set `Study.nctID` if study doesn't already have an ID and NCT ID has not been seen before (there are duplicate between studies)
+ - Status: Partially parsed to set `Study.nctID` if study doesn't already have an ID and NCT ID has not been seen before (there are duplicate between studies)
 
 `Cohort type`
  - Desc: Age inclusion criteria
@@ -69,7 +69,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Commercial use data restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the data or not
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: Parsed to set `IPDDataset.restrictCommercial`
+ - Status: Parsed to set `IndividualParticipantData.restrictCommercial`
 
 `Commercial use specimen restrictions`
  - Desc: Indicates if there are restrictions for commercial use of the specimen or not?
@@ -89,7 +89,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Data restrictions based on area of research`
  - Desc: Indicates if there are restrictions for data access based on the area of research?
  - Format: `No`, `Yes`, or `Not Applicable`
- - Status: Parsed to set `IPDDataset.restrictResearchType`
+ - Status: Parsed to set `IndividualParticipantData.restrictResearchType`
 
 `Design`
  - Desc: Study features and general trial description, can contain IEC and primary/secondary outcomes
@@ -119,17 +119,17 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Has Specimens`
  - Desc: Indicates if study has biospecimens data available (subject to request approval)
  - Format: `True` or `False`
- - Status: Parsed and used to create or not `StudyObject` + `Biosample` items
+ - Status: Parsed and used to create or not a `Biosample` item
 
 `Has Study Datasets`
  - Desc: Indicates if study has clinical data available (subject to request approval)
  - Format: `True` or `False`
- - Status: Parsed and used to create or not `StudyObject` + `IPDDataset` items
+ - Status: Parsed and used to create or not an `IndividualParticipantData` item
 
 `IRB approval required for data`
  - Desc: Indicates if an Institutional Review Board (IRB) from the applicant's institution must review and approve data access requests or not, in case the IRB only needs to state the project is exempt from review (see Table 3.1 in the [BioLINCC user guide](https://biolincc.nhlbi.nih.gov/media/BioLINCC_User_Guide_05Jan2026.pdf))
  - Format: `True` or `False`
- - Status: Parsed to construct `IPDDataset.consentDetails`
+ - Status: Parsed to construct `IndividualParticipantData.consentDetails`
 
 `Ingestion Status`
  - Desc: ?
@@ -144,7 +144,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Material Types`
  - Desc: Types of biospecimens collected?
  - Format: Comma-separated list of "controlled" values (e.g. `Plasma, Serum, Urine`)
- - Status: Parsed (raw value) to set biosample's `StudyObject.details` **Should probably go to a dedicated field in `Biosample` instead**
+ - Status: Parsed (raw value) to set `Biosample.materialTypes`
 
 `NHLBI Division`
  - Desc: Relevant NHLBI Division for the area of research of the study
@@ -159,12 +159,12 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Non-genetic use specimen restrictions based on area of use`
  - Desc: Likely indicates if there are restrictions for non-genetic specimen use based on research area
  - Format: `Not Applicable`, `No`, or `Yes`
- - Status: Parsed and used for `IPDDataset.restrictResearchTypeNonGenetic`
+ - Status: Parsed and used for `IndividualParticipantData.restrictResearchTypeNonGenetic`
 
 `Objectives`
  - Desc: Study objectives
  - Format: Free text
- - Status: Parsed (raw value) to construct `Study.briefDescription` with `Objectives`
+ - Status: Parsed (raw value) to construct `Study.description` with `Objectives`
 
 `Parent Study Contact Email`
  - Desc: Study contact email?
@@ -174,7 +174,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Parent Study Contact Name`
  - Desc: Study contact person name?
  - Format: Free text, name sometimes with title and affiliation, e.g. `Dr. Eser Tolunay, NHLBI`
- - Status: Parsed to set `Person.fullName`
+ - Status: Parsed to create a `Person` item and set its `fullName`
 
 `Participants`
  - Desc: Info about participants: number of participants in total, in each group, inclusion/exclusion criteria, etc.
@@ -199,22 +199,22 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Specific Consent Restrictions`
  - Desc: Indicates specific restrictions for data use
  - Format: Free text (sometimes `None` or `None.`)
- - Status: Parsed to construct `IPDDataset.consentDetails` and `Biosample.consentDetails`
+ - Status: Parsed to construct `IndividualParticipantData.consentDetails` and `Biosample.consentDetails`
 
 `Study Open Date (Data)`
  - Desc: Date at which clinical data was made available for request?
  - Format: `MM/DD/YYYY 00:00:00`
- - Status: Parsed for IPD's `StudyObject.datePublished` `StudyObject.publicationYear`
+ - Status: Parsed for `IndividualParticipantData.datePublished` and `IndividualParticipantData.publicationYear`
 
 `Study Open Date (Specimens)`
  - Desc: Date at which biospecimen data was made available for request?
  - Format: `MM/DD/YYYY 00:00:00`
- - Status: Parsed for Biosample's `StudyObject.datePublished` `StudyObject.publicationYear`
+ - Status: Parsed for `Biosample.datePublished` and `Biosample.publicationYear`
 
 `Study Website`
  - Desc: Link to study or clinical trial network website
  - Format: URL
- - Status: Parsed to create `StudyObject` items
+ - Status: **Unused**
 
 `Study Years`
  - Desc: Studies start and end years
