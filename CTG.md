@@ -60,15 +60,15 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `briefTitle`
             - Desc: Short (public?) study title
             - Format: Free text
-            - Status: Fully parsed to set `Study.displayTitle` with `acronym` to follow study titles on the CTG website, and to create a `Title` item of `Public` type
+            - Status: Fully parsed to set `Study.title`
         - `officialTitle`
             - Desc: Official (scientific) study title
             - Format: Free text
-            - Status: Fully parsed to set `Study.displayTitle` if `briefTitle` is empty, and to create a `Title` item of `Scientific` type
+            - Status: Fully parsed to set `Study.title` if `briefTitle` is empty, and to set `Study.scientificTitle`
         - `acronym`
             - Desc: Study acronym
             - Format: Very short text, usually all caps, can have whitespaces
-            - Status: Fully parsed to set `Study.displayTitle` with `briefTitle` (acronym in brackets after `briefTitle`) to follow study titles on the CTG website, and to create a `Title` item of `Acronym` type
+            - Status: Fully parsed to set `Study.title` if `briefTitle` and `officialTitle` are empty, and to set `Study.acronym`
         - `organization`
             - `fullName`
                 - Desc: 
@@ -142,7 +142,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `studyFirstSubmitDate`
             - Desc: The date on which the study sponsor or investigator first submitted a study record to ClinicalTrials.gov
             - Format: `2016-12-15`
-            - Status: Fully parsed to set the registry entry's `StudyObject.dateCreated`
+            - Status: **Unused**
         - `studyFirstSubmitQcDate`
             - Desc: 
             - Format: 
@@ -151,7 +151,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `date`
                 - Desc: The date on which the study record was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded
                 - Format: `2016-12-15`
-                - Status: Fully parsed to set the registry entry's `StudyObject.datePublished` and `StudyObject.publicationYear` fields
+                - Status: **Unused**
             - `type`
                 - Desc: 
                 - Format: 
@@ -163,7 +163,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `resultsFirstSubmitDate`
             - Desc: The date on which the study sponsor or investigator first submits a study record with summary results information
             - Format: `2016-12-15`
-            - Status: Fully parsed to set the results summary's `StudyObject.dateCreated`
+            - Status: Fully parsed to set `RegistryResultsSummary.dateCreated`
         - `resultsFirstSubmitQcDate`
             - Desc: 
             - Format: 
@@ -172,7 +172,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `date`
                 - Desc: The date on which summary results information was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded
                 - Format: `2016-12-15`
-                - Status: Fully parsed to set the results summary's `StudyObject.datePublished` and `StudyObject.publicationYear` fields
+                - Status: Fully parsed to set `RegistryResultsSummary.datePublished` and `RegistryResultsSummary.publicationYear`
             - `type`
                 - Desc: 
                 - Format: 
@@ -202,7 +202,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `date`
                 - Desc: The most recent date on which changes to a study record were made available on ClinicalTrials.gov
                 - Format: `2016-12-15`
-                - Status: Fully parsed to set both the registry entry and the results summary's `StudyObject.dateUpdated`, may not exactly reflect what part of the study record has been updated, there is a "Record History" section on the CTG website but it doesn't seem to be in the data
+                - Status: Fully parsed to set `RegistryResultsSummary.dateUpdated`, may not exactly reflect what part of the study record has been updated, there is a "Record History" section on the CTG website but it doesn't seem to be in the data
             - `type`
                 - Desc: 
                 - Format: 
@@ -414,7 +414,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `name`
                 - Desc: Brief name of the intervention
                 - Format: Free text (200 characters max)
-                - Status: Partially parsed for `Intervention.name`, minor formatting of the values, no normalisation and limited association to MeSH terms through `derivedSection.interventionBrowseModule`, the MeSH terms don't necessarily exactly match the intervention names
+                - Status: Partially parsed to create an `Intervention` item and set its `name`, minor formatting of the values, no normalisation and limited association to MeSH terms through `derivedSection.interventionBrowseModule`, the MeSH terms don't necessarily exactly match the intervention names
             - `description`
                 - Desc: 
                 - Format: 
@@ -547,7 +547,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `facility`
                 - Desc: Full name of the organization where the clinical study is being conducted
                 - Format: Free text (254 characters max)
-                - Status: Parsed to set `Location.facility`, no link to CV?
+                - Status: Parsed to set `StudySite.facility`, no link to CV?
             - `status`
                 - Desc: The recruitment status of each participating facility in a clinical study
                 - Format: One of `ACTIVE_NOT_RECRUITING`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `RECRUITING`, `SUSPENDED`, `TERMINATED`, `WITHDRAWN`, `AVAILABLE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-RecruitmentStatus))
