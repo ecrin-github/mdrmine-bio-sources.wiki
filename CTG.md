@@ -551,11 +551,11 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `status`
                 - Desc: The recruitment status of each participating facility in a clinical study
                 - Format: One of `ACTIVE_NOT_RECRUITING`, `COMPLETED`, `ENROLLING_BY_INVITATION`, `NOT_YET_RECRUITING`, `RECRUITING`, `SUSPENDED`, `TERMINATED`, `WITHDRAWN`, `AVAILABLE` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-RecruitmentStatus))
-                - Status: Partially parsed (minimal formatting) to set `Location.status`, no normalisation
+                - Status: Partially parsed (minimal formatting) to set `StudySite.status`, no normalisation
             - `city`
                 - Desc: Name of the city where the clinical study is being conducted
                 - Format: City name, probably normalised?
-                - Status: Parsed to set `Location.city`
+                - Status: Parsed to set `StudySite.city`
             - `state`
                 - Desc: 
                 - Format: 
@@ -567,7 +567,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `country`
                 - Desc: Name of the country where the clinical study is being conducted
                 - Format: Country name, probably normalised?
-                - Status: Partially parsed to set `Location.countryName` and `Location.country` with a reference to a CV country, not all country names match to a CV country
+                - Status: Partially parsed to set `StudySite.countryName` and link the `StudySite` to a `StudyCountry` (creating the `StudyCountry` if it does not exist), not all country names match to a CV country
             - `contacts`
                 - `name`
                     - Desc: 
@@ -629,15 +629,15 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `id`
                 - Desc: The unique identifier used by a data repository for the data set or supporting information
                 - Format: Free text (max 30 characters)
-                - Status: Partially parsed to set `StudyObject.objectId` if `availIpds.type` is IPD and `ipdSharingStatementModule.ipdSharing` is `YES` but `ipdSharingStatementModule.url` is empty, should also be set even if `ipdSharingStatementModule.url` is not empty and matches one in `availIpds.url`
+                - Status: **Unused**
             - `type`
                 - Desc: The type of data set or supporting information being shared
                 - Format: Free text, or one of `Individual Participant Data Set`, `Study Protocol`, `Statistical Analysis Plan`, `Informed Consent Form`, `Data Monitoring Committee Charter`, `Clinical Study Report`, `Analytic Code` 
-                - Status: See `availIpds.url`, no extensive checking of all possible free text values for IPD
+                - Status: Partially parsed to create an `IndividualParticipantData` item, no extensive checking of all possible free text values for IPD
             - `url`
                 - Desc: The web address used to request or access the data set or supporting information
                 - Format: URL? (max 3999 characters)
-                - Status: (Partially?) parsed to set `StudyObject.accessUrl` if `availIpds.type` is IPD and `ipdSharingStatementModule.ipdSharing` is `YES` but `ipdSharingStatementModule.url` is empty, no checking of URL relevance/validity, only first URL with IPD type used if multiple are found
+                - Status: (Partially?) parsed to set `IndividualParticipantData.accessUrl` if `availIpds.type` is IPD and `ipdSharingStatementModule.ipdSharing` is `YES` but `ipdSharingStatementModule.url` is empty, no checking of URL relevance/validity, only first URL with IPD type used if multiple are found
             - `comment`
                 - Desc: 
                 - Format: 
@@ -646,7 +646,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `ipdSharing`
             - Desc: Indicates whether there is a plan to make individual participant data (IPD) collected in this study, including data dictionaries, available to other researchers (typically after the end of the study)
             - Format: One of `YES`, `NO`, or `UNDECIDED` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-IpdSharing))
-            - Status: Parsed (minor formatting) to set `Study.planToShareIPD` and create a `StudyObject` of `Individual Participant Data` `type` if `YES` (and has `ipdSharingStatementModule.url` or `availIpds.url`)
+            - Status: Parsed (minor formatting) to set `Study.planToShareIPD` and create an `Individual Participant Data` item if `YES` (and has `ipdSharingStatementModule.url` or `availIpds.url`)
         - `description`
             - Desc: If Plan to Share IPD is "Yes," brief description of what specific individual participant data sets are to be shared (for example, all collected IPD, all IPD that underlie results in a publication). If the Plan to Share IPD is "No" or "Undecided," an explanation may be provided for why IPD will not be shared or why it is not yet decided
             - Format: Free text (max 1000 characters)
@@ -666,7 +666,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
         - `url`
             - Desc: The web address, if any, used to find additional information about the plan to share IPD
             - Format: URL? (max 3999 characters)
-            - Status: (Partially?) parsed to set `StudyObject.accessUrl`, no checking of URL relevance/validity
+            - Status: (Partially?) parsed to set `IndividualParticipantData.accessUrl`, no checking of URL relevance/validity
 - `resultsSection`
     - `participantFlowModule`
         - `preAssignmentDetails`
@@ -1328,31 +1328,31 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `hasProtocol`
                 - Desc: Indicate if document includes Study Protocol
                 - Format: Boolean
-                - Status: Parsed to create a `StudyObject` of `Study protocol` `type`
+                - Status: Parsed to create a `StudyProtocol` item
             - `hasSap`
                 - Desc: Indicate is document includes Statistical Analysis Plan
                 - Format: Boolean
-                - Status: Parsed to create a `StudyObject` of `Statistical analysis plan` `type`
+                - Status: Parsed to create a `StatisticalAnalysisPlan` item
             - `hasIcf`
                 - Desc: Indicate if document includes Informed Consent Form
                 - Format: Boolean
-                - Status: Parsed to create a `StudyObject` of `Informed consent form` `type`
+                - Status: Parsed to create an `InformedConsentForm` item
             - `label`
                 - Desc: Study document title, can be used to differentiate documents of the same type
                 - Format: Free text
-                - Status: Fully parsed (raw value) to set `StudyObject.displayTitle`
+                - Status: Fully parsed (raw value) to set `title` of the specific `StudyObject` subclass item created before
             - `date`
                 - Desc: The date on which the uploaded document was most recently updated and, if needed, approved by a human subjects protection review board
                 - Format: `2016-12-15`
-                - Status: Fully parsed (raw value) to set `StudyObject.dateCreated`
+                - Status: Fully parsed (raw value) to set `dateCreated` of the specific `StudyObject` subclass item created before
             - `uploadDate`
                 - Desc: Date the document was uploaded to the Protocol Registration and Results System (PRS)
                 - Format: `2016-12-15T11:18`
-                - Status: Fully parsed to set `StudyObject.datePublished`
+                - Status: Fully parsed to set `datePublished` of the specific `StudyObject` subclass item created before
             - `filename`
                 - Desc: PDF filename with extension
                 - Format: `{file_name}.pdf`, {file_name} is composed of documents types and a number (e.g. `Prot_SAP_001.pdf`)
-                - Status: Fully parsed to construct `StudyObject.accessUrl` &rarr; `https://cdn.clinicaltrials.gov/large-docs/{nctId's last 2 digits}/{nctId}/{filename}`
+                - Status: Fully parsed to construct `accessUrl` of the specific `StudyObject` subclass item created before &rarr; `https://cdn.clinicaltrials.gov/large-docs/{nctId's last 2 digits}/{nctId}/{filename}`
             - `size`
                 - Desc: 
                 - Format: 
@@ -1408,7 +1408,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
             - `id`
                 - Desc: MeSH ID
                 - Format: MeSH ID (e.g. `D054058`, `D000067877`)
-                - Status: Partially parsed for `StudyCondition.mashCode`, see `protocolSection.conditionsModule.conditions`
+                - Status: Partially parsed for `StudyCondition.meshCode`, see `protocolSection.conditionsModule.conditions`
             - `term`
                 - Desc: MeSH Heading
                 - Format: Short text value
@@ -1496,7 +1496,7 @@ Note: wiki has been written for CSV data and is outdated, will be updated when s
 - `hasResults`
     - Desc: Flag that indicates if a study has posted results on public site
     - Format: boolean (`true` or `false`)
-    - Status: Fully parsed to set `Study.hasResults` and to create a results summary `StudyObject` or not
+    - Status: Fully parsed to set `Study.hasResults` and to create a `RegistryResultsSummary` item or not
 
 ## List of data fields with description, info on data type/structure, and current parsing status (CSV, unused as replaced with JSON data)
 
