@@ -31,4 +31,4 @@ IDs are considered unique if they are recognised as corresponding to a known tri
 - Thai Clinical Trials Register (TCTR)
 - World Health Organization (not a registry, but mints Universal Trial Number IDs)
 
-Currently, studies are probably a bit "overmerged", as some studies from various data sources can have a field with many other trial IDs (potentially even of the same trial ID types), which we consider as synonym IDs (meaning, if we find these IDs in other studies records, we merge the records), but can sometimes be references to other different trial that are related in some way, but that are not the same trials in other registries.
+Currently, studies are probably a bit "overmerged", as some studies from various data sources can have a field with many other trial IDs (potentially even of the same trial ID types), which we consider as synonym IDs (meaning, if we find these IDs in other studies records, we merge the records), but can sometimes be references to other different trials that are related in some way, but which are not the same trials in other registries.
