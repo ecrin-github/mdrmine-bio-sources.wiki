@@ -49,7 +49,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.utrn`
 - Desc: WHO universal trial number
 - Format: `U1111-1162-7884`
-- Status: **Unused as this currently causes duplicate ID errors, should be used for `StudyIdentifier`**
+- Status: Fully parsed to create a `StudyIdentifier` item
 
 `main.reg_name`
 - Desc: Name of registry
