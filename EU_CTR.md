@@ -44,7 +44,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.trial_id`
 - Desc: EUCTR Trial ID
 - Format: `2004-000612-54-SE`, first 4 digits is year of submission, the next 6 digits are sequential? (= incremented id common for all trials), the last two letters correspond to the ISO country code, multiple trials may have the same ID with different country suffixes
-- Status: Partially parsed, one study per "base" trial ID (without country suffix) but not currently handling (skipping) `Outside-EU/EEA` suffix and not creating a `StudyIdentifier` item per ID with suffix
+- Status: Partially parsed to set `Study.primaryIdentifier` (see [Duplicate studies handling](https://github.com/ecrin-github/mdrmine-bio-sources/wiki/Duplicate-studies-handling) and create a `StudyIdentifier` item, one study per "base" trial ID (without country suffix) but not currently handling (skipping) `Outside-EU/EEA` suffix and not creating a `StudyIdentifier` item per ID with suffix
 
 `main.utrn`
 - Desc: WHO universal trial number
