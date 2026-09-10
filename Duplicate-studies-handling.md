@@ -2,9 +2,9 @@ Duplicates studies are defined as different records from the same or different d
 
 These studies are merged as part of the building process of MDRMine to produce one record (one study).
 
-A Gradle task is used to generate an ID file using the data from the various sources. This ID file indicates all the unique clinical trial IDs and a primaryIdentifier for each study (one record = one study). Then, when data for the various sources are parsed, this ID file is used to consistently merge duplicate studies together, and always assign the same primaryIdentifier to each study.
+A [Gradle task](https://github.com/ecrin-github/mdrmine-bio-sources/blob/main/commons/src/main/groovy/BuildIdFileTask.groovy) is used to generate an ID file using the data from the various sources. This ID file indicates all the unique clinical trial IDs and a primaryIdentifier for each study (one record = one study). Then, when data for the various sources are parsed, this ID file is used to consistently merge duplicate studies together, and always assign the same primaryIdentifier to each study.
 
-IDs are considered unique if they are recognised as corresponding to a known trial registry ID. Here is the current list of known registries:
+IDs are considered unique if they are recognised as corresponding to a known trial registry ID (main code is [here](https://github.com/ecrin-github/mdrmine-bio-sources/blob/main/commons/src/main/java/org/intermine/bio/dataconversion/ConverterUtils.java#L853)). Here is the current list of known registries:
 - Australian New Zealand Clinical Trials Registry (ANZCTR)
 - Chinese Clinical Trial Registry (ChiCTR)
 - Chinese Medicine Clinical Trials Registry (ChiMCTR)
