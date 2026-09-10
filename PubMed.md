@@ -1,6 +1,6 @@
 ### Study publications data from NIH's PubMed
 
-`Publication` items are created in various sources and their `pubMedId` field is populated. Once all the sources have been parsed, the `update-publications` sources is ran to fetch data from PubMed for these publications, fetched data is described below
+`Publication` items are created in various sources and their `pubMedId` field is populated. Once all the sources have been parsed, the `update-publications` source (directly integrated in InterMine)is ran to fetch data from PubMed for these publications, fetched data is described below
 
 [Unused] Code to download PubMed IDs and transforming them into [InterMine XML items](http://intermine.org/im-docs/docs/database/data-sources/apis/index) is [in this repo](https://github.com/ecrin-github/python-MDR-downloader/tree/main), data is then loaded in InterMine automatically (as in, no custom code)
 
