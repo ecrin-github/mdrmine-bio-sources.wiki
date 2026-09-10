@@ -11,8 +11,6 @@ More explanation of the various fields:
 - https://clinicaltrials.gov/study-basics/how-to-read-study-record
 - https://clinicaltrials.gov/study-basics/how-to-read-study-results
 
-Note: wiki has been written for CSV data and is outdated, will be updated when source data used is the JSON data
-
 ---------------------------------------------------
 
 ## List of data fields with description, info on data type/structure, and current parsing status (JSON, 342 fields)
