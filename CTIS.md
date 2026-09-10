@@ -48,7 +48,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Trial number`
 - Desc: CTIS trial ID, created when submitting to CTIS (even if EudraCT number exists)
 - Format: `2023-504518-31-00`, first 4 digits is year of submission, the next 6 digits are sequential? (= incremented id common for all trials), last 2 digits indicate a re-submission (`00` for no re-submission, `01` for 1 re-submission, etc.)
-- Status: Almost fully parsed, ID is used as `Study.primaryIdentifier` without the re-submission suffix (**the re-submission info is not stored**), in case of 2 trials with the same ID but different re-submission number, highest number is used, otherwise trial is skipped
+- Status: Almost fully parsed, ID is used to set `Study.primaryIdentifier` (see [Duplicate studies handling](https://github.com/ecrin-github/mdrmine-bio-sources/wiki/Duplicate-studies-handling) and to create a `StudyIdentifier` item, without the re-submission suffix (**the re-submission info is not stored**), in case of 2 trials with the same ID but different re-submission number, highest number is used, otherwise trial is skipped
 
 `Protocol code`
 - Desc: Sponsor protocol code
