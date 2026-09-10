@@ -1,4 +1,4 @@
-Duplicates studies are defined as different records from the same or a different data source that have one or more clinical trial IDs in common.
+Duplicates studies are defined as different records from the same or different data sources that have one or more clinical trial IDs in common.
 
 These studies are merged as part of the building process of MDRMine to produce one record (one study).
 
