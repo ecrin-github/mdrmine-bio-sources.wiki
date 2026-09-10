@@ -20,7 +20,7 @@ More explanation of the various fields:
         - `nctId`
             - Desc: Study NCT ID
             - Format: NCT + 8-digit number (e.g. `NCT04961996`)
-            - Status: Fully parsed (raw value) to set `Study.nctID`, also used to create `StudyObject` items and construct their `accessUrl`
+            - Status: Fully parsed to set `Study.primaryIdentifier` (see [Duplicate studies handling](https://github.com/ecrin-github/mdrmine-bio-sources/wiki/Duplicate-studies-handling) and create a `StudyIdentifier` item, also used to create `StudyObject` items and construct their `accessUrl`
         - `nctIdAliases`
             - Desc: 
             - Format: 
