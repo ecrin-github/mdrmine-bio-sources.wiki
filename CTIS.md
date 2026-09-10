@@ -5,7 +5,7 @@
 
 1. Download them as csv. 
 
-Note: there is an arbitrary 10000 records limit on the CTIS search (also applies to the API), so all CTIS trials cannot be extracted just with this method. The search results can also only be exported to CSV, lacking a lot of fields compared to when viewing an individual trial page on CTIS (which internally is of JSON format instead of CSV). It is possible to circumvent both of these restrictions (see [ctis-scraper](https://github.com/ecrin-github/ctis-scraper)), but for now the parsing of the crMDR only done on the (full) CSV data.
+Note: there is an arbitrary 10000 records limit on the CTIS search (applies to the API too), so all CTIS trials cannot be extracted just with this method. The search results can also only be exported to CSV, lacking a lot of fields compared to when viewing an individual trial page on CTIS (which internally is of JSON format instead of CSV). It is possible to circumvent both of these restrictions (see [ctis-scraper](https://github.com/ecrin-github/ctis-scraper)), but for now the parsing of the crMDR only done on the (full) CSV data.
 
 ## Header for the csv file
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
