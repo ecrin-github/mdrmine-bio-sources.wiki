@@ -64,7 +64,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Last_update`
 - Desc: Date of last update to the trial data
 - Format: `3 April 2012`
-- Status: **Unused**
+- Status: Fully parsed to set `Study.lastUpdate`
 
 `SecondaryIDs`
 - Desc: List of various secondary IDs
@@ -164,7 +164,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Date_registration`
 - Desc: Date of creation of database record (might not be true for all registries, is at least the case for EUCTR)
 - Format: `28/04/2005`, other possible formats?
-- Status: **Unused**
+- Status: Fully parsed to set `Study.registrationDate`
 
 `Date_enrollement`
 - Desc: Start date of the trial (might not be true for all registries), is the "Date of Competent Authority Decision" in EUCTR
