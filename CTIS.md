@@ -163,4 +163,4 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Last updated`
 - Desc: Date of trial data last update
 - Format: `13/07/2023`
-- Status: **Unused**
+- Status: Fully parsed to set `Study.lastUpdate`
