@@ -149,7 +149,7 @@ More explanation of the various fields:
             - `date`
                 - Desc: The date on which the study record was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded
                 - Format: `2016-12-15`
-                - Status: **Unused**
+                - Status: Fully parsed to set `Study.registrationDate`
             - `type`
                 - Desc: 
                 - Format: 
@@ -200,7 +200,7 @@ More explanation of the various fields:
             - `date`
                 - Desc: The most recent date on which changes to a study record were made available on ClinicalTrials.gov
                 - Format: `2016-12-15`
-                - Status: Fully parsed to set `RegistryResultsSummary.dateUpdated`, may not exactly reflect what part of the study record has been updated, there is a "Record History" section on the CTG website but it doesn't seem to be in the data
+                - Status: Fully parsed to set `Study.lastUpdate` and `RegistryResultsSummary.dateUpdated`, may not exactly reflect what part of the study record has been updated, there is a "Record History" section on the CTG website but it doesn't seem to be in the data
             - `type`
                 - Desc: 
                 - Format: 
