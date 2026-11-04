@@ -59,7 +59,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.date_registration`
 - Desc: Date on which this record was first entered in the EudraCT database
 - Format: `13/12/2004`
-- Status: **Unused**
+- Status: Fully parsed to set `Study.registrationDate`
 
 `main.primary_sponsor`
 - Desc: Primary trial sponsor
