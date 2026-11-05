@@ -10,6 +10,6 @@ Check out the data description for the various sources:
 - [PubMed](./PubMed)
 
 Check out also:
+- [Study primary identifiers and duplicate studies handling](./Study-primary-identifiers-and-duplicate-studies-handling)
 - [Registries/sources overview (included registries not currently used in MDRMine)](./Registries-and-sources-overview)
 - [Merging priorities explanation](./Merging-priorities)
-- [Duplicate studies handling](./Duplicate-studies-handling)
