@@ -267,7 +267,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `contacts.contact.affiliation`
 - Desc: Contact organisation
 - Format: Organisation name
-- Status: Partially parsed to set contact person's `Person.affiliation`, no normalisation/CV link
+- Status: Partially parsed to create `Organisation` items, fill `Organisation.ror` when matched with a ROR organisation, and set contact person's `Person.affiliation`
 
 `countries`
 - Desc: Study countries
