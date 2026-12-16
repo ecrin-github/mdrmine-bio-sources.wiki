@@ -114,7 +114,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Public_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of public contact people
 - Format: Semicolon-separated list of organisation names, does not necessarily match the number of items of the previous public contact fields
-- Status: See `Public_Contact_Firstname` (no reference to any Organisation class)
+- Status: Partially parsed to create `Organisation` items linked to the public contact person, `Organisation.ror` filled when matched with a ROR organisation
 
 `Scientific_Contact_Firstname`
 - Desc: List of scientific contact persons (first names) or organisations
