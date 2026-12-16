@@ -153,7 +153,7 @@ Note on CTIS ID (EU CT number) last 2 digits here (search 'digit'): https://www.
 `Sponsor/Co-Sponsors`
 - Desc: Trial sponsors
 - Format: Comma(+space)-separated list of sponsor names
-- Status: Partially parsed with `Sponsor type` to create `Organisation` items, no link to CV (ROR)
+- Status: Partially parsed with `Sponsor type` to create `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `Sponsor type`
 - Desc: Type of sponsor organisation
