@@ -210,7 +210,7 @@ More explanation of the various fields:
             - `type`
                 - Desc: 
                 - Format: One of `PRINCIPAL_INVESTIGATOR`, `SPONSOR`, `SPONSOR_INVESTIGATOR` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-ResponsiblePartyType))
-                - Status: Fully parsed to create either a `Person` or `Organisation` item and set its `contribType` field (with formatted value)
+                - Status: Fully parsed to create either a `Person` or `Organisation` item and set its `contribType` field if `Person` (with formatted value), or add it in the relevant Study collection if `Organisation, with `Organisation.ror` filled when matched with a ROR organisation
             - `investigatorFullName`
                 - Desc: PI full name, if `responsibleParty.type` is not `SPONSOR` (always?)
                 - Format: Free text (name, sometimes with title)
@@ -235,7 +235,7 @@ More explanation of the various fields:
             - `name`
                 - Desc: Name of the study's lead sponsor
                 - Format: Free text (organisation of person name)
-                - Status: Fully parsed to create either a `Person` or `Organisation` item depending on its `class`, and set its `fullName` or `name` field respectively
+                - Status: Fully parsed to create either a `Person` or `Organisation` item depending on its `class`, and set its `fullName` or `name` field respectively, name used to fill `Organisation.ror` when matched with a ROR organisation
             - `class`
                 - Desc: Type of the study's lead sponsor
                 - Format: One of `AMBIG`, `FED`, `INDIV`, `INDUSTRY`, `NETWORK`, `NIH`, `OTHER`, `OTHER_GOV`, `UNKNOWN` ([see Enum page](https://clinicaltrials.gov/data-api/about-api/study-data-structure#enum-AgencyClass))
@@ -1561,12 +1561,12 @@ More explanation of the various fields:
 `Sponsor`
  - Desc: Trial (primary?) sponsor
  - Format: Free text name of sponsor, one case where sponsor is 2 people whose names are separated by `; `, otherwise should not be a list
- - Status: Partially parsed and used (raw value) for `Organisation`, no differentiation people/org and no link to CV
+ - Status: Partially parsed and used (raw value) for `Organisation`, no differentiation people/org, `Organisation.ror` filled when matched with a ROR organisation
 
 `Collaborators`
  - Desc: Trial collaborators (orgs different than sponsor who provide support for the trial), can also be a sponsor?
  - Format: Pipe-separated list of organisation names (free text)
- - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org and no link to CV
+ - Status: Partially parsed and used (raw value) for `Organisation` items, no differentiation people/org, `Organisation.ror` filled when matched with a ROR organisation
 
 `Sex`
  - Desc: Gender inclusion criteria
