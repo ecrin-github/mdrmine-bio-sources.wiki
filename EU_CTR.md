@@ -64,7 +64,7 @@ Some of the fields are explained here: https://www.clinicaltrialsregister.eu/doc
 `main.primary_sponsor`
 - Desc: Primary trial sponsor
 - Format: Sponsor name
-- Status: Partially parsed to create an `Organisation` item of `Sponsor` `contribType`, no link to CV (ROR)
+- Status: Partially parsed to create an `Organisation` item, `Organisation.ror` filled when matched with a ROR organisation
 
 `main.public_title`
 - Desc: Lay trial title
@@ -212,7 +212,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `contacts.contact`
 - Desc: Trial public or scientific contact person or organisation
 - Format: List of unique fields
-- Status: Rudimentary parsing to create `Person` items, no differentiation between people and organisations, no link to organisations CV
+- Status: Rudimentary parsing to create `Person` items, no differentiation between people and organisations
 
 `contacts.contact.type`
 - Desc: Trial contact type
@@ -377,7 +377,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `secondary_sponsor.sponsor_name`
 - Desc: Trial secondary sponsor
 - Format: Secondary sponsor name
-- Status: Partially parsed to create `Organisation` items of `Sponsor` `contribType`, no link to CV
+- Status: Partially parsed to create `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `secondary_ids`
 - Desc: Trial secondary IDs
@@ -407,7 +407,7 @@ Therapeutic use (Phase IV): {yes/no}`
 `source_support.source_name`
 - Desc: Source of monetary or material support for the clinical trial (organisation)
 - Format: Name of the organisation
-- Status: Partially parsed to create `Organisation` items of `Study Funder` `contribType`, no normalisation/link to CV
+- Status: Partially parsed to create `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `ethics_reviews`
 - Desc: Trial ethics review (single) for the current trial country (from country code in ID)
