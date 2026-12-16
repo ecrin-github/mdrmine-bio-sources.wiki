@@ -154,7 +154,7 @@ Some limited explanation/context on the data [here](https://biolincc.nhlbi.nih.g
 `Network`
  - Desc: Clinical trial network/research program
  - Format: Value among "controlled" values (e.g. `Asthma Clinical Research Network (ACRN)`)
- - Status: Partially parsed to create `Organisation` items, no link to ROR and no `contribType` for now
+ - Status: Partially parsed to create `Organisation` items, `Organisation.ror` filled when matched with a ROR organisations, no specific relationship to Study defined
 
 `Non-genetic use specimen restrictions based on area of use`
  - Desc: Likely indicates if there are restrictions for non-genetic specimen use based on research area
