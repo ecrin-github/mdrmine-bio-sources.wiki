@@ -144,7 +144,7 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Scientific_Contact_Affiliation`
 - Desc: List of affiliations (organisations) of scientific contact people
 - Format: See 'Public_Contact_Affiliation`
-- Status: See `Scientific_Contact_Firstname` (no reference to any Organisation class)
+- Status: Partially parsed to create `Organisation` items linked to the public contact person, `Organisation.ror` filled when matched with a ROR organisation
 
 `study_type`
 - Desc: Study type
@@ -184,17 +184,17 @@ TrialID | last_update | SecondaryIDs | public_title | Scientific_title | url | P
 `Primary_sponsor`
 - Desc: Trial primary sponsor
 - Format: Free text of organisation/person name
-- Status: Partially parsed (not differentiating orgs from persons + no CV link) to create `Organisation` items of `Sponsor` `contribType` 
+- Status: Partially parsed (not differentiating orgs from persons) to create sponsor `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `Secondary_sponsors`
 - Desc: Trial secondary sponsor(s)
 - Format: Free text of organisation/person name, can be a semicolon-separated list (e.g. `Aberdeen Royal Infirmary;Royal Infirmary of Edinburgh;Network for Inherited Cardiac Conditions Scotland;University of Glasgow`)
-- Status: Partially parsed (not differentiating orgs from persons + not separating list items + no CV link) to create `Organisation` items of `Sponsor` `contribType` 
+- Status: Partially parsed (not differentiating orgs from persons + not separating list items) to create sponsor `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `Source_Support`
 - Desc: Scientific support organisation
 - Format: Type/source of funding (e.g. `Self-funded` or `Korea Health Industry Development Institute`), can also be `Please refer to primary and secondary sponsors`
-- Status: Partially parsed (creating a `StudyOrganisation` object which is not always appropriate + no CV link) to create `Organisation` items of `Study funder` `contribType` 
+- Status: Partially parsed (creating a `StudyOrganisation` object which is not always appropriate) to create study funder `Organisation` items, `Organisation.ror` filled when matched with a ROR organisation
 
 `Countries`
 - Desc: List of study countries
